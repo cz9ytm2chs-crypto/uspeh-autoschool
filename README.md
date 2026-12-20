@@ -19,7 +19,8 @@
 | `v2/` | Вариант 2 «Разметка» — бетон, асфальт и сигнальный жёлтый, шрифты Unbounded + Golos Text, своя композиция блоков |
 | `privacy-policy/` | Политика конфиденциальности (черновик: заполнить поля в квадратных скобках) |
 | `soglasie-na-obrabotku-personalnyh-dannyh/` | Согласие на обработку персональных данных (черновик) |
-| `elementor-widget.html` | Тот же лендинг для вставки в HTML-виджет Elementor на WordPress |
+| `elementor-widget.html` | Вариант 1 для вставки в HTML-виджет Elementor на WordPress |
+| `elementor-widget-v2.html` | Вариант 2 для вставки в HTML-виджет Elementor на WordPress |
 | `404.html` | Страница «не найдено» |
 
 ## Что настроить
