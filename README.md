@@ -2,11 +2,21 @@
 
 Демонстрационная копия лендинга автошколы «Успех» (ЛНР). Основной сайт: https://uspeh-81.ru
 
+## Варианты оформления
+
+- Вариант 1: https://cz9ytm2chs-crypto.github.io/uspeh-autoschool/
+- Вариант 2 «Разметка»: https://cz9ytm2chs-crypto.github.io/uspeh-autoschool/v2/
+- Вариант 3 «Зелёный свет»: https://cz9ytm2chs-crypto.github.io/uspeh-autoschool/v3/
+
+Функции во всех вариантах одинаковые: версия для слабовидящих, карта адресов, плашка cookie, форма заявки, адаптив.
+
 ## Что внутри
 
 | Файл | Что это |
 |---|---|
-| `index.html` | Главная страница (лендинг) для GitHub Pages |
+| `index.html` | Вариант 1 — светлый, оранжевый акцент (основной) |
+| `v2/` | Вариант 2 «Разметка» — бетон, асфальт и сигнальный жёлтый, шрифты Unbounded + Golos Text |
+| `v3/` | Вариант 3 «Зелёный свет» — слоновая кость, глубокий зелёный и латунь, шрифты Playfair Display + Commissioner |
 | `privacy-policy/` | Политика конфиденциальности (черновик: заполнить поля в квадратных скобках) |
 | `soglasie-na-obrabotku-personalnyh-dannyh/` | Согласие на обработку персональных данных (черновик) |
 | `elementor-widget.html` | Тот же лендинг для вставки в HTML-виджет Elementor на WordPress |
