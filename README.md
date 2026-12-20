@@ -21,6 +21,8 @@
 | `soglasie-na-obrabotku-personalnyh-dannyh/` | Согласие на обработку персональных данных (черновик) |
 | `elementor-widget.html` | Вариант 1 для вставки в HTML-виджет Elementor на WordPress |
 | `elementor-widget-v2.html` | Вариант 2 для вставки в HTML-виджет Elementor на WordPress |
+| `v2-red/index.html` | Вариант 2 в красных цветах (GitHub Pages) |
+| `elementor-widget-v2-red.html` | Вариант 2 в красных цветах для Elementor |
 | `404.html` | Страница «не найдено» |
 
 ## Что настроить
