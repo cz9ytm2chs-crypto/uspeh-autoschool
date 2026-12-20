@@ -390,6 +390,11 @@
 #ds-site .ds-prog--c .ds-prog-top{padding-right:clamp(110px,24%,150px);}
 #ds-site .ds-prog--c h3{font-size:clamp(26px,calc(2.3 * var(--ds-vw)),40px);max-width:calc(100% - 140px);}
 
+/* шапка карточек программ: номер и метка рядом, номер читается на фото */
+#ds-site .ds-prog-top{align-items:center;}
+#ds-site .ds-prog--c .ds-prog-top{justify-content:flex-start;gap:12px;}
+#ds-site .ds-prog--a .ds-prog-idx,#ds-site .ds-prog--b .ds-prog-idx{color:rgba(255,255,255,.9);text-shadow:0 1px 8px rgba(0,0,0,.35);}
+
 /* ============ 5. ПОЧЕМУ МЫ ============ */
 #ds-site .ds-why{background:var(--ds-paper);color:var(--ds-ink);}
 #ds-site .ds-why .ds-eyebrow{color:var(--ds-muted-2);}
@@ -1136,7 +1141,7 @@
               <div class="ds-prog-meta">
                 <!-- РЕДАКТИРОВАТЬ: срок обучения -->
                 <dl><div><dt>Срок</dt><dd>по программе</dd></div></dl>
-                <button class="ds-link" data-ds-open-form data-ds-program="Категория A1 — лёгкий мотоцикл"><span>Подробнее</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+                <button class="ds-btn ds-btn--primary" data-ds-open-form data-ds-program="Категория A1 — лёгкий мотоцикл">Подробнее <span class="ds-btn-ic"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></button>
               </div>
             </div>
           </div>
@@ -1152,7 +1157,7 @@
               <div class="ds-prog-meta">
                 <!-- РЕДАКТИРОВАТЬ: срок обучения -->
                 <dl><div><dt>Срок</dt><dd>по программе</dd></div></dl>
-                <button class="ds-link" data-ds-open-form data-ds-program="Категория C — грузовой автомобиль"><span>Подробнее</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+                <button class="ds-btn ds-btn--primary" data-ds-open-form data-ds-program="Категория C — грузовой автомобиль">Подробнее <span class="ds-btn-ic"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></button>
               </div>
             </div>
           </div>
