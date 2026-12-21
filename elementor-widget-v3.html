@@ -174,13 +174,14 @@
 #us3{--red:#D42A20;--red-d:#A71E16;--ink:#202328;--asph:#454B53;--mute:#69707A;--line:#DADDE1;--road:#EEF0F2;--paper:#FFFFFF;--pink:#F4D9D2;--blue:#1E58A6;
   --f-disp:'Fira Sans Extra Condensed','Arial Narrow',sans-serif;--f-body:'Fira Sans',system-ui,sans-serif;
   font-family:var(--f-body);font-size:17px;line-height:1.55;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased;text-align:left;}
-#us3 *,#us3 *::before,#us3 *::after{box-sizing:border-box;}
+#us3 *,#us3 *::before,#us3 *::after{box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
 #us3 h1,#us3 h2,#us3 h3,#us3 p,#us3 ul,#us3 ol,#us3 dl,#us3 dd,#us3 figure{margin:0;padding:0;}
 #us3 ul,#us3 ol{list-style:none;}
 #us3 a{color:inherit;}
 #us3 img{display:block;max-width:100%;}
 #us3 button,#us3 input,#us3 select{font:inherit;color:inherit;}
 #us3 :focus-visible{outline:3px solid var(--blue);outline-offset:2px;}
+#us3 section[id],#us3 #u3-apply{scroll-margin-top:84px;}
 #us3 .u3-in{max-width:1180px;margin:0 auto;padding:0 clamp(18px,4vw,40px);}
 #us3 h1,#us3 h2,#us3 h3{font-family:var(--f-disp);font-weight:700;line-height:1.02;letter-spacing:-.005em;color:var(--ink);}
 #us3 h2{font-size:clamp(34px,4.6vw,56px);}
@@ -260,7 +261,6 @@
 /* программы — как таблица категорий */
 #us3 .u3-progs{border-top:2px solid var(--ink);}
 #us3 .u3-prog{display:grid;grid-template-columns:84px minmax(0,1.1fr) minmax(0,1.6fr) 150px auto;gap:20px 28px;align-items:center;padding:26px 0;border-bottom:1px solid var(--line);}
-#us3 .u3-prog.u3-on{background:linear-gradient(90deg,rgba(212,42,32,.06),transparent 70%);}
 #us3 .u3-sign{width:64px;height:64px;border-radius:8px;display:grid;place-items:center;background:#fff;box-shadow:inset 0 0 0 4px var(--red);font-family:var(--f-disp);font-weight:700;font-size:34px;line-height:1;}
 #us3 .u3-prog h3{font-size:clamp(24px,2.4vw,30px);}
 #us3 .u3-prog p{font-size:15.5px;color:var(--asph);}
@@ -275,8 +275,8 @@
 
 /* маршрут до прав */
 #us3 .u3-route{position:relative;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:24px;counter-reset:st;}
-#us3 .u3-route::before{content:"";position:absolute;left:0;right:0;top:27px;height:4px;background:repeating-linear-gradient(90deg,#fff 0 22px,transparent 22px 40px),var(--asph);border-radius:2px;}
 #us3 .u3-route li{position:relative;}
+#us3 .u3-route li:not(:last-child)::after{content:"";position:absolute;left:66px;right:-16px;top:27px;height:4px;background:repeating-linear-gradient(90deg,#fff 0 18px,transparent 18px 32px),var(--asph);border-radius:2px;}
 #us3 .u3-route li::before{counter-increment:st;content:counter(st);position:relative;display:grid;place-items:center;width:58px;height:58px;border-radius:50%;background:#fff;box-shadow:inset 0 0 0 4px var(--asph);font-family:var(--f-disp);font-weight:700;font-size:26px;margin-bottom:22px;}
 #us3 .u3-route li:last-child::before{background:var(--red);color:#fff;box-shadow:none;}
 #us3 .u3-route h3{font-size:24px;margin-bottom:8px;}
@@ -313,7 +313,11 @@
 
 /* адреса */
 #us3 .u3-addr{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-top:2px solid var(--ink);}
-#us3 .u3-place{display:block;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:20px 20px 20px 0;cursor:pointer;}
+#us3 .u3-addr li{border-bottom:1px solid var(--line);padding:20px 20px 20px 0;}
+#us3 .u3-place{display:block;width:100%;text-align:left;background:none;border:0;padding:0;cursor:pointer;}
+#us3 .u3-ptel{display:inline-block;margin-top:8px;font-size:15px;font-weight:600;color:var(--ink);text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px;}
+#us3 .u3-ptel:hover{color:var(--red);}
+#us3 .u3-addr li > small{display:block;font-size:13.5px;color:var(--mute);}
 #us3 .u3-place:hover h3,#us3 .u3-place[aria-pressed="true"] h3{color:var(--red);}
 #us3 .u3-place h3{font-size:24px;margin-bottom:4px;transition:color .2s;}
 #us3 .u3-place span{display:block;font-size:15px;color:var(--asph);}
@@ -376,6 +380,9 @@
 #us3.u3-a11y img,#us3.u3-a11y .u3-base figure{display:none !important;}
 #us3.u3-a11y .u3-lic{background:#fff;box-shadow:inset 0 0 0 3px #000;transform:none;color:#000;}
 #us3.u3-a11y .u3-btn{background:#000;color:#fff;}
+#us3.u3-a11y .u3-lic *,#us3.u3-a11y .u3-cat{color:#000 !important;border-color:#000 !important;}
+#us3.u3-a11y .u3-cat[aria-pressed="true"]{background:#000;color:#fff !important;}
+#us3.u3-a11y .u3-lic-photo{display:none;}
 #us3.u3-a11y .u3-prog,#us3.u3-a11y .u3-base,#us3.u3-a11y .u3-hero .u3-in,#us3.u3-a11y .u3-faq,#us3.u3-a11y .u3-apply .u3-in{grid-template-columns:1fr;}
 #us3.u3-a11y .u3-foot{background:#000;}
 #us3.u3-a11y p,#us3.u3-a11y li,#us3.u3-a11y dd{font-size:21px !important;}
@@ -385,13 +392,13 @@
 @media (max-width:1080px){
   #us3 .u3-nav{display:none;}
   #us3 .u3-burger{display:grid;place-items:center;}
-  #us3 .u3-mnav.u3-open{display:block;position:fixed;inset:72px 0 0;z-index:49;background:#fff;padding:24px clamp(18px,4vw,40px);overflow:auto;}
+  #us3 .u3-mnav.u3-open{display:block;position:fixed;inset:72px 0 0;z-index:61;background:#fff;padding:24px clamp(18px,4vw,40px);overflow:auto;}
   #us3 .u3-mnav a{display:block;padding:14px 0;border-bottom:1px solid var(--line);font-family:var(--f-disp);font-size:28px;font-weight:600;text-decoration:none;}
   #us3 .u3-prog{grid-template-columns:72px minmax(0,1fr) auto;}
   #us3 .u3-prog p{grid-column:2 / -1;}
   #us3 .u3-prog .u3-term{grid-column:2;}
   #us3 .u3-route{grid-template-columns:1fr;gap:0;}
-  #us3 .u3-route::before{left:27px;right:auto;top:0;bottom:0;width:4px;height:auto;background:repeating-linear-gradient(180deg,#fff 0 22px,transparent 22px 40px),var(--asph);}
+  #us3 .u3-route li:not(:last-child)::after{left:27px;right:auto;top:66px;bottom:8px;width:4px;height:auto;background:repeating-linear-gradient(180deg,#fff 0 14px,transparent 14px 26px),var(--asph);}
   #us3 .u3-route li{display:grid;grid-template-columns:58px minmax(0,1fr);column-gap:22px;padding-bottom:30px;}
   #us3 .u3-route li::before{grid-row:span 2;margin:0;}
   #us3 .u3-addr{grid-template-columns:repeat(2,minmax(0,1fr));}
@@ -571,7 +578,7 @@
 <section class="u3-sec u3-sec--road" id="u3-addr">
   <div class="u3-in">
     <div class="u3-sec-head"><h2>Семь адресов в шести городах</h2><p>Выберите ближайший — карта покажет его. Звоните в филиал напрямую.</p></div>
-    <ul class="u3-addr"><li><button type="button" class="u3-place" data-address="Луганская Народная Республика, Свердловск, улица Почтовая, 12" aria-pressed="true"><h3>Свердловск</h3><span>ул. Почтовая, д. 12, помещение литера «А»</span><small>+7 (959) 291-28-00, центральный офис</small></button></li><li><button type="button" class="u3-place" data-address="Луганская Народная Республика, Стаханов, улица Дзержинского, 17" aria-pressed="false"><h3>Стаханов</h3><span>ул. Дзержинского, 17</span><small>+7 (959) 992-03-13</small></button></li><li><button type="button" class="u3-place" data-address="Луганская Народная Республика, Ровеньки, улица Шевченко, 26" aria-pressed="false"><h3>Ровеньки</h3><span>ул. Шевченко, д. 26</span><small>+7 (959) 992-56-34</small></button></li><li><button type="button" class="u3-place" data-address="Луганская Народная Республика, Алчевск, улица Кирова, 4Е" aria-pressed="false"><h3>Алчевск</h3><span>ул. Кирова, д. 4Е, помещение 4</span><small>+7 (959) 538-39-31</small></button></li><li><button type="button" class="u3-place" data-address="Луганская Народная Республика, Лисичанск, квартал 40 лет Победы, 2" aria-pressed="false"><h3>Лисичанск</h3><span>квартал 40 лет Победы, 2</span><small>+7 (959) 538-39-32</small></button></li><li><button type="button" class="u3-place" data-address="Луганская Народная Республика, Лисичанск, проспект Ленина, 115" aria-pressed="false"><h3>Лисичанск</h3><span>проспект Ленина, 115</span><small>+7 (959) 538-39-32</small></button></li><li><button type="button" class="u3-place" data-address="Луганская Народная Республика, Антрацит, улица Петровского, 44" aria-pressed="false"><h3>Антрацит</h3><span>ул. Петровского, 44</span><small>+7 (959) 538-39-33</small></button></li></ul>
+    <ul class="u3-addr"><li><button type="button" class="u3-place" data-address="Луганская Народная Республика, Свердловск, улица Почтовая, 12" aria-pressed="true" aria-label="Показать на карте: Свердловск, ул. Почтовая, д. 12, помещение литера «А»"><h3>Свердловск</h3><span>ул. Почтовая, д. 12, помещение литера «А»</span></button><a class="u3-ptel" href="tel:+79592912800">+7 (959) 291-28-00</a><small>центральный офис</small></li><li><button type="button" class="u3-place" data-address="Луганская Народная Республика, Стаханов, улица Дзержинского, 17" aria-pressed="false" aria-label="Показать на карте: Стаханов, ул. Дзержинского, 17"><h3>Стаханов</h3><span>ул. Дзержинского, 17</span></button><a class="u3-ptel" href="tel:+79599920313">+7 (959) 992-03-13</a></li><li><button type="button" class="u3-place" data-address="Луганская Народная Республика, Ровеньки, улица Шевченко, 26" aria-pressed="false" aria-label="Показать на карте: Ровеньки, ул. Шевченко, д. 26"><h3>Ровеньки</h3><span>ул. Шевченко, д. 26</span></button><a class="u3-ptel" href="tel:+79599925634">+7 (959) 992-56-34</a></li><li><button type="button" class="u3-place" data-address="Луганская Народная Республика, Алчевск, улица Кирова, 4Е" aria-pressed="false" aria-label="Показать на карте: Алчевск, ул. Кирова, д. 4Е, помещение 4"><h3>Алчевск</h3><span>ул. Кирова, д. 4Е, помещение 4</span></button><a class="u3-ptel" href="tel:+79595383931">+7 (959) 538-39-31</a></li><li><button type="button" class="u3-place" data-address="Луганская Народная Республика, Лисичанск, квартал 40 лет Победы, 2" aria-pressed="false" aria-label="Показать на карте: Лисичанск, квартал 40 лет Победы, 2"><h3>Лисичанск</h3><span>квартал 40 лет Победы, 2</span></button><a class="u3-ptel" href="tel:+79595383932">+7 (959) 538-39-32</a></li><li><button type="button" class="u3-place" data-address="Луганская Народная Республика, Лисичанск, проспект Ленина, 115" aria-pressed="false" aria-label="Показать на карте: Лисичанск, проспект Ленина, 115"><h3>Лисичанск</h3><span>проспект Ленина, 115</span></button><a class="u3-ptel" href="tel:+79595383932">+7 (959) 538-39-32</a></li><li><button type="button" class="u3-place" data-address="Луганская Народная Республика, Антрацит, улица Петровского, 44" aria-pressed="false" aria-label="Показать на карте: Антрацит, ул. Петровского, 44"><h3>Антрацит</h3><span>ул. Петровского, 44</span></button><a class="u3-ptel" href="tel:+79595383933">+7 (959) 538-39-33</a></li></ul>
     <div class="u3-map" id="u3-map">
       <div class="u3-map-gate"><p>Карта загружается с серверов Яндекса и использует cookie, поэтому покажем её после вашего согласия.</p><button type="button" class="u3-btn u3-btn--line" id="u3-map-on">Показать карту</button></div>
       <iframe id="u3-map-f" title="Карта: адреса автошколы «Успех»" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
@@ -635,7 +642,6 @@
     cur=b.getAttribute('data-cat'); var c=CATS[cur];
     $$('.u3-cat').forEach(function(x){ x.setAttribute('aria-pressed', x===b?'true':'false'); });
     note.querySelector('b').textContent=c.t; note.querySelector('span').textContent=c.term; go.textContent='Записаться на категорию '+cur;
-    $$('.u3-prog').forEach(function(r){ r.classList.toggle('u3-on', r.getAttribute('data-cat')===cur); });
   }); });
   go.addEventListener('click',function(){ apply(CATS[cur].v); });
 
