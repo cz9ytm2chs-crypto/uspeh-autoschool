@@ -567,6 +567,7 @@
 #ds-site .ds-field.ds-err .ds-field-err{display:block;}
 #ds-site .ds-consent-err{margin:0 0 10px 28px;}
 #ds-site .ds-consent-err.ds-show{display:block;}
+body .elementor-element.elementor-element-d5f0a11{display:none !important;}
 #ds-site .ds-hp{position:absolute !important;left:-10000px !important;top:auto;width:1px;height:1px;overflow:hidden;}
 #ds-site .ds-foot-legal{margin:16px 0 0;font-size:12px;line-height:1.5;color:var(--ds-muted);max-width:none;}
 #ds-site .ds-consent{display:flex;gap:10px;align-items:flex-start;font-size:12px;color:var(--ds-muted);margin:6px 0 22px;line-height:1.45;}
@@ -1797,11 +1798,13 @@
 <script>
 (function(){
   /* ======== ОТПРАВКА ЗАЯВОК — РЕДАКТИРОВАТЬ ========
-     Заявки принимает ваш WordPress через плагин Contact Form 7 и отправляет письмом
-     на почту, указанную в настройках формы (Contact Form 7 → форма «Заявка с лендинга» → вкладка «Письмо»).
+     Заявки принимает ваш WordPress через форму Elementor Pro (виджет «Форма» на этой же странице, он скрыт).
+     Elementor отправляет письмо на почту из настроек виджета (вкладка «Действия после отправки» → «Email»)
+     и сохраняет копию заявки в админке: Elementor → Заявки (Submissions).
      Данные клиентов не уходят на сторонние сервисы.
-     DS_CF7_ID — номер формы Contact Form 7 (виден в шорткоде: [contact-form-7 id="..."]). */
-  var DS_CF7_ID = '__CF7_ID__';
+     DS_FORM_POST — номер страницы, где стоит скрытый виджет формы; DS_FORM_ID — ID этого виджета. */
+  var DS_FORM_POST = '2010';
+  var DS_FORM_ID = 'd5f0a11';
   var DS_PHONE_FALLBACK = '+7 (959) 291-28-00'; // показывается, если отправка не удалась
   /* ======== ЯНДЕКС МЕТРИКА — РЕДАКТИРОВАТЬ ========
      Номер счётчика (только цифры). Пусто — Метрика не подключается.
@@ -2099,22 +2102,22 @@
     try{ var last=+localStorage.getItem('ds-lead-at')||0; if(Date.now()-last < 60000){ form.style.display='none'; ok.classList.add('ds-show'); return; } }catch(e){}
     var btn=$('button[type=submit]',form), err=$('#ds-form-err');
     var fd=new FormData();
-    fd.append('your-name', name.value.trim());
-    fd.append('your-phone', phone.value);
-    fd.append('your-program', $('#ds-f-prog').value);
-    fd.append('your-source', leadSource || '—');
-    fd.append('your-page', location.href);
-    fd.append('your-consent', 'Согласие на обработку персональных данных дано ' + new Date().toLocaleString('ru-RU'));
-    fd.append('_wpcf7', DS_CF7_ID);
-    fd.append('_wpcf7_unit_tag', 'wpcf7-f'+DS_CF7_ID+'-o1');
-    fd.append('_wpcf7_container_post', '0');
-    fd.append('_wpcf7_locale', 'ru_RU');
+    fd.append('action', 'elementor_pro_forms_send_form');
+    fd.append('post_id', DS_FORM_POST);
+    fd.append('form_id', DS_FORM_ID);
+    fd.append('queried_id', DS_FORM_POST);
+    fd.append('referer_title', document.title);
+    fd.append('form_fields[name]', name.value.trim());
+    fd.append('form_fields[phone]', phone.value);
+    fd.append('form_fields[program]', $('#ds-f-prog').value);
+    fd.append('form_fields[source]', leadSource || 'кнопка на сайте');
+    fd.append('form_fields[consent]', 'Согласие на обработку персональных данных дано ' + new Date().toLocaleString('ru-RU'));
     function done(){ try{ localStorage.setItem('ds-lead-at', String(Date.now())); }catch(e){} form.style.display='none'; ok.classList.add('ds-show'); btn.disabled=false; btn.style.opacity=''; if(window.ym && DS_METRIKA_ID) try{ ym(+DS_METRIKA_ID,'reachGoal','lead'); }catch(e){} }
     function fail(){ btn.disabled=false; btn.style.opacity=''; err.style.display='block'; }
     btn.disabled=true; btn.style.opacity='.6'; err.style.display='none';
-    fetch('/wp-json/contact-form-7/v1/contact-forms/'+encodeURIComponent(DS_CF7_ID)+'/feedback',{ method:'POST', body:fd, credentials:'same-origin' })
+    fetch('/wp-admin/admin-ajax.php',{ method:'POST', body:fd, credentials:'same-origin' })
       .then(function(r){ return r.json(); })
-      .then(function(j){ if(j && j.status==='mail_sent') done(); else fail(); })
+      .then(function(j){ if(j && j.success) done(); else fail(); })
       .catch(fail);
   });
 })();
