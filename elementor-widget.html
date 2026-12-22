@@ -464,6 +464,68 @@
 
 /* ============ 9. ОТЗЫВЫ ============ */
 #ds-site .ds-reviews{background:var(--ds-graphite);}
+/* ===== Филиалы в фотографиях ===== */
+#ds-site .ds-br-head{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(24px,4vw,64px);align-items:end;margin-bottom:clamp(28px,3.5vw,48px);}
+#ds-site .ds-br-lead{max-width:460px;font-size:clamp(16px,1.3vw,18px);line-height:1.55;color:var(--ds-muted);}
+#ds-site .ds-br-tabs{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:2px 2px 6px;margin:0 -2px 18px;-webkit-overflow-scrolling:touch;}
+#ds-site .ds-br-tabs::-webkit-scrollbar{display:none;}
+#ds-site .ds-br-tab{flex:0 0 auto;display:flex;flex-direction:column;align-items:flex-start;gap:3px;min-height:56px;padding:10px 18px;border-radius:12px;background:rgba(var(--ds-fg),.05);box-shadow:inset 0 0 0 1px var(--ds-line);color:var(--ds-paper);text-align:left;cursor:pointer;transition:background .25s,box-shadow .25s,color .25s;}
+#ds-site .ds-br-tab b{font-family:var(--ds-display);font-weight:700;font-size:16px;letter-spacing:-.01em;line-height:1.2;}
+#ds-site .ds-br-tab small{font-size:12.5px;color:var(--ds-muted);line-height:1.2;}
+#ds-site .ds-br-tab[aria-selected="true"]{background:var(--ds-accent);box-shadow:none;color:#111315;}
+#ds-site .ds-br-tab[aria-selected="true"] small{color:rgba(17,19,21,.72);}
+@media (hover:hover){ #ds-site .ds-br-tab:not([aria-selected="true"]):hover{box-shadow:inset 0 0 0 1.5px rgba(var(--ds-fg),.45);} }
+#ds-site .ds-br-panel{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:clamp(18px,2.4vw,36px);align-items:stretch;}
+#ds-site .ds-br-gallery{position:relative;min-width:0;}
+#ds-site .ds-br-main{position:relative;display:block;width:100%;aspect-ratio:4/3;border-radius:16px;overflow:hidden;background:rgba(var(--ds-fg),.08);cursor:zoom-in;padding:0;border:0;}
+#ds-site .ds-br-main img{width:100%;height:100%;object-fit:cover;display:block;transition:opacity .35s,transform .9s var(--ds-ease);}
+#ds-site .ds-br-main.ds-fade img{opacity:0;}
+@media (hover:hover){ #ds-site .ds-br-main:hover img{transform:scale(1.025);} }
+#ds-site .ds-br-count{position:absolute;left:14px;bottom:14px;padding:6px 10px;border-radius:8px;background:rgba(17,19,21,.72);color:#F2F2EE;font-family:var(--ds-display);font-weight:700;font-size:13px;letter-spacing:.02em;}
+#ds-site .ds-br-count b{color:var(--ds-accent);}
+#ds-site .ds-br-zoom{position:absolute;right:14px;bottom:14px;display:grid;place-items:center;width:38px;height:38px;border-radius:8px;background:rgba(17,19,21,.72);color:#F2F2EE;}
+#ds-site .ds-br-prev,#ds-site .ds-br-next{position:absolute;top:calc(50% - 76px);z-index:2;display:grid;place-items:center;width:48px;height:48px;border-radius:50%;border:0;background:rgba(17,19,21,.62) !important;color:#F2F2EE !important;box-shadow:none !important;cursor:pointer;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);transition:background .2s;}
+@media (hover:hover){ #ds-site .ds-br-prev:hover,#ds-site .ds-br-next:hover{background:rgba(17,19,21,.85) !important;} }
+#ds-site .ds-br-prev{left:12px;} #ds-site .ds-br-next{right:12px;}
+#ds-site .ds-br-thumbs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin-top:10px;}
+#ds-site .ds-br-thumbs button{position:relative;aspect-ratio:4/3;border-radius:10px;overflow:hidden;padding:0;border:0;background:rgba(var(--ds-fg),.08);cursor:pointer;opacity:.6;transition:opacity .25s;}
+#ds-site .ds-br-thumbs button img{width:100%;height:100%;object-fit:cover;display:block;}
+#ds-site .ds-br-thumbs button[aria-current="true"]{opacity:1;box-shadow:inset 0 0 0 3px var(--ds-accent);}
+#ds-site .ds-br-thumbs button[aria-current="true"] img{outline:3px solid var(--ds-accent);outline-offset:-3px;}
+@media (hover:hover){ #ds-site .ds-br-thumbs button:hover{opacity:1;} }
+#ds-site .ds-br-info{display:flex;flex-direction:column;align-items:flex-start;padding:clamp(22px,2.6vw,36px);border-radius:16px;background:rgba(var(--ds-fg),.05);box-shadow:inset 0 0 0 1px var(--ds-line);min-width:0;}
+#ds-site .ds-br-kind{font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--ds-muted);}
+#ds-site .ds-br-city{margin-top:10px;font-family:var(--ds-display);font-weight:800;font-size:clamp(26px,2.7vw,44px);line-height:1.05;letter-spacing:-.03em;text-transform:uppercase;overflow-wrap:break-word;hyphens:auto;}
+#ds-site .ds-br-addr{margin-top:16px;font-size:17px;line-height:1.45;}
+#ds-site .ds-br-phone{margin-top:14px;font-family:var(--ds-display);font-weight:700;font-size:clamp(20px,1.8vw,24px);color:var(--ds-paper);text-decoration:none;}
+#ds-site .ds-br-hours{margin-top:4px;font-size:14px;color:var(--ds-muted);}
+#ds-site .ds-br-actions{margin-top:auto;padding-top:26px;display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;}
+#ds-site .ds-br-route{font-weight:600;font-size:15px;color:var(--ds-paper);text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1.5px;}
+#ds-site .ds-br-lb{position:fixed;inset:0;z-index:9999;display:flex;align-items:center;justify-content:center;background:#0B0C0E;padding:56px 64px;}
+#ds-site .ds-br-lb[hidden]{display:none;}
+#ds-site .ds-br-lb img{max-width:100%;max-height:100%;object-fit:contain;border-radius:8px;}
+#ds-site .ds-br-lb-close{position:absolute;top:12px;right:12px;width:48px;height:48px;display:grid;place-items:center;border-radius:10px;color:#F2F2EE;background:rgba(255,255,255,.08);border:0;cursor:pointer;}
+#ds-site .ds-br-lb-nav{position:absolute;top:50%;transform:translateY(-50%);width:48px;height:48px;display:grid;place-items:center;border-radius:10px;color:#F2F2EE;background:rgba(255,255,255,.08);border:0;cursor:pointer;}
+#ds-site .ds-br-lb-prev{left:10px;} #ds-site .ds-br-lb-next{right:10px;}
+#ds-site .ds-br-lb-cap{position:absolute;left:0;right:0;bottom:16px;text-align:center;color:rgba(242,242,238,.8);font-size:14px;}
+@media (max-width:900px){
+  #ds-site .ds-br-head{grid-template-columns:1fr;align-items:start;}
+  #ds-site .ds-br-panel{grid-template-columns:1fr;}
+  #ds-site .ds-br-actions{padding-top:22px;}
+}
+@media (max-width:560px){
+  #ds-site .ds-br-main{aspect-ratio:1/1;}
+  #ds-site .ds-br-prev,#ds-site .ds-br-next{top:calc(50% - 60px);width:44px;height:44px;}
+  #ds-site .ds-br-thumbs{display:flex;overflow-x:auto;scrollbar-width:none;}
+  #ds-site .ds-br-thumbs::-webkit-scrollbar{display:none;}
+  #ds-site .ds-br-thumbs button{flex:0 0 22%;}
+  #ds-site .ds-br-actions .ds-btn{width:100%;justify-content:center;}
+  #ds-site .ds-br-lb{padding:56px 8px 48px;}
+  #ds-site .ds-br-lb-nav{top:auto;bottom:6px;transform:none;}
+  #ds-site .ds-br-lb-cap{bottom:12px;padding:0 64px;font-size:13px;line-height:1.35;}
+}
+@media (prefers-reduced-motion:reduce){ #ds-site .ds-br-main img{transition:none;} }
+
 #ds-site .ds-rev{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(40px,calc(6 * var(--ds-vw)),100px);align-items:center;}
 #ds-site .ds-rev-left .ds-h2{margin:28px 0 32px;font-size:clamp(36px,calc(4.6 * var(--ds-vw)),80px);}
 #ds-site .ds-rev-score{display:flex;align-items:center;gap:20px;padding:24px 0;border-top:1px solid var(--ds-line);border-bottom:1px solid var(--ds-line);}
@@ -1233,51 +1295,50 @@ body .elementor-element.elementor-element-d5f0a11{display:none !important;}
    </div>
   </section>
 
-  <!-- ===================== 9. ОТЗЫВЫ ===================== -->
-  <section class="ds-section ds-reviews" id="ds-reviews">
-    <div class="ds-wrap ds-rev">
-      <div class="ds-rev-left">
-        <span class="ds-eyebrow ds-reveal">Отзывы</span>
-        <h2 class="ds-h2 ds-reveal"><span class="ds-mask"><span>Говорят</span></span><span class="ds-mask"><span style="--ds-d:.1s" class="ds-accent">выпускники</span></span></h2>
-        <div class="ds-rev-score ds-reveal" style="--ds-d:.2s">
-          <b>4.9</b>
-          <div>
-            <div class="ds-stars" aria-label="5 из 5"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.5 7 .8-5.2 4.8 1.5 7L12 17.6 5.7 21l1.5-7L2 9.3l7-.8z"/></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.5 7 .8-5.2 4.8 1.5 7L12 17.6 5.7 21l1.5-7L2 9.3l7-.8z"/></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.5 7 .8-5.2 4.8 1.5 7L12 17.6 5.7 21l1.5-7L2 9.3l7-.8z"/></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.5 7 .8-5.2 4.8 1.5 7L12 17.6 5.7 21l1.5-7L2 9.3l7-.8z"/></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.5 7 .8-5.2 4.8 1.5 7L12 17.6 5.7 21l1.5-7L2 9.3l7-.8z"/></svg></div>
-            <small>средняя оценка (демо)</small>
-          </div>
+  <!-- ===================== 9. ФИЛИАЛЫ В ФОТОГРАФИЯХ ===================== -->
+  <section class="ds-section ds-reviews ds-branches" id="ds-branches" aria-labelledby="ds-br-title">
+    <div class="ds-wrap">
+      <div class="ds-br-head">
+        <div>
+          <span class="ds-eyebrow ds-reveal">Наши филиалы</span>
+          <h2 class="ds-h2 ds-reveal" id="ds-br-title"><span class="ds-mask"><span>Учитесь</span></span><span class="ds-mask"><span style="--ds-d:.1s" class="ds-accent">рядом с домом</span></span></h2>
         </div>
+        <p class="ds-br-lead ds-reveal" style="--ds-d:.15s">В каждом городе — свой класс с компьютерами для подготовки к экзамену и учебные машины. Выберите город и посмотрите, где будете заниматься.</p>
       </div>
 
-      <div class="ds-rev-card ds-reveal" style="--ds-d:.15s" id="ds-rev">
-        <svg class="ds-rev-quote" width="56" height="44" viewBox="0 0 56 44" fill="currentColor" aria-hidden="true"><path d="M0 44V27C0 12 8 3 22 0l3 6c-8 3-12 8-12 15h11v23H0zm31 0V27C31 12 39 3 53 0l3 6c-8 3-12 8-12 15h11v23H31z"/></svg>
-        <div class="ds-rev-slides">
-          <!-- РЕДАКТИРОВАТЬ: отзывы (демонстрационные). Блок ds-rev-slide можно копировать -->
-          <div class="ds-rev-slide ds-cur">
-            <p class="ds-rev-text">Боялась садиться за руль после аварии в такси. Мария за пять занятий вернула мне спокойствие — теперь сама вожу детей в школу через весь город.</p>
-            <div class="ds-rev-who"><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&h=200&q=80" alt="" loading="lazy"><div><b>Екатерина Л.</b><small>Дополнительные занятия</small></div><div class="ds-stars" data-ds-stars="5"></div></div>
-          </div>
-          <div class="ds-rev-slide">
-            <p class="ds-rev-text">Сдал с первого раза и теорию, и город. Дмитрий гонял по реальным маршрутам, поэтому на экзамене всё было знакомо. Рекомендую всем друзьям.</p>
-            <div class="ds-rev-who"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&h=200&q=80" alt="" loading="lazy"><div><b>Артём В.</b><small>Категория B с нуля</small></div><div class="ds-stars" data-ds-stars="5"></div></div>
-          </div>
-          <div class="ds-rev-slide">
-            <p class="ds-rev-text">Удобно, что вождение можно поставить рано утром до работы. Машины новые, инструктор ни разу не повысил голос. Через три месяца — права в кармане.</p>
-            <div class="ds-rev-who"><img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&h=200&q=80" alt="" loading="lazy"><div><b>Анна С.</b><small>Категория B, АКПП</small></div><div class="ds-stars" data-ds-stars="5"></div></div>
-          </div>
-          <div class="ds-rev-slide">
-            <p class="ds-rev-text">Брал дополнительные занятия перед переездом в большой город. Отработали трассу, парковку задом и развязки — то, чего мне не хватало.</p>
-            <div class="ds-rev-who"><img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=200&h=200&q=80" alt="" loading="lazy"><div><b>Илья М.</b><small>Дополнительные занятия</small></div><div class="ds-stars" data-ds-stars="4"></div></div>
-          </div>
+      <div class="ds-br-tabs ds-reveal" role="tablist" aria-label="Город" id="ds-br-tabs"></div>
+
+      <div class="ds-br-panel ds-reveal" id="ds-br-panel" role="tabpanel" aria-labelledby="">
+        <div class="ds-br-gallery">
+          <button type="button" class="ds-br-main" id="ds-br-main" aria-label="Открыть фото на весь экран">
+            <img id="ds-br-img" alt="" width="1400" height="1050" decoding="async">
+            <span class="ds-br-count"><b id="ds-br-cur">01</b> / <span id="ds-br-total">05</span></span>
+            <span class="ds-br-zoom" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span>
+          </button>
+          <button type="button" class="ds-br-prev" id="ds-br-prev" aria-label="Предыдущее фото"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M15 6l-6 6 6 6"/></svg></button>
+          <button type="button" class="ds-br-next" id="ds-br-next" aria-label="Следующее фото"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M9 6l6 6-6 6"/></svg></button>
+          <div class="ds-br-thumbs" id="ds-br-thumbs"></div>
         </div>
-        <div class="ds-rev-nav">
-          <div class="ds-dots" id="ds-rev-dots"></div>
-          <span class="ds-rev-count"><b id="ds-rev-cur">01</b> / <span id="ds-rev-total">04</span></span>
-          <div class="ds-cars-ctrl">
-            <button class="ds-arrow" id="ds-rev-prev" aria-label="Предыдущий отзыв"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
-            <button class="ds-arrow" id="ds-rev-next" aria-label="Следующий отзыв"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        <div class="ds-br-info">
+          <span class="ds-br-kind" id="ds-br-kind">Филиал</span>
+          <h3 class="ds-br-city" id="ds-br-city">Свердловск</h3>
+          <p class="ds-br-addr" id="ds-br-addr"></p>
+          <a class="ds-br-phone" id="ds-br-phone" href="#"></a>
+          <p class="ds-br-hours">Пн–Пт 9:00–18:00</p>
+          <div class="ds-br-actions">
+            <button class="ds-btn ds-btn--primary" data-ds-open-form id="ds-br-sign">Записаться <span class="ds-btn-ic"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></button>
+            <a class="ds-br-route" id="ds-br-route" href="#" target="_blank" rel="noopener">Построить маршрут</a>
           </div>
         </div>
       </div>
+    </div>
+
+    <div class="ds-br-lb" id="ds-br-lb" hidden role="dialog" aria-modal="true" aria-label="Фото филиала">
+      <button type="button" class="ds-br-lb-close" id="ds-br-lb-close" aria-label="Закрыть"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+      <button type="button" class="ds-br-lb-nav ds-br-lb-prev" id="ds-br-lb-prev" aria-label="Предыдущее фото"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M15 6l-6 6 6 6"/></svg></button>
+      <img id="ds-br-lb-img" alt="">
+      <button type="button" class="ds-br-lb-nav ds-br-lb-next" id="ds-br-lb-next" aria-label="Следующее фото"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M9 6l6 6-6 6"/></svg></button>
+      <p class="ds-br-lb-cap" id="ds-br-lb-cap"></p>
     </div>
   </section>
 
@@ -1603,27 +1664,71 @@ body .elementor-element.elementor-element-d5f0a11{display:none !important;}
     $$('nav a',mob).forEach(function(a,i){ a.style.transitionDelay = open ? (0.25+i*0.06)+'s' : '0s'; });
   });
 
-  /* Отзывы */
+  /* Филиалы: город → фото, адрес, телефон. РЕДАКТИРОВАТЬ: список городов и фото */
   (function(){
-    var slides=$$('.ds-rev-slide'), dots=$('#ds-rev-dots'), cur=0, timer=null, card=$('#ds-rev');
-    $('#ds-rev-total').textContent = ('0'+slides.length).slice(-2);
-    slides.forEach(function(_,i){ var b=document.createElement('button'); b.setAttribute('aria-label','Отзыв '+(i+1)); b.innerHTML='<i></i>'; b.addEventListener('click',function(){go(i);}); dots.appendChild(b); });
-    var dotBtns=$$('button',dots);
-    function go(i){
-      cur=(i+slides.length)%slides.length;
-      slides.forEach(function(s,k){ s.classList.toggle('ds-cur',k===cur); });
-      dotBtns.forEach(function(d,k){ d.classList.remove('ds-cur'); void d.offsetWidth; d.classList.toggle('ds-cur',k===cur); });
-      $('#ds-rev-cur').textContent=('0'+(cur+1)).slice(-2);
-      restart();
+    var BASE='https://cz9ytm2chs-crypto.github.io/uspeh-autoschool/assets/branches/';
+    var BR=[
+      {id:'sverdlovsk', name:'Свердловск', kind:'Центральный офис', addr:'ул. Почтовая, д. 12, помещение литера «А»', map:'Свердловск, улица Почтовая, 12', phone:'+7 (959) 291-28-00', n:5,
+       alts:['Вход в автошколу на ул. Почтовой, 12','Учебный класс с плакатами по устройству автомобиля','Учебный класс с экраном и проектором','Вход с табличкой режима работы и кнопкой вызова для маломобильных посетителей','Класс со стендом дорожных знаков']},
+      {id:'antratsit', name:'Антрацит', kind:'Филиал', addr:'ул. Петровского, д. 44', map:'Антрацит, улица Петровского, 44', phone:'+7 (959) 538-39-33', n:5,
+       alts:['Учебный автомобиль у здания автошколы','Здание автошколы и учебный автомобиль','Учебный класс с компьютерами для тестов','Учебный класс с проектором','Класс со стендом дорожных знаков']},
+      {id:'stakhanov', name:'Стаханов', kind:'Филиал', addr:'ул. Дзержинского, д. 17', map:'Стаханов, улица Дзержинского, 17', phone:'+7 (959) 992-03-13', n:5,
+       alts:['Вход в автошколу','Учебный класс с проектором и стендом жестов регулировщика','Класс с плакатом «Дорожное движение в городе»','Класс со стендом дорожных знаков','Учебный класс с компьютерами']},
+      {id:'alchevsk', name:'Алчевск', kind:'Филиал', addr:'ул. Кирова, д. 4Е, помещение 4', map:'Алчевск, улица Кирова, 4Е', phone:'+7 (959) 538-39-31', n:4,
+       alts:['Вход в автошколу на ул. Кирова, 4Е','Здание автошколы и учебные автомобили','Большой учебный класс с компьютерами','Учебный класс со стендом жестов регулировщика']},
+      {id:'lisichansk-1', name:'Лисичанск', kind:'Филиал', addr:'квартал 40 лет Победы, 2', map:'Лисичанск, квартал 40 лет Победы, 2', phone:'+7 (959) 538-39-32', n:5,
+       alts:['Учебный класс за стеклянной стеной','Учебный класс с компьютерами','Класс с маркерной доской и экраном','Учебный класс с экраном','Учебный класс с компьютерами у окна']},
+      {id:'lisichansk-2', name:'Лисичанск', kind:'Филиал', addr:'пр. Ленина, д. 115', map:'Лисичанск, проспект Ленина, 115', phone:'+7 (959) 538-39-32', n:4,
+       alts:['Вход в автошколу на пр. Ленина, 115','Вход и баннер автошколы','Учебный класс с компьютерами и проектором','Приёмная автошколы']}
+    ];
+    var tabs=$('#ds-br-tabs'); if(!tabs) return;
+    var img=$('#ds-br-img'), main=$('#ds-br-main'), thumbs=$('#ds-br-thumbs'), city=0, pic=0;
+    var lb=$('#ds-br-lb'), lbImg=$('#ds-br-lb-img'), lbCap=$('#ds-br-lb-cap'), lastFocus=null;
+    function src(c,i,small){ return BASE+c.id+'-'+(i+1)+(small?'-s':'')+'.webp'; }
+    BR.forEach(function(c,i){
+      var b=document.createElement('button'); b.type='button'; b.className='ds-br-tab'; b.setAttribute('role','tab'); b.id='ds-br-tab-'+c.id;
+      b.setAttribute('aria-controls','ds-br-panel');
+      b.innerHTML='<b>'+c.name+'</b><small>'+c.addr.replace(/, помещение.*$/,'')+'</small>';
+      b.addEventListener('click',function(){ showCity(i); });
+      b.addEventListener('keydown',function(e){ if(e.key==='ArrowRight'||e.key==='ArrowLeft'){ e.preventDefault(); var n=(i+(e.key==='ArrowRight'?1:-1)+BR.length)%BR.length; showCity(n); tabs.children[n].focus(); } });
+      tabs.appendChild(b);
+    });
+    function showPic(i, instant){
+      var c=BR[city]; pic=(i+c.n)%c.n;
+      var set=function(){ img.src=src(c,pic); img.alt=c.alts[pic]+' — '+c.name; };
+      if(instant||reduce){ set(); } else { main.classList.add('ds-fade'); setTimeout(function(){ set(); img.onload=function(){ main.classList.remove('ds-fade'); }; setTimeout(function(){ main.classList.remove('ds-fade'); },400); },180); }
+      $('#ds-br-cur').textContent=('0'+(pic+1)).slice(-2);
+      [].forEach.call(thumbs.children,function(t,k){ t.setAttribute('aria-current',k===pic?'true':'false'); });
+      if(!lb.hidden){ lbImg.src=src(c,pic); lbImg.alt=img.alt; lbCap.textContent=c.name+' · '+c.alts[pic]+' · '+(pic+1)+' / '+c.n; }
     }
-    function restart(){ clearTimeout(timer); if(!reduce && !inEditor) timer=setTimeout(function(){ go(cur+1); },6000); }
-    $('#ds-rev-prev').addEventListener('click',function(){go(cur-1);});
-    $('#ds-rev-next').addEventListener('click',function(){go(cur+1);});
-    card.addEventListener('mouseenter',function(){ clearTimeout(timer); dots.classList.add('ds-paused'); });
-    card.addEventListener('mouseleave',function(){ dots.classList.remove('ds-paused'); restart(); });
-    var tx=0; card.addEventListener('touchstart',function(e){tx=e.touches[0].clientX;},{passive:true});
-    card.addEventListener('touchend',function(e){ var d=e.changedTouches[0].clientX-tx; if(Math.abs(d)>50) go(cur+(d<0?1:-1)); });
-    go(0);
+    function showCity(i){
+      city=i; var c=BR[i];
+      [].forEach.call(tabs.children,function(t,k){ t.setAttribute('aria-selected',k===i?'true':'false'); t.tabIndex=k===i?0:-1; });
+      $('#ds-br-panel').setAttribute('aria-labelledby','ds-br-tab-'+c.id);
+      $('#ds-br-city').textContent=c.name; $('#ds-br-kind').textContent=c.kind; $('#ds-br-addr').textContent='г. '+c.name+', '+c.addr;
+      var ph=$('#ds-br-phone'); ph.textContent=c.phone; ph.href='tel:'+c.phone.replace(/[^\d+]/g,'');
+      $('#ds-br-route').href='https://yandex.ru/maps/?text='+encodeURIComponent('Луганская Народная Республика, '+c.map);
+      $('#ds-br-sign').firstChild.nodeValue='Записаться в '+(c.name==='Лисичанск'?'Лисичанске':c.name==='Свердловск'?'Свердловске':c.name==='Стаханов'?'Стаханове':c.name==='Алчевск'?'Алчевске':c.name==='Антрацит'?'Антраците':c.name)+' ';
+      $('#ds-br-total').textContent=('0'+c.n).slice(-2);
+      thumbs.innerHTML='';
+      for(var k=0;k<c.n;k++){ (function(k){ var t=document.createElement('button'); t.type='button'; t.setAttribute('aria-label','Фото '+(k+1)+': '+c.alts[k]); t.innerHTML='<img src="'+src(c,k,true)+'" alt="" loading="lazy" decoding="async" width="480" height="360">'; t.addEventListener('click',function(){ showPic(k); }); thumbs.appendChild(t); })(k); }
+      showPic(0,true);
+    }
+    $('#ds-br-prev').addEventListener('click',function(){ showPic(pic-1); });
+    $('#ds-br-next').addEventListener('click',function(){ showPic(pic+1); });
+    var tx=0; main.addEventListener('touchstart',function(e){ tx=e.touches[0].clientX; },{passive:true});
+    main.addEventListener('touchend',function(e){ var d=e.changedTouches[0].clientX-tx; if(Math.abs(d)>45){ main.dataset.swiped='1'; showPic(pic+(d<0?1:-1)); } });
+    function openLb(){ lastFocus=document.activeElement; lb.hidden=false; document.documentElement.style.overflow='hidden'; showPic(pic,true); $('#ds-br-lb-close').focus(); }
+    function closeLb(){ lb.hidden=true; document.documentElement.style.overflow=''; if(lastFocus) lastFocus.focus(); }
+    main.addEventListener('click',function(){ if(main.dataset.swiped){ delete main.dataset.swiped; return; } openLb(); });
+    $('#ds-br-lb-close').addEventListener('click',closeLb);
+    $('#ds-br-lb-prev').addEventListener('click',function(){ showPic(pic-1,true); });
+    $('#ds-br-lb-next').addEventListener('click',function(){ showPic(pic+1,true); });
+    lb.addEventListener('click',function(e){ if(e.target===lb) closeLb(); });
+    document.addEventListener('keydown',function(e){ if(lb.hidden) return; if(e.key==='Escape') closeLb(); else if(e.key==='ArrowRight') showPic(pic+1,true); else if(e.key==='ArrowLeft') showPic(pic-1,true); else if(e.key==='Tab'){ var f=[].slice.call(lb.querySelectorAll('button')); var a=f.indexOf(document.activeElement); if(e.shiftKey&&a<=0){ e.preventDefault(); f[f.length-1].focus(); } else if(!e.shiftKey&&a===f.length-1){ e.preventDefault(); f[0].focus(); } } });
+    var lx=0; lb.addEventListener('touchstart',function(e){ lx=e.touches[0].clientX; },{passive:true});
+    lb.addEventListener('touchend',function(e){ var d=e.changedTouches[0].clientX-lx; if(Math.abs(d)>45) showPic(pic+(d<0?1:-1),true); });
+    showCity(0);
   })();
 
   /* FAQ */
