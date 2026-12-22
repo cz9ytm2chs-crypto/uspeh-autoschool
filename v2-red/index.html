@@ -1927,6 +1927,8 @@ body .elementor-element.elementor-element-d5f0a11{display:none !important;}
        alts:['Учебный автомобиль у здания автошколы','Здание автошколы и учебный автомобиль','Учебный класс с компьютерами для тестов','Учебный класс с проектором','Класс со стендом дорожных знаков']},
       {id:'stakhanov', name:'Стаханов', kind:'Филиал', addr:'ул. Дзержинского, д. 17', map:'Стаханов, улица Дзержинского, 17', phone:'+7 (959) 992-03-13', n:5,
        alts:['Вход в автошколу','Учебный класс с проектором и стендом жестов регулировщика','Класс с плакатом «Дорожное движение в городе»','Класс со стендом дорожных знаков','Учебный класс с компьютерами']},
+      {id:'rovenki', name:'Ровеньки', kind:'Филиал', addr:'ул. Шевченко, д. 26', map:'Ровеньки, улица Шевченко, 26', phone:'+7 (959) 992-56-34', n:3,
+       alts:['Вход в автошколу на ул. Шевченко, 26','Класс с компьютерами и стендом дорожных знаков','Учебный класс с проектором и компьютерами']},
       {id:'alchevsk', name:'Алчевск', kind:'Филиал', addr:'ул. Кирова, д. 4Е, помещение 4', map:'Алчевск, улица Кирова, 4Е', phone:'+7 (959) 538-39-31', n:4,
        alts:['Вход в автошколу на ул. Кирова, 4Е','Здание автошколы и учебные автомобили','Большой учебный класс с компьютерами','Учебный класс со стендом жестов регулировщика']},
       {id:'lisichansk-1', name:'Лисичанск', kind:'Филиал', addr:'квартал 40 лет Победы, 2', map:'Лисичанск, квартал 40 лет Победы, 2', phone:'+7 (959) 538-39-32', n:5,
@@ -1961,7 +1963,7 @@ body .elementor-element.elementor-element-d5f0a11{display:none !important;}
       $('#ds-br-city').textContent=c.name; $('#ds-br-kind').textContent=c.kind; $('#ds-br-addr').textContent='г. '+c.name+', '+c.addr;
       var ph=$('#ds-br-phone'); ph.textContent=c.phone; ph.href='tel:'+c.phone.replace(/[^\d+]/g,'');
       $('#ds-br-route').href='https://yandex.ru/maps/?text='+encodeURIComponent('Луганская Народная Республика, '+c.map);
-      $('#ds-br-sign').firstChild.nodeValue='Записаться в '+(c.name==='Лисичанск'?'Лисичанске':c.name==='Свердловск'?'Свердловске':c.name==='Стаханов'?'Стаханове':c.name==='Алчевск'?'Алчевске':c.name==='Антрацит'?'Антраците':c.name)+' ';
+      $('#ds-br-sign').firstChild.nodeValue='Записаться в '+(c.name==='Лисичанск'?'Лисичанске':c.name==='Свердловск'?'Свердловске':c.name==='Стаханов'?'Стаханове':c.name==='Алчевск'?'Алчевске':c.name==='Антрацит'?'Антраците':c.name==='Ровеньки'?'Ровеньках':c.name)+' ';
       $('#ds-br-total').textContent=('0'+c.n).slice(-2);
       thumbs.innerHTML='';
       for(var k=0;k<c.n;k++){ (function(k){ var t=document.createElement('button'); t.type='button'; t.setAttribute('aria-label','Фото '+(k+1)+': '+c.alts[k]); t.innerHTML='<img src="'+src(c,k,true)+'" alt="" loading="lazy" decoding="async" width="480" height="360">'; t.addEventListener('click',function(){ showPic(k); }); thumbs.appendChild(t); })(k); }
