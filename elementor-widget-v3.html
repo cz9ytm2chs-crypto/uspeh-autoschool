@@ -682,6 +682,7 @@
 
   /* форма */
   var form=$('#u3-form'), phone=$('#u3-phone'), name=$('#u3-name');
+  var started=false; form.addEventListener('focusin',function(){ if(started) return; started=true; if(window.ym&&METRIKA_ID) try{ ym(+METRIKA_ID,'reachGoal','form_open'); }catch(e){} }); /* цель «Начал заполнять форму» */
   phone.addEventListener('input',function(){
     var d=phone.value.replace(/\D/g,''); if(d[0]==='8') d='7'+d.slice(1); if(d&&d[0]!=='7') d='7'+d; d=d.slice(0,11);
     var r='+7'; if(d.length>1) r+=' ('+d.slice(1,4); if(d.length>=4) r+=') '+d.slice(4,7); if(d.length>=7) r+='-'+d.slice(7,9); if(d.length>=9) r+='-'+d.slice(9,11);

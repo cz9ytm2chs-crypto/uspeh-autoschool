@@ -1749,6 +1749,7 @@
   var modal=$('#ds-modal'), form=$('#ds-form'), ok=$('#ds-success'), lastFocus=null, leadSource='';
   function openForm(program, source){
     lastFocus=document.activeElement; closeMenu(); leadSource=source||'';
+    if(window.ym && DS_METRIKA_ID) try{ ym(+DS_METRIKA_ID,'reachGoal','form_open'); }catch(e){} /* цель «Открыл форму» */
     var er=$('#ds-form-err'); if(er) er.style.display='none';
     form.style.display=''; ok.classList.remove('ds-show'); form.reset();
     if(program){ var sel=$('#ds-f-prog'); for(var i=0;i<sel.options.length;i++){ if(sel.options[i].text===program) sel.selectedIndex=i; } }
