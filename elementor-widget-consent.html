@@ -1,0 +1,82 @@
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@700;800&family=Golos+Text:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap">
+<style>
+#us-legal{--y:#FFC400;--ink:#141517;--paper:#EEEEEB;--line:rgba(20,21,23,.13);--muted:#5C6066;--ochre:#735600;--disp:'Unbounded',system-ui,sans-serif;--body:'Golos Text',system-ui,sans-serif;--mono:'JetBrains Mono',ui-monospace,monospace;--pad:clamp(16px,4vw,48px);font-family:var(--body);color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased;line-height:1.6;}
+#us-legal *,#us-legal *::before,#us-legal *::after{box-sizing:border-box;margin:0;padding:0;}
+#us-legal a,#us-legal a:visited{color:inherit;}
+#us-legal h1,#us-legal h2,#us-legal p,#us-legal li{color:inherit;font-family:inherit;}
+#us-legal :focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:6px;}
+#us-legal .ul-top :focus-visible,#us-legal .ul-hero :focus-visible,#us-legal .ul-foot :focus-visible{outline-color:var(--y);}
+#us-legal .ul-wrap{max-width:1240px;margin:0 auto;padding:0 var(--pad);}
+#us-legal .ul-top{background:var(--ink);color:#F2F2EE;border-bottom:1px solid rgba(242,242,238,.1);}
+#us-legal .ul-top .ul-wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px;}
+#us-legal .ul-brand{display:flex;align-items:center;gap:12px;font-family:var(--disp);font-weight:800;font-size:18px;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;}
+#us-legal .ul-brand img{width:40px;height:40px;border-radius:10px;display:block;}
+#us-legal .ul-brand small{display:block;font-family:var(--body);font-weight:500;font-size:10px;letter-spacing:.24em;color:rgba(242,242,238,.6);line-height:1;margin-bottom:3px;}
+#us-legal .ul-nav{display:flex;align-items:center;gap:8px 20px;}
+#us-legal .ul-nav a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;font-size:15px;text-decoration:none;}
+#us-legal .ul-nav .ul-tel{white-space:nowrap;padding:0 16px;border-radius:8px;background:var(--y);color:var(--ink);font-family:var(--disp);font-weight:700;font-size:14px;}
+#us-legal .ul-hero{background:var(--ink);color:#F2F2EE;padding:clamp(44px,6vw,84px) 0 clamp(36px,4.5vw,56px);position:relative;}
+#us-legal .ul-hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:6px;background:repeating-linear-gradient(90deg,var(--y) 0 56px,transparent 56px 96px);}
+#us-legal .ul-eyebrow{display:flex;align-items:center;gap:14px;font-family:var(--mono);font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:rgba(242,242,238,.7);}
+#us-legal .ul-eyebrow::before{content:"";width:34px;height:2px;background:repeating-linear-gradient(90deg,var(--y) 0 8px,transparent 8px 13px);}
+#us-legal h1{margin-top:20px;font-family:var(--disp);font-weight:800;text-transform:uppercase;font-size:clamp(24px,4.6vw,56px);line-height:1.04;letter-spacing:-.03em;color:#F2F2EE;max-width:18ch;overflow-wrap:break-word;hyphens:auto;}
+#us-legal .ul-lead{margin-top:18px;max-width:620px;font-size:clamp(16px,1.3vw,18px);color:rgba(242,242,238,.78);}
+#us-legal .ul-meta{margin-top:22px;display:inline-flex;align-items:center;gap:10px;padding:8px 14px;border-radius:8px;background:rgba(242,242,238,.08);font-family:var(--mono);font-size:13px;color:#F2F2EE;}
+#us-legal .ul-meta b{color:var(--y);font-weight:700;}
+#us-legal .ul-body{padding:clamp(36px,5vw,72px) 0 clamp(56px,7vw,96px);}
+#us-legal .ul-text{max-width:760px;font-size:16.5px;}
+#us-legal .ul-text h2{margin:44px 0 14px;font-family:var(--disp);font-weight:700;font-size:clamp(18px,1.8vw,23px);line-height:1.25;letter-spacing:-.015em;padding-top:18px;border-top:1px solid var(--line);}
+#us-legal .ul-text h2:first-child{margin-top:0;}
+#us-legal .ul-text p{margin:0 0 14px;}
+#us-legal .ul-text ul{margin:0 0 14px 1.2em;}
+#us-legal .ul-text li{margin:0 0 6px;}
+#us-legal .ul-text a{text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere;}
+#us-legal .ul-side{margin-top:clamp(36px,4vw,48px);max-width:760px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;padding:22px clamp(18px,3vw,28px);border-radius:10px;background:var(--ink);color:#F2F2EE;}
+#us-legal .ul-side p{margin:0;font-size:15px;color:rgba(242,242,238,.82);}
+#us-legal .ul-side a{display:inline-flex;align-items:center;min-height:48px;padding:0 18px;border-radius:8px;background:var(--y);color:var(--ink);font-family:var(--disp);font-weight:700;font-size:14px;text-decoration:none;white-space:nowrap;}
+#us-legal .ul-foot{background:var(--ink);color:rgba(242,242,238,.7);font-size:13.5px;}
+#us-legal .ul-foot .ul-wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between;padding-top:20px;padding-bottom:20px;}
+#us-legal .ul-foot a{display:inline-block;padding:12px 0;text-decoration:underline;text-underline-offset:3px;}
+@media (max-width:520px){ #us-legal .ul-nav .ul-home{display:none;} #us-legal .ul-brand{font-size:15px;gap:10px;} #us-legal .ul-brand img{width:36px;height:36px;} #us-legal .ul-nav .ul-tel{padding:0 12px;font-size:13px;} #us-legal .ul-text{font-size:16px;} #us-legal .ul-side a{width:100%;justify-content:center;} }
+@media (max-width:350px){ #us-legal .ul-brand span{display:none;} }
+</style>
+<div id="us-legal">
+  <header class="ul-top"><div class="ul-wrap"><a class="ul-brand" href="/" aria-label="Автошкола «Успех» — на главную"><img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAUDBAQEAwUEBAQFBQUGBwwIBwcHBw8LCwkMEQ8SEhEPERETFhwXExQaFRERGCEYGh0dHx8fExciJCIeJBweHx7/2wBDAQUFBQcGBw4ICA4eFBEUHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh7/wgARCABAAEADASIAAhEBAxEB/8QAGwAAAgIDAQAAAAAAAAAAAAAAAwQBAgAFBgf/xAAaAQACAwEBAAAAAAAAAAAAAAACAwABBQQG/9oADAMBAAIQAxAAAAHz5pBnK9+7qZEaSWqWCU6tl9yVg4/Fnd6jvZfLI9nxFMJA60Y2qtWnImLGMCclBTeWkeG6pzb4AkA7Ii1JPmYoCtH/AP/EAB8QAAIDAQADAQEBAAAAAAAAAAABAgMEERASEwUUMf/aAAgBAQABBQKLIsst9KkOTZFCExEWWT9pf6IR06IlLiR+dis12780smnx06IRhsy0YP1Hjvy+OiQodrVM3L4N3WUfMtqdUrap1eOGa2VFlVzjON0a7/q/lt1f02adMtKVTHEaGPwonUj2JokMbOnTp0//xAAdEQACAwADAQEAAAAAAAAAAAAAAQIDEQQTITES/9oACAEDAQE/AePacrk9lnhBa9ZXb+RWvMiN9Vblmsouco61hK06Wl4SUjWiCss+IvrUC6WCa+sfJP/EABoRAAIDAQEAAAAAAAAAAAAAAAABAhESEDH/2gAIAQIBAT8BkiMaQxoyeslGmUa66QmRXMH/xAArEAACAQMBBgQHAAAAAAAAAAABAhEAAyExEBITICJBBFJh8DAyM1GBsdH/2gAIAQEABj8C2Y1OmzGBzeg542BVUxMU1phEHkxtvA3WHiIi1uz0nzT7xVrdvvc8SPqOyxvH7++3KzBDC6mdK4YtNvbs66etC1wpcnEMNKUtawzYhwfxQW4gmSPnFRctspmMnbvqAcRB0py44nEEPJ170Llu2FjtM0iQOhi36/lb5QjJJ6ppAyCUwseXsK6jHNmsfC//xAAiEAEAAgICAQUBAQAAAAAAAAABABEhMRBRQWFxgZHwsdH/2gAIAQEAAT8h4K4t4ooFrRMD/o4MZXHxZj0CZ3+oOBwOYRtguP8AiGHbo/eBj30xn9+Ely4xrX2g4uGuiGBwdofCvMobDMWrXLVKlezxLix4Ds2j1jVxzgvMna3RXfcqAWQcfLUuaCOwqrw85ICFaAz7NaqAUw9TJvHzFhNrhbYVnk8+0pXlBrslr7sGAHAl3axN/MowwR7WGRxULGW6OpRE118fwne4jT6Nso5Kiy7LogWjUYo5SIUjLDH/2gAMAwEAAgADAAAAEO8WPcuEKL+iNeUuUv/EACARAAIBBAIDAQAAAAAAAAAAAAABESExQVFhkaHB0eH/2gAIAQMBAT8QiaKtUlRe2OmZYi0Syti0mgtv4Jco7p4/NcckFipJUSlNY89jbSjc+siy4/HboSiE1Eu7wOiFY//EABgRAQEBAQEAAAAAAAAAAAAAAAEAETEh/9oACAECAQE/EJ6Eg8LS61gzNwiwHYuF9hLBl2Zm0keET//EACIQAQADAAMAAgIDAQAAAAAAAAEAESExQVEQYXGBkaHR8f/aAAgBAQABPxDSbmxH0a3nr+iHFjlYLt49/lKZUfP9AuGtv7H2bDkOPEIyYlUycxkmw5a+Edl8HBGvJXF2aVnCr0jqURsKukqy6LKRHtHcKHMad/DfC/lFW1t7WEEuo3CLi3YNL6Bu1zmJCC5NrgGOAqcIFLufb8W2mRr41QllIVdKVfFp6QHrOMNCtoRGIqmxG8TVUVKr0W1yo224QnkLnIv7MhdkD4maG65Wr2M18kLV0KbVNM3mFeZ+4ocTiP8AnQG2EabYoXC+nIBxHTWbxo3DdnRCUVU3XSjCVTzRLCEfor/LABVSI2WBTn2ETsrifT3rS4KK5RFg+P8AhPBKpj4N6nIHgcv+Skw91y/lj+s3ZGEVrGKXYWjH3uI9z7Ys/9k=" alt="" width="40" height="40"><span><small>Автошкола</small>Успех</span></a><nav class="ul-nav" aria-label="Навигация"><a class="ul-home" href="/">← На главную</a><a class="ul-tel" href="tel:+79592912800">+7 (959) 291-28-00</a></nav></div></header>
+  <section class="ul-hero"><div class="ul-wrap">
+    <p class="ul-eyebrow">Документы</p>
+    <h1>Согласие на обработку персональных данных</h1>
+    <p class="ul-lead">Текст согласия, которое вы даёте, когда отмечаете галочку и отправляете заявку на сайте.</p>
+    <p class="ul-meta">Редакция от <b>20 декабря 2026 г.</b></p>
+  </div></section>
+  <div class="ul-body"><div class="ul-wrap">
+    <article class="ul-text"><p>Отмечая галочку «Даю согласие на обработку персональных данных» и отправляя заявку на сайте https://uspeh-81.ru (далее — Сайт), я, действуя свободно, своей волей и в своём интересе, в соответствии со статьёй 9 Федерального закона от 27.07.2006 № 152-ФЗ «О персональных данных» даю согласие на обработку моих персональных данных на следующих условиях.</p>
+
+<h2>1. Оператор</h2>
+<p>Индивидуальный предприниматель Воробьева Юлия Анатольевна (ИП Воробьева Ю. А.), ИНН 616305669738, ОГРНИП 325940100013289, адрес: 294806, Луганская Народная Республика, г. Свердловск, ул. Почтовая, д. 12, помещение литера «А» (далее — Оператор).</p>
+
+<h2>2. Субъект персональных данных</h2>
+<p>Лицо, отправившее заявку на Сайте, — под именем и номером телефона, указанными им в форме заявки.</p>
+
+<h2>3. Цель обработки</h2>
+<p>Обработка моей заявки: связь со мной по телефону или в мессенджере для консультации по обучению вождению, записи на обучение и согласования времени занятий.</p>
+
+<h2>4. Перечень персональных данных</h2>
+<p>Имя; номер телефона; выбранная программа обучения; а также сведения, передаваемые вместе с заявкой: адрес страницы Сайта, название нажатой кнопки, дата и время отправки заявки.</p>
+
+<h2>5. Действия с персональными данными и способы обработки</h2>
+<p>Сбор, запись, систематизация, накопление, хранение, уточнение (обновление, изменение), извлечение, использование, блокирование, удаление, уничтожение. Обработка ведётся с использованием средств автоматизации и без них. Персональные данные хранятся в базах данных на территории Российской Федерации и не передаются за её пределы.</p>
+
+<h2>6. Лица, которым может быть поручена обработка</h2>
+<p>АО «ТаймВэб» (196006, г. Санкт-Петербург, ул. Заставская, д. 22, корп. 2, лит. А) — хостинг-провайдер, на серверах которого размещён Сайт. Иным третьим лицам персональные данные не передаются, кроме случаев, предусмотренных законодательством Российской Федерации.</p>
+
+<h2>7. Срок действия согласия и порядок его отзыва</h2>
+<p>Согласие действует до достижения цели обработки, но не более 1 (одного) года с момента отправки заявки, либо до его отзыва.</p>
+<p>Я могу отозвать согласие в любой момент, направив Оператору заявление по электронной почте avto_school_yspex@mail.ru или письмом по адресу: 294806, Луганская Народная Республика, г. Свердловск, ул. Почтовая, д. 12, помещение литера «А». После получения отзыва Оператор прекращает обработку и уничтожает персональные данные в срок, установленный статьёй 21 Федерального закона № 152-ФЗ, если иное не предусмотрено законом.</p>
+
+<h2>8. Прочее</h2>
+<p>Порядок обработки персональных данных подробно описан в <a href="/privacy-policy/">Политике конфиденциальности</a>. Подтверждаю, что указанные мной данные принадлежат мне.</p></article>
+    <div class="ul-side"><p>Остались вопросы о персональных данных? Позвоните — ответим.</p><a href="tel:+79592912800">+7 (959) 291-28-00</a></div>
+  </div></div>
+  <footer class="ul-foot"><div class="ul-wrap"><span>© 2026 Автошкола «Успех» · ИП Воробьева Ю. А., ИНН 616305669738</span><span><a href="/privacy-policy/">Политика конфиденциальности</a> · <a href="/документы/">Документы</a></span></div></footer>
+</div>

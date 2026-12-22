@@ -1,0 +1,107 @@
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@700;800&family=Golos+Text:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap">
+<style>
+#us-legal{--y:#FFC400;--ink:#141517;--paper:#EEEEEB;--line:rgba(20,21,23,.13);--muted:#5C6066;--ochre:#735600;--disp:'Unbounded',system-ui,sans-serif;--body:'Golos Text',system-ui,sans-serif;--mono:'JetBrains Mono',ui-monospace,monospace;--pad:clamp(16px,4vw,48px);font-family:var(--body);color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased;line-height:1.6;}
+#us-legal *,#us-legal *::before,#us-legal *::after{box-sizing:border-box;margin:0;padding:0;}
+#us-legal a,#us-legal a:visited{color:inherit;}
+#us-legal h1,#us-legal h2,#us-legal p,#us-legal li{color:inherit;font-family:inherit;}
+#us-legal :focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:6px;}
+#us-legal .ul-top :focus-visible,#us-legal .ul-hero :focus-visible,#us-legal .ul-foot :focus-visible{outline-color:var(--y);}
+#us-legal .ul-wrap{max-width:1240px;margin:0 auto;padding:0 var(--pad);}
+#us-legal .ul-top{background:var(--ink);color:#F2F2EE;border-bottom:1px solid rgba(242,242,238,.1);}
+#us-legal .ul-top .ul-wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px;}
+#us-legal .ul-brand{display:flex;align-items:center;gap:12px;font-family:var(--disp);font-weight:800;font-size:18px;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;}
+#us-legal .ul-brand img{width:40px;height:40px;border-radius:10px;display:block;}
+#us-legal .ul-brand small{display:block;font-family:var(--body);font-weight:500;font-size:10px;letter-spacing:.24em;color:rgba(242,242,238,.6);line-height:1;margin-bottom:3px;}
+#us-legal .ul-nav{display:flex;align-items:center;gap:8px 20px;}
+#us-legal .ul-nav a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;font-size:15px;text-decoration:none;}
+#us-legal .ul-nav .ul-tel{white-space:nowrap;padding:0 16px;border-radius:8px;background:var(--y);color:var(--ink);font-family:var(--disp);font-weight:700;font-size:14px;}
+#us-legal .ul-hero{background:var(--ink);color:#F2F2EE;padding:clamp(44px,6vw,84px) 0 clamp(36px,4.5vw,56px);position:relative;}
+#us-legal .ul-hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:6px;background:repeating-linear-gradient(90deg,var(--y) 0 56px,transparent 56px 96px);}
+#us-legal .ul-eyebrow{display:flex;align-items:center;gap:14px;font-family:var(--mono);font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:rgba(242,242,238,.7);}
+#us-legal .ul-eyebrow::before{content:"";width:34px;height:2px;background:repeating-linear-gradient(90deg,var(--y) 0 8px,transparent 8px 13px);}
+#us-legal h1{margin-top:20px;font-family:var(--disp);font-weight:800;text-transform:uppercase;font-size:clamp(24px,4.6vw,56px);line-height:1.04;letter-spacing:-.03em;color:#F2F2EE;max-width:18ch;overflow-wrap:break-word;hyphens:auto;}
+#us-legal .ul-lead{margin-top:18px;max-width:620px;font-size:clamp(16px,1.3vw,18px);color:rgba(242,242,238,.78);}
+#us-legal .ul-meta{margin-top:22px;display:inline-flex;align-items:center;gap:10px;padding:8px 14px;border-radius:8px;background:rgba(242,242,238,.08);font-family:var(--mono);font-size:13px;color:#F2F2EE;}
+#us-legal .ul-meta b{color:var(--y);font-weight:700;}
+#us-legal .ul-body{padding:clamp(36px,5vw,72px) 0 clamp(56px,7vw,96px);}
+#us-legal .ul-text{max-width:760px;font-size:16.5px;}
+#us-legal .ul-text h2{margin:44px 0 14px;font-family:var(--disp);font-weight:700;font-size:clamp(18px,1.8vw,23px);line-height:1.25;letter-spacing:-.015em;padding-top:18px;border-top:1px solid var(--line);}
+#us-legal .ul-text h2:first-child{margin-top:0;}
+#us-legal .ul-text p{margin:0 0 14px;}
+#us-legal .ul-text ul{margin:0 0 14px 1.2em;}
+#us-legal .ul-text li{margin:0 0 6px;}
+#us-legal .ul-text a{text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere;}
+#us-legal .ul-side{margin-top:clamp(36px,4vw,48px);max-width:760px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;padding:22px clamp(18px,3vw,28px);border-radius:10px;background:var(--ink);color:#F2F2EE;}
+#us-legal .ul-side p{margin:0;font-size:15px;color:rgba(242,242,238,.82);}
+#us-legal .ul-side a{display:inline-flex;align-items:center;min-height:48px;padding:0 18px;border-radius:8px;background:var(--y);color:var(--ink);font-family:var(--disp);font-weight:700;font-size:14px;text-decoration:none;white-space:nowrap;}
+#us-legal .ul-foot{background:var(--ink);color:rgba(242,242,238,.7);font-size:13.5px;}
+#us-legal .ul-foot .ul-wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between;padding-top:20px;padding-bottom:20px;}
+#us-legal .ul-foot a{display:inline-block;padding:12px 0;text-decoration:underline;text-underline-offset:3px;}
+@media (max-width:520px){ #us-legal .ul-nav .ul-home{display:none;} #us-legal .ul-brand{font-size:15px;gap:10px;} #us-legal .ul-brand img{width:36px;height:36px;} #us-legal .ul-nav .ul-tel{padding:0 12px;font-size:13px;} #us-legal .ul-text{font-size:16px;} #us-legal .ul-side a{width:100%;justify-content:center;} }
+@media (max-width:350px){ #us-legal .ul-brand span{display:none;} }
+</style>
+<div id="us-legal">
+  <header class="ul-top"><div class="ul-wrap"><a class="ul-brand" href="/" aria-label="Автошкола «Успех» — на главную"><img src="data:image/jpeg;base64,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" alt="" width="40" height="40"><span><small>Автошкола</small>Успех</span></a><nav class="ul-nav" aria-label="Навигация"><a class="ul-home" href="/">← На главную</a><a class="ul-tel" href="tel:+79592912800">+7 (959) 291-28-00</a></nav></div></header>
+  <section class="ul-hero"><div class="ul-wrap">
+    <p class="ul-eyebrow">Документы</p>
+    <h1>Политика конфиденциальности</h1>
+    <p class="ul-lead">Как автошкола «Успех» собирает, хранит и защищает персональные данные посетителей сайта и учеников.</p>
+    <p class="ul-meta">Редакция от <b>20 декабря 2026 г.</b></p>
+  </div></section>
+  <div class="ul-body"><div class="ul-wrap">
+    <article class="ul-text"><h2>1. Общие положения</h2>
+<p>1.1. Настоящая Политика в отношении обработки персональных данных (далее — Политика) разработана в соответствии с Федеральным законом от 27.07.2006 № 152-ФЗ «О персональных данных» и определяет порядок обработки и меры по защите персональных данных посетителей сайта https://uspeh-81.ru (далее — Сайт).</p>
+<p>1.2. Оператор персональных данных (далее — Оператор): Индивидуальный предприниматель Воробьева Юлия Анатольевна (ИП Воробьева Ю. А.), ИНН 616305669738, ОГРНИП 325940100013289, адрес: 294806, Луганская Народная Республика, г. Свердловск, ул. Почтовая, д. 12, помещение литера «А». Адрес электронной почты для обращений по вопросам персональных данных: avto_school_yspex@mail.ru, телефон: +7 (959) 291-28-00.</p>
+<p>1.3. Политика применяется ко всей информации, которую Оператор может получить о посетителях Сайта. Политика опубликована в свободном доступе на Сайте.</p>
+
+<h2>2. Основные понятия</h2>
+<p>Персональные данные — любая информация, относящаяся прямо или косвенно к определённому или определяемому физическому лицу (субъекту персональных данных). Обработка персональных данных — любое действие (операция) или совокупность действий с персональными данными, совершаемых с использованием средств автоматизации или без них. Иные понятия используются в значениях, установленных Федеральным законом № 152-ФЗ.</p>
+
+<h2>3. Какие данные мы обрабатываем</h2>
+<p>3.1. Данные, которые посетитель указывает в форме заявки на Сайте: имя; номер телефона; выбранная программа обучения.</p>
+<p>3.2. Служебные сведения, которые передаются вместе с заявкой: адрес страницы, с которой отправлена заявка; название нажатой кнопки; дата и время отправки и факт дачи согласия.</p>
+<p>3.3. Технические данные, собираемые автоматически при посещении Сайта: файлы cookie, IP-адрес, сведения о браузере и устройстве, данные о посещённых страницах — в объёме, описанном в разделе 7.</p>
+<p>3.4. Оператор не обрабатывает специальные категории персональных данных (сведения о расовой, национальной принадлежности, политических взглядах, религиозных или философских убеждениях, состоянии здоровья, интимной жизни) и биометрические персональные данные через Сайт.</p>
+
+<h2>4. Цели обработки</h2>
+<p>4.1. Обработка заявки посетителя и обратная связь с ним: звонок или сообщение для консультации, записи на обучение, согласования времени занятий.</p>
+<p>4.2. Подготовка к заключению и исполнение договора об оказании образовательных услуг — в случае, если посетитель решит заключить такой договор.</p>
+<p>4.3. Обеспечение работы Сайта, его функций (в том числе версии для слабовидящих и карты) и анализ посещаемости в обезличенном виде для улучшения Сайта.</p>
+
+<h2>5. Правовые основания обработки</h2>
+<p>5.1. Согласие субъекта персональных данных на обработку его персональных данных (п. 1 ч. 1 ст. 6 Федерального закона № 152-ФЗ), которое оформляется отдельно от настоящей Политики: <a href="/soglasie-na-obrabotku-personalnyh-dannyh/">Согласие на обработку персональных данных</a>.</p>
+<p>5.2. Заключение и исполнение договора, стороной которого является субъект персональных данных (п. 5 ч. 1 ст. 6 Федерального закона № 152-ФЗ).</p>
+<p>5.3. Федеральный закон от 29.12.2012 № 273-ФЗ «Об образовании в Российской Федерации» и иные нормативные правовые акты — в части, относящейся к деятельности Оператора как образовательной организации.</p>
+
+<h2>6. Порядок и условия обработки</h2>
+<p>6.1. Оператор осуществляет следующие действия с персональными данными: сбор, запись, систематизацию, накопление, хранение, уточнение (обновление, изменение), извлечение, использование, блокирование, удаление, уничтожение. Обработка ведётся с использованием средств автоматизации и без них.</p>
+<p>6.2. Заявка с Сайта передаётся Оператору электронным письмом средствами самого Сайта и не передаётся сторонним сервисам приёма форм. Запись, систематизация, накопление, хранение, уточнение и извлечение персональных данных граждан Российской Федерации осуществляются с использованием баз данных, находящихся на территории Российской Федерации. Сайт размещён на серверах АО «ТаймВэб», расположенных на территории Российской Федерации.</p>
+<p>6.3. Трансграничная передача персональных данных Оператором не осуществляется.</p>
+<p>6.4. Оператор не передаёт персональные данные третьим лицам, за исключением случаев, предусмотренных законодательством Российской Федерации, и лиц, которым обработка поручена Оператором на основании договора (например, хостинг-провайдер), при условии соблюдения ими требований Федерального закона № 152-ФЗ.</p>
+<p>6.5. Персональные данные из заявок хранятся не дольше, чем этого требуют цели обработки, но не более 1 (одного) года с момента получения, если посетитель не заключил договор с Оператором, либо до отзыва согласия. Данные лиц, заключивших договор, хранятся в сроки, установленные законодательством Российской Федерации.</p>
+<p>6.6. По достижении целей обработки, истечении срока хранения или при отзыве согласия персональные данные уничтожаются или обезличиваются в сроки, установленные ст. 21 Федерального закона № 152-ФЗ, если иное не предусмотрено законом.</p>
+
+<h2>7. Файлы cookie и сервисы на Сайте</h2>
+<p>7.1. Сайт использует необходимые технические данные, без которых не работают его функции: сохранение выбора посетителя на плашке cookie и настроек версии для слабовидящих (хранятся в браузере посетителя).</p>
+<p>7.2. Только если посетитель нажал «Принять все» на плашке cookie (или кнопку «Показать карту»), на Сайте загружаются:</p>
+<ul>
+<li>Яндекс Карты (ООО «ЯНДЕКС», Россия) — для показа адресов автошколы;</li>
+<li>Яндекс Метрика (ООО «ЯНДЕКС», Россия) — для анализа посещаемости в обезличенном виде, если она подключена на Сайте.</li>
+</ul>
+<p>7.3. Посетитель может в любой момент изменить свой выбор по ссылке «Настройки cookie» внизу Сайта, а также удалить cookie и запретить их сохранение в настройках браузера. Отказ от необязательных cookie не мешает отправить заявку.</p>
+
+<h2>8. Права субъекта персональных данных</h2>
+<p>8.1. Субъект персональных данных вправе: получать сведения, касающиеся обработки его персональных данных; требовать уточнения, блокирования или уничтожения своих персональных данных, если они неполные, устаревшие, неточные, незаконно полученные или не нужны для заявленной цели; отозвать согласие на обработку персональных данных; обжаловать действия или бездействие Оператора в уполномоченный орган по защите прав субъектов персональных данных (Роскомнадзор) или в судебном порядке.</p>
+<p>8.2. Для реализации своих прав субъект может направить Оператору запрос или отзыв согласия по электронной почте avto_school_yspex@mail.ru или письмом по адресу: 294806, Луганская Народная Республика, г. Свердловск, ул. Почтовая, д. 12, помещение литера «А». Оператор отвечает на запросы в сроки, установленные Федеральным законом № 152-ФЗ.</p>
+
+<h2>9. Меры по защите персональных данных</h2>
+<p>Оператор принимает правовые, организационные и технические меры для защиты персональных данных от неправомерного или случайного доступа, уничтожения, изменения, блокирования, копирования, распространения и иных неправомерных действий, в том числе: назначает ответственного за организацию обработки персональных данных; утверждает локальные акты по вопросам обработки и защиты персональных данных; ограничивает доступ к персональным данным; использует защищённое соединение (HTTPS) на Сайте; ведёт учёт машинных носителей и контролирует принимаемые меры.</p>
+
+<h2>10. Заключительные положения</h2>
+<p>10.1. Оператор вправе вносить изменения в настоящую Политику. Новая редакция вступает в силу с момента её размещения на Сайте.</p>
+<p>10.2. Вопросы по настоящей Политике можно направить Оператору по адресу электронной почты avto_school_yspex@mail.ru.</p></article>
+    <div class="ul-side"><p>Остались вопросы о персональных данных? Позвоните — ответим.</p><a href="tel:+79592912800">+7 (959) 291-28-00</a></div>
+  </div></div>
+  <footer class="ul-foot"><div class="ul-wrap"><span>© 2026 Автошкола «Успех» · ИП Воробьева Ю. А., ИНН 616305669738</span><span><a href="/soglasie-na-obrabotku-personalnyh-dannyh/">Согласие на обработку данных</a> · <a href="/документы/">Документы</a></span></div></footer>
+</div>
