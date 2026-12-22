@@ -560,6 +560,12 @@
 #ds-site .ds-field input:focus,#ds-site .ds-field select:focus{box-shadow:inset 0 0 0 1.5px var(--ds-accent);background:rgba(var(--ds-fg),.07);}
 #ds-site .ds-field label{position:absolute;left:20px;top:8px;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--ds-muted);pointer-events:none;}
 #ds-site .ds-field.ds-err input{box-shadow:inset 0 0 0 1.5px #ff3b3b;}
+#ds-site .ds-field-err{display:none;margin:6px 4px 0;font-size:12.5px;line-height:1.35;color:#e5484d;}
+#ds-site .ds-field.ds-err .ds-field-err{display:block;}
+#ds-site .ds-consent-err{margin:0 0 10px 28px;}
+#ds-site .ds-consent-err.ds-show{display:block;}
+#ds-site .ds-hp{position:absolute !important;left:-10000px !important;top:auto;width:1px;height:1px;overflow:hidden;}
+#ds-site .ds-foot-legal{margin:16px 0 0;font-size:12px;line-height:1.5;color:var(--ds-muted);max-width:none;}
 #ds-site .ds-consent{display:flex;gap:10px;align-items:flex-start;font-size:12px;color:var(--ds-muted);margin:6px 0 22px;line-height:1.45;}
 #ds-site .ds-consent input{flex:none;width:18px;height:18px;margin-top:1px;accent-color:var(--ds-accent);-webkit-appearance:auto;appearance:auto;}
 #ds-site .ds-consent a,#ds-site .ds-consent-note a{text-decoration:underline;}
@@ -937,9 +943,10 @@
 #ds-site.ds-v2 .ds-hero-foot div{color:#B9BCC0;}
 #ds-site.ds-v2 .ds-hero-foot b{color:#F2F2EE;}
 #ds-site.ds-v2.ds-light .ds-hero .ds-btn--ghost{color:#F2F2EE;box-shadow:inset 0 0 0 1.5px rgba(242,242,238,.45);}
-#ds-site.ds-v2.ds-light .ds-hero .ds-btn--ghost:hover{color:#141517;background-color:#F2F2EE;box-shadow:none;}
+@media (hover:hover){ #ds-site.ds-v2.ds-light .ds-hero .ds-btn--ghost:hover{color:#F2F2EE;background-color:rgba(242,242,238,.12);box-shadow:inset 0 0 0 1.5px #F2F2EE;} }
+@media (hover:none){ #ds-site.ds-v2.ds-light .ds-hero .ds-btn--ghost:hover{color:#F2F2EE;background-color:transparent;} }
 #ds-site.ds-v2 .ds-hero .ds-btn--ghost .ds-btn-ic{background:rgba(242,242,238,.14);color:#F2F2EE;}
-#ds-site.ds-v2 .ds-hero .ds-btn--ghost:hover .ds-btn-ic{background:#141517;color:#FFC400;}
+@media (hover:hover){ #ds-site.ds-v2 .ds-hero .ds-btn--ghost:hover .ds-btn-ic{background:#FFC400;color:#141517;} }
 /* плашки справа, столбиком */
 #ds-site.ds-v2 .ds-chip{left:auto !important;right:var(--ds-pad) !important;}
 #ds-site.ds-v2 .ds-chip--a{top:auto !important;bottom:calc(110px + 172px) !important;}
@@ -1074,7 +1081,7 @@
 #ds-site.ds-v2 .ds-cta-box{background:#141517;color:#F2F2EE;min-height:0;align-items:center;justify-content:center;text-align:center;}
 #ds-site.ds-v2 .ds-cta-box::before{background:linear-gradient(180deg,rgba(20,21,23,.55),rgba(20,21,23,.85));}
 #ds-site.ds-v2 .ds-cta-bg img{mix-blend-mode:normal;opacity:.5;filter:grayscale(1) contrast(1.1);}
-#ds-site.ds-v2 .ds-cta-box::after{content:"";position:absolute;left:50%;bottom:0;top:0;width:6px;margin-left:-3px;background:repeating-linear-gradient(180deg,rgba(255,196,0,.0) 0 0);}
+#ds-site.ds-v2 .ds-cta-box::after{content:none;display:none;}
 #ds-site.ds-v2 .ds-cta-in{grid-template-columns:1fr !important;justify-items:center;padding:clamp(70px,9vw,130px) clamp(24px,5vw,80px);gap:30px;}
 #ds-site.ds-v2 .ds-cta h2{color:#FFC400;}
 #ds-site.ds-v2 .ds-cta h2 .ds-mask{display:inline-block;margin:0 .12em;}
@@ -1703,6 +1710,8 @@
         <!-- РЕДАКТИРОВАТЬ: ссылка на страницу политики -->
         <span style="display:flex;flex-wrap:wrap;gap:24px"><button type="button" data-ds-a11y-toggle aria-pressed="false" style="display:inline-flex;align-items:center;gap:8px;font-size:13px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg><span data-a11y-label>Версия для слабовидящих</span></button><a href="/privacy-policy/">Политика конфиденциальности</a><button type="button" id="ds-cookie-reset" style="font-size:13px">Настройки cookie</button></span>
       </div>
+      <!-- РЕДАКТИРОВАТЬ: данные продавца и лицензия -->
+      <p class="ds-foot-legal">ИП Воробьева Юлия Анатольевна, ИНН 616305669738, ОГРНИП 325940100013289. Лицензия на образовательную деятельность № Л035-01596-94/02522722 от 24.06.2025.</p>
     </div>
   </footer>
 
@@ -1725,8 +1734,8 @@
         <span class="ds-eyebrow">Заявка</span>
         <h3 id="ds-modal-title">Записаться на обучение</h3>
         <p>Перезвоним в рабочее время (пн–пт, 9:00–18:00) и подберём удобный филиал.</p>
-        <div class="ds-field"><label for="ds-f-name">Имя</label><input id="ds-f-name" name="name" type="text" autocomplete="name" required></div>
-        <div class="ds-field"><label for="ds-f-phone">Телефон</label><input id="ds-f-phone" name="phone" type="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__" required></div>
+        <div class="ds-field"><label for="ds-f-name">Имя</label><input id="ds-f-name" name="name" type="text" autocomplete="name" required aria-describedby="ds-e-name"><span class="ds-field-err" id="ds-e-name">Напишите имя — хотя бы 2 буквы</span></div>
+        <div class="ds-field"><label for="ds-f-phone">Телефон</label><input id="ds-f-phone" name="phone" type="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__" required aria-describedby="ds-e-phone"><span class="ds-field-err" id="ds-e-phone">Введите номер полностью: +7 и ещё 10 цифр</span></div>
         <div class="ds-field"><label for="ds-f-prog">Программа</label>
           <select id="ds-f-prog" name="program">
             <!-- РЕДАКТИРОВАТЬ: варианты обучения в форме заявки -->
@@ -1745,9 +1754,12 @@
           </select>
         </div>
         <!-- РЕДАКТИРОВАТЬ: ссылки на страницы «Согласие на обработку персональных данных» и «Политика конфиденциальности» -->
-        <label class="ds-consent" id="ds-consent"><input type="checkbox" id="ds-f-ok" required> <span>Даю <a href="/soglasie-na-obrabotku-personalnyh-dannyh/" target="_blank" rel="noopener">согласие на обработку персональных данных</a></span></label>
+        <label class="ds-consent" id="ds-consent"><input type="checkbox" id="ds-f-ok" required aria-describedby="ds-e-ok"> <span>Даю <a href="/soglasie-na-obrabotku-personalnyh-dannyh/" target="_blank" rel="noopener">согласие на обработку персональных данных</a></span></label>
+        <span class="ds-field-err ds-consent-err" id="ds-e-ok">Отметьте согласие — без него мы не можем принять заявку</span>
         <p class="ds-consent-note">Как мы обрабатываем данные — в <a href="/privacy-policy/" target="_blank" rel="noopener">политике конфиденциальности</a>.</p>
         <p id="ds-form-err" style="display:none;margin:0 0 14px;padding:12px 14px;border-radius:12px;background:rgba(255,59,59,.12);color:#ff6b6b;font-size:14px;line-height:1.4">Не удалось отправить заявку. Попробуйте ещё раз или позвоните нам: <a href="tel:+79592912800" id="ds-err-phone" style="text-decoration:underline">+7 (959) 291-28-00</a></p>
+        <!-- защита от спама: скрытое поле, люди его не видят и не заполняют -->
+        <div class="ds-hp" aria-hidden="true"><label for="ds-f-site">Ваш сайт</label><input id="ds-f-site" name="website" type="text" tabindex="-1" autocomplete="off"></div>
         <button type="submit" class="ds-btn ds-btn--primary">Отправить заявку <span class="ds-btn-ic"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></button>
       </form>
       <div class="ds-success" id="ds-success">
@@ -2032,9 +2044,10 @@
     var er=$('#ds-form-err'); if(er) er.style.display='none';
     form.style.display=''; ok.classList.remove('ds-show'); form.reset();
     if(program){ var sel=$('#ds-f-prog'); for(var i=0;i<sel.options.length;i++){ if(sel.options[i].text===program) sel.selectedIndex=i; } }
-    modal.classList.add('ds-open'); document.documentElement.style.overflow='hidden';
+    modal.classList.add('ds-open'); document.documentElement.style.overflow='hidden'; formOpenedAt=Date.now();
     setTimeout(function(){ $('#ds-f-name').focus(); },350);
   }
+  var formOpenedAt=Date.now();
   function closeForm(){ modal.classList.remove('ds-open'); document.documentElement.style.overflow=''; if(lastFocus) lastFocus.focus(); }
   $$('[data-ds-open-form]').forEach(function(b){ b.addEventListener('click',function(e){ e.preventDefault(); var sec=b.closest('section,header,footer,.ds-mobile'); var where=sec?(sec.id||sec.className.split(' ')[0]):''; openForm(b.getAttribute('data-ds-program'), b.textContent.replace(/\s+/g,' ').trim()+(where?' ('+where.replace('ds-','')+')':'')); }); });
   $$('[data-ds-close]').forEach(function(b){ b.addEventListener('click',closeForm); });
@@ -2047,15 +2060,19 @@
     var r='+7'; if(d.length>1) r+=' ('+d.slice(1,4); if(d.length>=4) r+=') '+d.slice(4,7); if(d.length>=7) r+='-'+d.slice(7,9); if(d.length>=9) r+='-'+d.slice(9,11);
     phone.value = d.length ? r : '';
   });
+  [['#ds-f-name','input'],['#ds-f-phone','input'],['#ds-f-ok','change']].forEach(function(p){ var f=$(p[0]); f.addEventListener(p[1],function(){ var w=f.id==='ds-f-ok'?$('#ds-consent'):f.parentNode; if(w.classList.contains('ds-err')){ var good = f.id==='ds-f-name' ? f.value.trim().length>=2 : f.id==='ds-f-phone' ? f.value.replace(/\D/g,'').length===11 : f.checked; if(good){ w.classList.remove('ds-err'); f.setAttribute('aria-invalid','false'); if(f.id==='ds-f-ok') $('#ds-e-ok').classList.remove('ds-show'); } } }); });
   form.addEventListener('submit',function(e){
     e.preventDefault();
-    var name=$('#ds-f-name'), valid=true;
-    [name,phone].forEach(function(f){ f.parentNode.classList.remove('ds-err'); });
-    if(name.value.trim().length<2){ name.parentNode.classList.add('ds-err'); valid=false; }
-    if(phone.value.replace(/\D/g,'').length<11){ phone.parentNode.classList.add('ds-err'); valid=false; }
-    $('#ds-consent').classList.remove('ds-err');
-    if(!$('#ds-f-ok').checked){ $('#ds-consent').classList.add('ds-err'); valid=false; }
-    if(!valid) return;
+    var name=$('#ds-f-name'), okBox=$('#ds-f-ok'), valid=true, firstBad=null;
+    function mark(field, wrap, bad){ wrap.classList.toggle('ds-err', bad); field.setAttribute('aria-invalid', bad ? 'true' : 'false'); if(bad && !firstBad) firstBad=field; if(bad) valid=false; }
+    mark(name, name.parentNode, name.value.trim().length<2);
+    mark(phone, phone.parentNode, phone.value.replace(/\D/g,'').length<11);
+    mark(okBox, $('#ds-consent'), !okBox.checked); $('#ds-e-ok').classList.toggle('ds-show', !okBox.checked);
+    if(!valid){ firstBad.focus(); return; }
+    /* защита от спама: заполненное скрытое поле или отправка быстрее 2 секунд — это бот; делаем вид, что всё ок, но ничего не шлём */
+    if($('#ds-f-site').value || Date.now()-formOpenedAt < 2000){ form.style.display='none'; ok.classList.add('ds-show'); return; }
+    /* не чаще одной заявки в минуту с одного браузера */
+    try{ var last=+localStorage.getItem('ds-lead-at')||0; if(Date.now()-last < 60000){ form.style.display='none'; ok.classList.add('ds-show'); return; } }catch(e){}
     var btn=$('button[type=submit]',form), err=$('#ds-form-err');
     var fd=new FormData();
     fd.append('your-name', name.value.trim());
@@ -2068,7 +2085,7 @@
     fd.append('_wpcf7_unit_tag', 'wpcf7-f'+DS_CF7_ID+'-o1');
     fd.append('_wpcf7_container_post', '0');
     fd.append('_wpcf7_locale', 'ru_RU');
-    function done(){ form.style.display='none'; ok.classList.add('ds-show'); btn.disabled=false; btn.style.opacity=''; if(window.ym && DS_METRIKA_ID) try{ ym(+DS_METRIKA_ID,'reachGoal','lead'); }catch(e){} }
+    function done(){ try{ localStorage.setItem('ds-lead-at', String(Date.now())); }catch(e){} form.style.display='none'; ok.classList.add('ds-show'); btn.disabled=false; btn.style.opacity=''; if(window.ym && DS_METRIKA_ID) try{ ym(+DS_METRIKA_ID,'reachGoal','lead'); }catch(e){} }
     function fail(){ btn.disabled=false; btn.style.opacity=''; err.style.display='block'; }
     btn.disabled=true; btn.style.opacity='.6'; err.style.display='none';
     fetch('/wp-json/contact-form-7/v1/contact-forms/'+encodeURIComponent(DS_CF7_ID)+'/feedback',{ method:'POST', body:fd, credentials:'same-origin' })
