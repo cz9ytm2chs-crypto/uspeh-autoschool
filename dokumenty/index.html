@@ -7,13 +7,18 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;700;800&family=Golos+Text:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap">
 <style>
-#us-docs{--y:#FFC400;--ink:#141517;--paper:#EEEEEB;--card:#E3E3DF;--line:rgba(20,21,23,.13);--muted:#5C6066;--ochre:#9A7300;
+#us-docs{--y:#FFC400;--ink:#141517;--paper:#EEEEEB;--card:#E3E3DF;--line:rgba(20,21,23,.13);--muted:#5C6066;--ochre:#735600;
   --disp:'Unbounded',system-ui,sans-serif;--body:'Golos Text',system-ui,sans-serif;--mono:'JetBrains Mono',ui-monospace,monospace;
   --pad:clamp(16px,4vw,48px);font-family:var(--body);color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased;line-height:1.5;}
 #us-docs *,#us-docs *::before,#us-docs *::after{box-sizing:border-box;margin:0;padding:0;}
-#us-docs a{color:inherit;text-decoration:none;}
+#us-docs a,#us-docs a:hover,#us-docs a:focus,#us-docs a:visited{color:inherit;text-decoration:none;box-shadow:none;}
+#us-docs h1,#us-docs p,#us-docs dt,#us-docs dd,#us-docs li{color:inherit;font-family:inherit;}
+#us-docs h1{color:#F2F2EE;font-family:var(--disp);}
+#us-docs details,#us-docs summary{background:none;border:0;}
+#us-docs input{min-height:0;line-height:normal;margin:0;}
 #us-docs .ud-wrap{max-width:1240px;margin:0 auto;padding:0 var(--pad);}
-#us-docs :focus-visible{outline:3px solid var(--y);outline-offset:3px;border-radius:6px;}
+#us-docs :focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:6px;}
+#us-docs .ud-hero :focus-visible,#us-docs .ud-help :focus-visible{outline-color:var(--y);}
 
 /* шапка раздела — асфальт с разметкой */
 #us-docs .ud-hero{background:var(--ink);color:#F2F2EE;padding:clamp(48px,7vw,96px) 0 clamp(40px,5vw,64px);position:relative;overflow:hidden;}
@@ -21,13 +26,14 @@
 #us-docs .ud-eyebrow{display:flex;align-items:center;gap:14px;font-family:var(--mono);font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:rgba(242,242,238,.7);}
 #us-docs .ud-eyebrow::before{content:"";width:34px;height:2px;background:repeating-linear-gradient(90deg,var(--y) 0 8px,transparent 8px 13px);}
 #us-docs h1{font-family:var(--disp);font-weight:800;text-transform:uppercase;font-size:clamp(28px,6vw,76px);line-height:.98;letter-spacing:-.035em;margin:22px 0 0;overflow-wrap:break-word;}
-#us-docs h1 em{font-style:normal;color:transparent;-webkit-text-stroke:1.5px #F2F2EE;}
-#us-docs .ud-lead{max-width:620px;margin-top:22px;font-size:clamp(16px,1.4vw,18px);color:rgba(242,242,238,.78);}
+#us-docs h1 em{display:block;font-style:normal;color:transparent;-webkit-text-stroke:1.5px #F2F2EE;}
+#us-docs .ud-lead{max-width:620px;min-height:4.5em;margin-top:22px;font-size:clamp(16px,1.4vw,18px);color:rgba(242,242,238,.78);}
 
 /* реквизиты */
 #us-docs .ud-req{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;margin-top:clamp(32px,4vw,52px);background:rgba(242,242,238,.14);border:1px solid rgba(242,242,238,.14);border-radius:10px;overflow:hidden;}
 #us-docs .ud-req div{background:var(--ink);padding:18px 20px;min-width:0;}
-#us-docs .ud-req dt{font-family:var(--mono);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:rgba(242,242,238,.55);}
+#us-docs .ud-req dd{line-height:1.45;min-height:2.9em;}
+#us-docs .ud-req dt{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:rgba(242,242,238,.55);}
 #us-docs .ud-req dd{margin-top:6px;font-family:var(--mono);font-weight:700;font-size:clamp(14px,1.2vw,16px);color:#F2F2EE;overflow-wrap:anywhere;}
 #us-docs .ud-req div:last-child dd{color:var(--y);}
 
@@ -82,7 +88,7 @@
   #us-docs .ud-note,#us-docs .ud-list{margin-left:0;}
 }
 @media (max-width:520px){
-  #us-docs .ud-req{grid-template-columns:minmax(0,1fr);} #us-docs .ud-req div{padding:12px 16px;}
+  #us-docs .ud-req{grid-template-columns:minmax(0,1fr);} #us-docs .ud-req div{padding:12px 16px;} #us-docs .ud-req dd{min-height:0;} #us-docs .ud-lead{min-height:7.5em;}
   #us-docs .ud-doc{grid-template-columns:minmax(0,1fr) auto;gap:12px;padding:12px;}
   #us-docs .ud-doc-n{display:none;}
   #us-docs .ud-doc-t{font-size:15px;}
@@ -111,7 +117,7 @@
   <div class="ud-wrap">
     <div class="ud-tools">
       <label class="ud-search"><span class="ud-sr" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Поиск по документам</span>
-        <input type="search" id="ud-q" placeholder="Найти документ" autocomplete="off">
+        <input type="search" id="ud-q" placeholder="Найти документ" autocomplete="off" maxlength="120" enterkeyhint="search">
         <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
       </label>
       <p class="ud-found" id="ud-found" aria-live="polite">85 документов в 6 разделах</p>
@@ -628,29 +634,52 @@
   var secs=[].slice.call(root.querySelectorAll('.ud-sec'));
   var base=found.textContent;
   secs.forEach(function(s){ [].slice.call(s.querySelectorAll('.ud-doc-t')).forEach(function(t){ t.setAttribute('data-t', t.textContent); }); });
-  function norm(s){ return s.toLowerCase().replace(/ё/g,'е').replace(/[«»"]/g,''); }
+  /* поиск по словам: «категория в» найдёт «категории «В»»; короткие коды (в, а1, D, се) — только целым словом */
+  function norm(s){ return s.toLowerCase().replace(/ё/g,'е').replace(/[^a-zа-я0-9№]/g,' '); }
+  var LAT={a:'а',b:'в',c:'с',e:'е',h:'н',k:'к',m:'м',o:'о',p:'р',t:'т',x:'х',y:'у'};
+  function cyr(w){ return w.replace(/[a-z]/g,function(c){return LAT[c]||c;}); }
+  function toks(s){ var re=/[a-zа-я0-9№]+/g, m, out=[]; while((m=re.exec(s))) out.push({w:m[0],i:m.index}); return out; }
+  function test(qw, tw){
+    if(qw.length<=2) return cyr(qw)===cyr(tw);
+    var stem=qw.slice(0, Math.max(3, qw.length-(qw.length>5?2:1)));
+    return tw.indexOf(stem)===0;
+  }
   function word(n){ return n%10==1&&n%100!=11?'документ':(n%10>=2&&n%10<=4&&(n%100<12||n%100>14)?'документа':'документов'); }
   function escH(s){ return s.replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];}); }
-  var opened=null;
-  q.addEventListener('input',function(){
-    var v=norm(q.value.trim()), total=0;
-    if(v && opened===null) opened=secs.map(function(s){return s.open;});
+  function mark(orig, ranges){
+    ranges.sort(function(a,b){return a[0]-b[0];}); var out='', pos=0;
+    ranges.forEach(function(r){ if(r[0]<pos) return; out+=escH(orig.slice(pos,r[0]))+'<mark>'+escH(orig.slice(r[0],r[1]))+'</mark>'; pos=r[1]; });
+    return out+escH(orig.slice(pos));
+  }
+  var opened=null, timer=null;
+  function run(){
+    var qt=toks(norm(q.value.slice(0,120))).map(function(t){return t.w;}), total=0, on=qt.length>0;
+    if(on && opened===null) opened=secs.map(function(s){return s.open;});
     secs.forEach(function(s,i){
       var n=0;
       [].slice.call(s.querySelectorAll('li')).forEach(function(li){
-        var t=li.querySelector('.ud-doc-t'), orig=t.getAttribute('data-t'), hit=!v||norm(orig).indexOf(v)>-1;
+        var t=li.querySelector('.ud-doc-t'), orig=t.getAttribute('data-t'), hit=true, ranges=[];
+        if(on){
+          var tt=toks(norm(orig));
+          qt.forEach(function(qw){
+            var any=false;
+            tt.forEach(function(tk){ if(test(qw,tk.w)){ any=true; ranges.push([tk.i, tk.i+tk.w.length]); } });
+            if(!any) hit=false;
+          });
+        }
         li.style.display=hit?'':'none'; if(hit) n++;
-        if(v && hit){ var k=norm(orig).indexOf(v); t.innerHTML=escH(orig.slice(0,k))+'<mark>'+escH(orig.slice(k,k+v.length))+'</mark>'+escH(orig.slice(k+v.length)); }
-        else t.textContent=orig;
+        if(on && hit) t.innerHTML=mark(orig, ranges); else t.textContent=orig;
       });
-      s.style.display=(!v||n)?'':'none';
-      if(v) s.open=n>0; else if(opened) s.open=opened[i];
+      s.style.display=(!on||n)?'':'none';
+      if(on) s.open=n>0; else if(opened) s.open=opened[i];
       total+=n;
     });
-    if(!v) opened=null;
-    empty.style.display=(v&&!total)?'block':'none';
-    found.textContent=v?('Найдено: '+total+' '+word(total)):base;
-  });
+    if(!on) opened=null;
+    empty.style.display=(on&&!total)?'block':'none';
+    found.textContent=on?('Найдено: '+total+' '+word(total)):base;
+  }
+  q.addEventListener('input',function(){ clearTimeout(timer); timer=setTimeout(run,120); });
+  q.addEventListener('keydown',function(e){ if(e.key==='Escape'){ q.value=''; run(); } });
   /* переход по чипам открывает раздел */
   [].slice.call(root.querySelectorAll('.ud-chip')).forEach(function(a){
     a.addEventListener('click',function(){ var s=root.querySelector(a.getAttribute('href')); if(s) s.open=true; });
