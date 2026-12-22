@@ -675,6 +675,13 @@
   }
   q.addEventListener('input',function(){ clearTimeout(timer); timer=setTimeout(run,120); });
   q.addEventListener('keydown',function(e){ if(e.key==='Escape'){ q.value=''; run(); } });
+  /* Яндекс Метрика: только если посетитель уже дал согласие на cookie на главной (тот же ключ ds-cookie-v1) */
+  (function(){
+    var ID='115248068', ok=null; try{ ok=localStorage.getItem('ds-cookie-v1'); }catch(e){}
+    if(ok!=='all' || window.ym) return;
+    (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};m[i].l=1*new Date();k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})(window,document,'script','https://mc.yandex.ru/metrika/tag.js?id='+ID,'ym');
+    ym(+ID,'init',{ssr:true,clickmap:true,trackLinks:true,accurateTrackBounce:true,webvisor:true,referrer:document.referrer,url:location.href});
+  })();
   /* переход по чипам открывает раздел */
   [].slice.call(root.querySelectorAll('.ud-chip')).forEach(function(a){
     a.addEventListener('click',function(){ var s=root.querySelector(a.getAttribute('href')); if(s) s.open=true; });
