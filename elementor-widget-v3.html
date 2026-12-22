@@ -595,8 +595,8 @@
     </div>
     <div>
       <form id="u3-form" novalidate>
-        <div class="u3-field"><label for="u3-name">Имя</label><input id="u3-name" name="name" autocomplete="name" required><span class="u3-err-t">Напишите, как к вам обращаться</span></div>
-        <div class="u3-field"><label for="u3-phone">Телефон</label><input id="u3-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+7 (959) 000-00-00" required><span class="u3-err-t">Нужен номер из 11 цифр</span></div>
+        <div class="u3-field"><label for="u3-name">Имя</label><input id="u3-name" class="ym-disable-keys" name="name" autocomplete="name" required><span class="u3-err-t">Напишите, как к вам обращаться</span></div>
+        <div class="u3-field"><label for="u3-phone">Телефон</label><input id="u3-phone" class="ym-disable-keys" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+7 (959) 000-00-00" required><span class="u3-err-t">Нужен номер из 11 цифр</span></div>
         <div class="u3-field"><label for="u3-prog">Что хотите</label><select id="u3-prog" name="program"><option>Категория B с нуля</option><option>Категория A — мотоцикл</option><option>Категория C — грузовой автомобиль</option><option>Категория D — автобус</option><option>Категория A1 — лёгкий мотоцикл</option><option>Переподготовка на другую категорию</option><option>Дополнительные занятия по вождению</option><option>Пока не знаю — нужна консультация</option></select></div>
         <label class="u3-consent" id="u3-consent"><input type="checkbox" id="u3-ok"><span>Даю <a href="/soglasie-na-obrabotku-personalnyh-dannyh/" target="_blank" rel="noopener">согласие на обработку персональных данных</a> и принимаю <a href="/privacy-policy/" target="_blank" rel="noopener">политику конфиденциальности</a></span></label>
         <button type="submit" class="u3-btn">Отправить заявку</button>
@@ -630,7 +630,7 @@
 <script>
 (function(){
   var CF7_ID='__CF7_ID__';           // номер формы Contact Form 7
-  var METRIKA_ID='';                  // номер счётчика Яндекс Метрики
+  var METRIKA_ID='115248068';                  // номер счётчика Яндекс Метрики
   var FORM_BASE='';
   var CATS={"B": {"t": "Легковой автомобиль", "term": "2,5–3 месяца", "v": "Категория B с нуля"}, "A": {"t": "Мотоцикл", "term": "около 1,5 месяца", "v": "Категория A — мотоцикл"}, "C": {"t": "Грузовой автомобиль", "term": "около 2 месяцев", "v": "Категория C — грузовой автомобиль"}, "D": {"t": "Автобус", "term": "около 2 месяцев", "v": "Категория D — автобус"}};
   var root=document.getElementById('us3'), $=function(s){return root.querySelector(s);}, $$=function(s){return [].slice.call(root.querySelectorAll(s));};
@@ -666,8 +666,8 @@
   var ck=$('#u3-cookie'), map=$('#u3-map'), mf=$('#u3-map-f'), place=$$('.u3-place')[0].getAttribute('data-address');
   function mapSrc(){ mf.src='https://yandex.ru/map-widget/v1/?text='+encodeURIComponent(place)+'&z=16'; map.classList.add('u3-live'); }
   function metrika(){ if(!METRIKA_ID||window.ym) return;
-    (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};m[i].l=1*new Date();k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})(window,document,'script','https://mc.yandex.ru/metrika/tag.js','ym');
-    ym(+METRIKA_ID,'init',{clickmap:true,trackLinks:true,accurateTrackBounce:true,webvisor:true}); }
+    (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};m[i].l=1*new Date();k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})(window,document,'script','https://mc.yandex.ru/metrika/tag.js?id='+METRIKA_ID,'ym');
+    ym(+METRIKA_ID,'init',{ssr:true,clickmap:true,trackLinks:true,accurateTrackBounce:true,webvisor:true,referrer:document.referrer,url:location.href}); }
   function consent(yes){ store('ds-cookie-v1', JSON.stringify({a:yes?1:0,t:Date.now()})); ck.classList.remove('u3-show'); if(yes){ metrika(); mapSrc(); } }
   var saved=null; try{ saved=JSON.parse(store('ds-cookie-v1')||'null'); }catch(e){}
   if(!saved) ck.classList.add('u3-show'); else if(saved.a){ metrika(); mapSrc(); }

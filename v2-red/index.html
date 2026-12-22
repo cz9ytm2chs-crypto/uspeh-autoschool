@@ -1773,8 +1773,8 @@
         <span class="ds-eyebrow">Заявка</span>
         <h3 id="ds-modal-title">Записаться на обучение</h3>
         <p>Перезвоним в рабочее время (пн–пт, 9:00–18:00) и подберём удобный филиал.</p>
-        <div class="ds-field"><label for="ds-f-name">Имя</label><input id="ds-f-name" name="name" type="text" autocomplete="name" required aria-describedby="ds-e-name"><span class="ds-field-err" id="ds-e-name">Напишите имя — хотя бы 2 буквы</span></div>
-        <div class="ds-field"><label for="ds-f-phone">Телефон</label><input id="ds-f-phone" name="phone" type="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__" required aria-describedby="ds-e-phone"><span class="ds-field-err" id="ds-e-phone">Введите номер полностью: +7 и ещё 10 цифр</span></div>
+        <div class="ds-field"><label for="ds-f-name">Имя</label><input id="ds-f-name" class="ym-disable-keys" name="name" type="text" autocomplete="name" required aria-describedby="ds-e-name"><span class="ds-field-err" id="ds-e-name">Напишите имя — хотя бы 2 буквы</span></div>
+        <div class="ds-field"><label for="ds-f-phone">Телефон</label><input id="ds-f-phone" class="ym-disable-keys" name="phone" type="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__" required aria-describedby="ds-e-phone"><span class="ds-field-err" id="ds-e-phone">Введите номер полностью: +7 и ещё 10 цифр</span></div>
         <div class="ds-field"><label for="ds-f-prog">Программа</label>
           <select id="ds-f-prog" name="program">
             <!-- РЕДАКТИРОВАТЬ: варианты обучения в форме заявки -->
@@ -1824,7 +1824,7 @@
      Номер счётчика (только цифры). Пусто — Метрика не подключается.
      Счётчик загружается только если посетитель нажал «Принять все» на плашке cookie.
      Цель для подсчёта заявок: создайте в Метрике цель типа «JavaScript-событие» с идентификатором lead. */
-  var DS_METRIKA_ID = '';
+  var DS_METRIKA_ID = '115248068'; /* счётчик Яндекс Метрики uspeh-81 */
 
   var root = document.getElementById('ds-site');
   if(!root || root.getAttribute('data-ds-init')) return;
@@ -2030,8 +2030,8 @@
     function loadMap(){ if(mapIfr && !mapIfr.getAttribute('src')){ mapIfr.src = mapIfr.getAttribute('data-src'); } if(mapGate) mapGate.hidden=true; }
     function loadMetrika(){
       if(!DS_METRIKA_ID || window.ym) return;
-      (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};m[i].l=1*new Date();k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})(window,document,'script','https://mc.yandex.ru/metrika/tag.js','ym');
-      ym(+DS_METRIKA_ID,'init',{clickmap:true,trackLinks:true,accurateTrackBounce:true,webvisor:true});
+      (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};m[i].l=1*new Date();k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})(window,document,'script','https://mc.yandex.ru/metrika/tag.js?id='+DS_METRIKA_ID,'ym');
+      ym(+DS_METRIKA_ID,'init',{ssr:true,clickmap:true,trackLinks:true,accurateTrackBounce:true,webvisor:true,referrer:document.referrer,url:location.href});
     }
     function apply(v){ if(v==='all'){ loadMap(); loadMetrika(); } }
     function show(){ box.hidden=false; requestAnimationFrame(function(){ box.classList.add('ds-show'); }); }
