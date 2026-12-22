@@ -1,4 +1,4 @@
-<!-- ===== Автошкола «Успех»: страница «Документы» (стиль варианта 2). Вставлять в HTML-виджет Elementor. ===== -->
+
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;700;800&family=Golos+Text:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap">
 <style>
@@ -15,7 +15,6 @@
 #us-docs :focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:6px;}
 #us-docs .ud-hero :focus-visible,#us-docs .ud-help :focus-visible{outline-color:var(--y);}
 
-/* шапка раздела — асфальт с разметкой */
 #us-docs .ud-hero{background:var(--ink);color:#F2F2EE;padding:clamp(48px,7vw,96px) 0 clamp(40px,5vw,64px);position:relative;overflow:hidden;}
 #us-docs .ud-hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:6px;background:repeating-linear-gradient(90deg,var(--y) 0 56px,transparent 56px 96px);}
 #us-docs .ud-eyebrow{display:flex;align-items:center;gap:14px;font-family:var(--mono);font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:rgba(242,242,238,.7);}
@@ -24,7 +23,6 @@
 #us-docs h1 em{display:block;font-style:normal;color:transparent;-webkit-text-stroke:1.5px #F2F2EE;}
 #us-docs .ud-lead{max-width:620px;min-height:4.5em;margin-top:22px;font-size:clamp(16px,1.4vw,18px);color:rgba(242,242,238,.78);}
 
-/* реквизиты */
 #us-docs .ud-req{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;margin-top:clamp(32px,4vw,52px);background:rgba(242,242,238,.14);border:1px solid rgba(242,242,238,.14);border-radius:10px;overflow:hidden;}
 #us-docs .ud-req div{background:var(--ink);padding:18px 20px;min-width:0;}
 #us-docs .ud-req dd{line-height:1.45;min-height:2.9em;}
@@ -32,7 +30,6 @@
 #us-docs .ud-req dd{margin-top:6px;font-family:var(--mono);font-weight:700;font-size:clamp(14px,1.2vw,16px);color:#F2F2EE;overflow-wrap:anywhere;}
 #us-docs .ud-req div:last-child dd{color:var(--y);}
 
-/* навигация по разделам + поиск */
 #us-docs .ud-tools{padding:clamp(28px,3.5vw,44px) 0 8px;}
 #us-docs .ud-search{position:relative;max-width:560px;}
 #us-docs .ud-search input{width:100%;height:56px;padding:0 52px 0 20px;border:0;border-radius:8px;background:#fff;box-shadow:inset 0 0 0 1px var(--line);font:500 16px var(--body);color:var(--ink);}
@@ -46,7 +43,6 @@
 #us-docs .ud-chip small{font-family:var(--mono);font-size:12px;color:var(--muted);}
 @media (hover:hover){#us-docs .ud-chip:hover{background:var(--y);} #us-docs .ud-chip:hover span,#us-docs .ud-chip:hover small{color:var(--ink);}}
 
-/* разделы-аккордеоны */
 #us-docs .ud-secs{padding:20px 0 clamp(56px,7vw,96px);}
 #us-docs .ud-sec{border-top:1px solid var(--line);scroll-margin-top:100px;}
 #us-docs .ud-sec:last-child{border-bottom:1px solid var(--line);}
@@ -91,7 +87,6 @@
   #us-docs .ud-help a{width:100%;justify-content:center;}
 }
 
-/* шапка и подвал страницы */
 #us-docs .ud-top{background:var(--ink);color:#F2F2EE;border-bottom:1px solid rgba(242,242,238,.1);}
 #us-docs .ud-top .ud-wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px;}
 #us-docs .ud-brand{display:flex;align-items:center;gap:12px;font-family:var(--disp);font-weight:800;font-size:18px;letter-spacing:.06em;text-transform:uppercase;}
@@ -114,7 +109,7 @@
       <p class="ud-eyebrow">Сведения об организации</p>
       <h1>Документы <em>автошколы</em></h1>
       <p class="ud-lead">Лицензия, заключения надзорных органов, образовательные программы, учебные планы и локальные акты. Все файлы открываются в формате PDF в новой вкладке.</p>
-      <!-- РЕДАКТИРОВАТЬ: реквизиты -->
+      
       <dl class="ud-req">
         <div><dt>Индивидуальный предприниматель</dt><dd>Воробьева Юлия Анатольевна</dd></div>
         <div><dt>ИНН</dt><dd>616305669738</dd></div>
@@ -142,7 +137,7 @@
     </div>
 
     <div class="ud-secs" id="ud-secs">
-<!-- РЕДАКТИРОВАТЬ: документы. Чтобы добавить файл, скопируйте строку <li>…</li> в нужном разделе и замените ссылку и название. -->
+
       <details class="ud-sec" id="ud-s1" open>
         <summary>
           <span class="ud-sec-n">01 / 06</span>
@@ -640,7 +635,7 @@
   var secs=[].slice.call(root.querySelectorAll('.ud-sec'));
   var base=found.textContent;
   secs.forEach(function(s){ [].slice.call(s.querySelectorAll('.ud-doc-t')).forEach(function(t){ t.setAttribute('data-t', t.textContent); }); });
-  /* поиск по словам: «категория в» найдёт «категории «В»»; короткие коды (в, а1, D, се) — только целым словом */
+
   function norm(s){ return s.toLowerCase().replace(/ё/g,'е').replace(/[^a-zа-я0-9№]/g,' '); }
   var LAT={a:'а',b:'в',c:'с',e:'е',h:'н',k:'к',m:'м',o:'о',p:'р',t:'т',x:'х',y:'у'};
   function cyr(w){ return w.replace(/[a-z]/g,function(c){return LAT[c]||c;}); }
@@ -686,14 +681,12 @@
   }
   q.addEventListener('input',function(){ clearTimeout(timer); timer=setTimeout(run,120); });
   q.addEventListener('keydown',function(e){ if(e.key==='Escape'){ q.value=''; run(); } });
-  /* Яндекс Метрика: только если посетитель уже дал согласие на cookie на главной (тот же ключ ds-cookie-v1) */
   (function(){
     var ID='115248068', ok=null; try{ ok=localStorage.getItem('ds-cookie-v1'); }catch(e){}
     if(ok!=='all' || window.ym) return;
     (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};m[i].l=1*new Date();k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})(window,document,'script','https://mc.yandex.ru/metrika/tag.js?id='+ID,'ym');
     ym(+ID,'init',{ssr:true,clickmap:true,trackLinks:true,accurateTrackBounce:true,webvisor:true,referrer:document.referrer,url:location.href});
   })();
-  /* переход по чипам открывает раздел */
   [].slice.call(root.querySelectorAll('.ud-chip')).forEach(function(a){
     a.addEventListener('click',function(){ var s=root.querySelector(a.getAttribute('href')); if(s) s.open=true; });
   });
