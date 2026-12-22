@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Документы — Автошкола «Успех» (превью)</title>
+<link rel="icon" href="../assets/logo.jpg"><style>html,body{margin:0;background:#EEEEEB;}</style></head>
+<body>
+<!-- ===== Автошкола «Успех»: страница «Документы» (стиль варианта 2). Вставлять в HTML-виджет Elementor. ===== -->
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;700;800&family=Golos+Text:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap">
+<style>
+#us-docs{--y:#FFC400;--ink:#141517;--paper:#EEEEEB;--card:#E3E3DF;--line:rgba(20,21,23,.13);--muted:#5C6066;--ochre:#9A7300;
+  --disp:'Unbounded',system-ui,sans-serif;--body:'Golos Text',system-ui,sans-serif;--mono:'JetBrains Mono',ui-monospace,monospace;
+  --pad:clamp(16px,4vw,48px);font-family:var(--body);color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased;line-height:1.5;}
+#us-docs *,#us-docs *::before,#us-docs *::after{box-sizing:border-box;margin:0;padding:0;}
+#us-docs a{color:inherit;text-decoration:none;}
+#us-docs .ud-wrap{max-width:1240px;margin:0 auto;padding:0 var(--pad);}
+#us-docs :focus-visible{outline:3px solid var(--y);outline-offset:3px;border-radius:6px;}
+
+/* шапка раздела — асфальт с разметкой */
+#us-docs .ud-hero{background:var(--ink);color:#F2F2EE;padding:clamp(48px,7vw,96px) 0 clamp(40px,5vw,64px);position:relative;overflow:hidden;}
+#us-docs .ud-hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:6px;background:repeating-linear-gradient(90deg,var(--y) 0 56px,transparent 56px 96px);}
+#us-docs .ud-eyebrow{display:flex;align-items:center;gap:14px;font-family:var(--mono);font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:rgba(242,242,238,.7);}
+#us-docs .ud-eyebrow::before{content:"";width:34px;height:2px;background:repeating-linear-gradient(90deg,var(--y) 0 8px,transparent 8px 13px);}
+#us-docs h1{font-family:var(--disp);font-weight:800;text-transform:uppercase;font-size:clamp(28px,6vw,76px);line-height:.98;letter-spacing:-.035em;margin:22px 0 0;overflow-wrap:break-word;}
+#us-docs h1 em{font-style:normal;color:transparent;-webkit-text-stroke:1.5px #F2F2EE;}
+#us-docs .ud-lead{max-width:620px;margin-top:22px;font-size:clamp(16px,1.4vw,18px);color:rgba(242,242,238,.78);}
+
+/* реквизиты */
+#us-docs .ud-req{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;margin-top:clamp(32px,4vw,52px);background:rgba(242,242,238,.14);border:1px solid rgba(242,242,238,.14);border-radius:10px;overflow:hidden;}
+#us-docs .ud-req div{background:var(--ink);padding:18px 20px;min-width:0;}
+#us-docs .ud-req dt{font-family:var(--mono);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:rgba(242,242,238,.55);}
+#us-docs .ud-req dd{margin-top:6px;font-family:var(--mono);font-weight:700;font-size:clamp(14px,1.2vw,16px);color:#F2F2EE;overflow-wrap:anywhere;}
+#us-docs .ud-req div:last-child dd{color:var(--y);}
+
+/* навигация по разделам + поиск */
+#us-docs .ud-tools{padding:clamp(28px,3.5vw,44px) 0 8px;}
+#us-docs .ud-search{position:relative;max-width:560px;}
+#us-docs .ud-search input{width:100%;height:56px;padding:0 52px 0 20px;border:0;border-radius:8px;background:#fff;box-shadow:inset 0 0 0 1px var(--line);font:500 16px var(--body);color:var(--ink);}
+#us-docs .ud-search input:focus{outline:none;box-shadow:inset 0 0 0 2px var(--y);}
+#us-docs .ud-search input::-webkit-search-cancel-button{-webkit-appearance:none;display:none;}
+#us-docs .ud-search svg{position:absolute;right:18px;top:50%;width:20px;height:20px;transform:translateY(-50%);fill:none;stroke:var(--muted);stroke-width:2;}
+#us-docs .ud-found{margin-top:10px;min-height:1.4em;font-family:var(--mono);font-size:12.5px;color:var(--muted);}
+#us-docs .ud-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;}
+#us-docs .ud-chip{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:8px 14px;border-radius:8px;background:var(--card);font-weight:600;font-size:14px;transition:background .2s;}
+#us-docs .ud-chip span{font-family:var(--mono);font-size:12px;color:var(--ochre);}
+#us-docs .ud-chip small{font-family:var(--mono);font-size:12px;color:var(--muted);}
+@media (hover:hover){#us-docs .ud-chip:hover{background:var(--y);} #us-docs .ud-chip:hover span,#us-docs .ud-chip:hover small{color:var(--ink);}}
+
+/* разделы-аккордеоны */
+#us-docs .ud-secs{padding:20px 0 clamp(56px,7vw,96px);}
+#us-docs .ud-sec{border-top:1px solid var(--line);scroll-margin-top:100px;}
+#us-docs .ud-sec:last-child{border-bottom:1px solid var(--line);}
+#us-docs summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:96px minmax(0,1fr) auto 44px;align-items:center;gap:20px;padding:26px 0;}
+#us-docs summary::-webkit-details-marker{display:none;}
+#us-docs .ud-sec-n{font-family:var(--mono);font-size:13px;font-weight:500;color:var(--ochre);}
+#us-docs .ud-sec-t{font-family:var(--disp);font-weight:700;font-size:clamp(17px,1.8vw,24px);line-height:1.2;letter-spacing:-.02em;}
+#us-docs .ud-sec-c{font-family:var(--mono);font-size:12.5px;color:var(--muted);white-space:nowrap;}
+#us-docs .ud-plus{position:relative;width:44px;height:44px;border-radius:8px;box-shadow:inset 0 0 0 1px var(--line);transition:background .25s,box-shadow .25s;}
+#us-docs .ud-plus::before,#us-docs .ud-plus::after{content:"";position:absolute;left:50%;top:50%;width:14px;height:2px;margin:-1px 0 0 -7px;background:var(--ink);transition:transform .3s;}
+#us-docs .ud-plus::after{transform:rotate(90deg);}
+#us-docs details[open] .ud-plus{background:var(--y);box-shadow:none;}
+#us-docs details[open] .ud-plus::after{transform:rotate(0);}
+@media (hover:hover){#us-docs summary:hover .ud-plus{box-shadow:inset 0 0 0 1.5px var(--ink);}}
+#us-docs .ud-note{margin:-6px 0 14px 116px;font-size:14px;color:var(--muted);}
+#us-docs .ud-list{list-style:none;margin:0 0 28px 116px;display:grid;gap:6px;}
+#us-docs .ud-doc{display:grid;grid-template-columns:40px minmax(0,1fr) auto;align-items:center;gap:16px;min-height:56px;padding:12px 14px 12px 16px;border-radius:8px;background:var(--card);transition:background .2s,transform .2s;}
+#us-docs .ud-doc-n{font-family:var(--mono);font-size:12.5px;color:var(--muted);}
+#us-docs .ud-doc-t{font-size:15.5px;font-weight:500;line-height:1.4;overflow-wrap:break-word;}
+#us-docs .ud-doc-go{display:inline-flex;align-items:center;gap:6px;height:32px;padding:0 10px;border-radius:6px;background:var(--ink);color:var(--y);font-family:var(--mono);font-weight:700;font-size:12px;white-space:nowrap;}
+#us-docs .ud-doc-go svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;}
+@media (hover:hover){#us-docs .ud-doc:hover{background:#fff;transform:translateX(4px);} #us-docs .ud-doc:hover .ud-doc-go{background:var(--y);color:var(--ink);}}
+#us-docs .ud-empty{display:none;padding:40px 0;font-size:16px;color:var(--muted);}
+#us-docs mark{background:rgba(255,196,0,.45);color:inherit;border-radius:2px;}
+#us-docs .ud-help{margin-top:clamp(32px,4vw,48px);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px;padding:24px clamp(20px,3vw,32px);border-radius:10px;background:var(--ink);color:#F2F2EE;}
+#us-docs .ud-help p{max-width:560px;font-size:15.5px;color:rgba(242,242,238,.82);}
+#us-docs .ud-help a{display:inline-flex;align-items:center;gap:12px;height:52px;padding:0 20px;border-radius:8px;background:var(--y);color:var(--ink);font-family:var(--disp);font-weight:700;font-size:15px;white-space:nowrap;}
+
+@media (max-width:900px){
+  #us-docs .ud-req{grid-template-columns:repeat(2,minmax(0,1fr));}
+  #us-docs summary{grid-template-columns:minmax(0,1fr) 44px;gap:6px 14px;padding:22px 0;}
+  #us-docs .ud-sec-n{grid-column:1;} #us-docs .ud-sec-t{grid-column:1;} #us-docs .ud-sec-c{grid-column:1;}
+  #us-docs .ud-plus{grid-column:2;grid-row:1 / span 3;}
+  #us-docs .ud-note,#us-docs .ud-list{margin-left:0;}
+}
+@media (max-width:520px){
+  #us-docs .ud-req{grid-template-columns:minmax(0,1fr);} #us-docs .ud-req div{padding:12px 16px;}
+  #us-docs .ud-doc{grid-template-columns:minmax(0,1fr) auto;gap:12px;padding:12px;}
+  #us-docs .ud-doc-n{display:none;}
+  #us-docs .ud-doc-t{font-size:15px;}
+  #us-docs .ud-chip{font-size:13px;}
+  #us-docs .ud-help a{width:100%;justify-content:center;}
+}
+@media (prefers-reduced-motion:reduce){#us-docs *{transition:none !important;}}
+</style>
+
+<div id="us-docs">
+  <section class="ud-hero">
+    <div class="ud-wrap">
+      <p class="ud-eyebrow">Сведения об организации</p>
+      <h1>Документы <em>автошколы</em></h1>
+      <p class="ud-lead">Лицензия, заключения надзорных органов, образовательные программы, учебные планы и локальные акты. Все файлы открываются в формате PDF в новой вкладке.</p>
+      <!-- РЕДАКТИРОВАТЬ: реквизиты -->
+      <dl class="ud-req">
+        <div><dt>Индивидуальный предприниматель</dt><dd>Воробьева Юлия Анатольевна</dd></div>
+        <div><dt>ИНН</dt><dd>616305669738</dd></div>
+        <div><dt>ОГРНИП</dt><dd>325940100013289</dd></div>
+        <div><dt>Лицензия от 24.06.2025</dt><dd>№ Л035-01596-94/02522722</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <div class="ud-wrap">
+    <div class="ud-tools">
+      <label class="ud-search"><span class="ud-sr" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Поиск по документам</span>
+        <input type="search" id="ud-q" placeholder="Найти документ" autocomplete="off">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      </label>
+      <p class="ud-found" id="ud-found" aria-live="polite">85 документов в 6 разделах</p>
+      <nav class="ud-chips" aria-label="Разделы">
+        <a class="ud-chip" href="#ud-s1"><span>01</span>Уставные документы<small>14</small></a>
+        <a class="ud-chip" href="#ud-s2"><span>02</span>Самообследование<small>3</small></a>
+        <a class="ud-chip" href="#ud-s3"><span>03</span>Программы до 01.03.2026<small>6</small></a>
+        <a class="ud-chip" href="#ud-s4"><span>04</span>Программы с 01.03.2026<small>19</small></a>
+        <a class="ud-chip" href="#ud-s5"><span>05</span>Учебные планы и расписание<small>18</small></a>
+        <a class="ud-chip" href="#ud-s6"><span>06</span>Методические материалы<small>25</small></a>
+      </nav>
+    </div>
+
+    <div class="ud-secs" id="ud-secs">
+<!-- РЕДАКТИРОВАТЬ: документы. Чтобы добавить файл, скопируйте строку <li>…</li> в нужном разделе и замените ссылку и название. -->
+      <details class="ud-sec" id="ud-s1" open>
+        <summary>
+          <span class="ud-sec-n">01 / 06</span>
+          <span class="ud-sec-t">Уставные документы автошколы «Успех»</span>
+          <span class="ud-sec-c">14 документов</span>
+          <span class="ud-plus" aria-hidden="true"></span>
+        </summary>
+        <ol class="ud-list">
+          <li><a class="ud-doc" href="https://uspeh-81.ru/wp-content/uploads/2025/04/1.%D0%98%D0%9D%D0%9D-%D0%92%D0%BE%D1%80%D0%BE%D0%B1%D1%8C%D0%B5%D0%B2%D0%B0-%D0%AE.%D0%90.pdf" target="_blank" rel="noopener">
+            <span class="ud-doc-n">01</span>
+            <span class="ud-doc-t">ИНН</span>
+            <span class="ud-doc-go">PDF<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
+          </a></li>
+          <li><a class="ud-doc" href="https://uspeh-81.ru/wp-content/uploads/2025/04/2.%D0%9B%D0%B8%D1%81%D1%82-%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B8.pdf" target="_blank" rel="noopener">
+            <span class="ud-doc-n">02</span>
+            <span class="ud-doc-t">Лист Записи</span>
+            <span class="ud-doc-go">PDF<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
+          </a></li>
+          <li><a class="ud-doc" href="https://uspeh-81.ru/wp-content/uploads/2025/04/3.%D0%9E%D0%93%D0%A0%D0%9D.pdf" target="_blank" rel="noopener">
+            <span class="ud-doc-n">03</span>
+            <span class="ud-doc-t">ОГРН</span>
+            <span class="ud-doc-go">PDF<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
+          </a></li>
+          <li><a class="ud-doc" href="https://uspeh-81.ru/wp-content/uploads/2025/04/4.%D0%A0%D0%B5%D0%BA%D0%B2%D0%B8%D0%B7%D0%B8%D1%82%D1%8B-%D0%92%D0%BE%D1%80%D0%BE%D0%B1%D1%8C%D0%B5%D0%B2%D0%B0-%D0%AE.-%D0%90.-%D0%98%D0%9F.pdf" target="_blank" rel="noopener">
+            <span class="ud-doc-n">04</span>
+            <span class="ud-doc-t">Реквизиты Организации</span>
+            <span class="ud-doc-go">PDF<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
+          </a></li>
+          <li><a class="ud-doc" href="https://uspeh-81.ru/wp-content/uploads/2025/06/%D0%A3%D0%B2%D0%B5%D0%B4%D0%BE%D0%BC%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BE-%D0%BF%D1%80%D0%B5%D0%B4%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B8-%D0%BB%D0%B8%D1%86%D0%B5%D0%BD%D0%B7%D0%B8%D0%B8.pdf" target="_blank" rel="noopener">
+            <span class="ud-doc-n">05</span>
+            <span class="ud-doc-t">Уведомление о предоставлении лицензии</span>
+            <span class="ud-doc-go">PDF<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
+          </a></li>
+          <li><a class="ud-doc" href="https://uspeh-81.ru/wp-content/uploads/2025/06/%D0%92%D1%8B%D0%BF%D0%B8%D1%81%D0%BA%D0%B0-%D0%B8%D0%B7-%D1%80%D0%B5%D0%B5%D1%81%D1%82%D1%80%D0%B0-%D0%BB%D0%B8%D1%86%D0%B5%D0%BD%D0%B7%D0%B8%D0%B9-%E2%84%96-%D0%9B035-01596-94-02522722.pdf" target="_blank" rel="noopener">
+            <span class="ud-doc-n">06</span>
+            <span class="ud-doc-t">Выписка из реестра лицензий № Л035-01596-94-02522722</span>
+            <span class="ud-doc-go">PDF<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
+          </a></li>
+          <li><a class="ud-doc" href="https://uspeh-81.ru/wp-content/uploads/2025/05/%D0%A0%D0%BE%D1%81%D0%BF%D0%BE%D1%82%D1%80%D0%B5%D0%B1%D0%BD%D0%B0%D0%B4%D0%B7%D0%BE%D1%80.pdf" target="_blank" rel="noopener">
+            <span class="ud-doc-n">07</span>
+            <span class="ud-doc-t">Роспотребнадзор</span>
+            <span class="ud-doc-go">PDF<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
+          </a></li>
+          <li><a class="ud-doc" href="https://uspeh-81.ru/wp-content/uploads/2025/06/%D0%A0%D0%BE%D1%81%D0%BF%D0%BE%D1%82%D1%80%D0%B5%D0%B1%D0%BD%D0%B0%D0%B4%D0%B7%D0%BE%D1%80-%D0%B7%D0%B0%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D0%B5.pdf" target="_blank" rel="noopener">
+            <span class="ud-doc-n">08</span>
+            <span class="ud-doc-t">Роспотребнадзор заключение</span>
+            <span class="ud-doc-go">PDF<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
+          </a></li>
+          <li><a class="ud-doc" href="https://uspeh-81.ru/wp-content/uploads/2025/05/%D0%B7%D0%B0%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D1%81-%D0%93%D0%98%D0%91%D0%94%D0%94-21.05.2025.pdf" target="_blank" rel="noopener">
+            <span class="ud-doc-n">09</span>
+            <span class="ud-doc-t">Заключение с ГИБДД 21.05.2025</span>
+            <span class="ud-doc-go">PDF<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
+          </a></li>
+          <li><a class="ud-doc" href="https://uspeh-81.ru/wp-content/uploads/2026/01/%D0%97%D0%B0%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D0%B5_%D1%81_%D0%9C%D0%A0%D0%AD%D0%9E_%D0%BD%D0%B0_%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D1%8B_%D0%A1%D0%B2%D0%B5%D1%80%D0%B4%D0%BB%D0%BE%D0%B2%D1%81%D0%BA_%D0%A0%D0%BE%D0%B2%D0%B5%D0%BD%D1%8C%D0%BA%D0%B8_%D0%BE%D1%82_8_12.pdf" target="_blank" rel="noopener">
+            <span class="ud-doc-n">10</span>
+            <span class="ud-doc-t">Заключение с МРЭО на классы Свердловск, Ровеньки от 08.12.2025</span>
+            <span class="ud-doc-go">PDF<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
+          </a></li>
+          <li><a class="ud-doc" href="https://uspeh-81.ru/wp-content/uploads/2026/02/%D0%97%D0%B0%D1%8F%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5.pdf" target="_blank" rel="noopener">
+            <span class="ud-doc-n">11</span>
+            <span class="ud-doc-t">Заявление о согласовании программ профессионального обучения водителей ТС</span>
+            <span class="ud-doc-go">PDF<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
+          </a></li>
+          <li><a class="ud-doc" href="https://uspeh-81.ru/wp-content/uploads/2026/07/%D0%97%D0%B0%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D1%83%D1%87.-%D0%BC%D0%B0%D1%82-%D0%B1%D0%B0%D0%B7%D1%8B-%D0%90-%D0%901-%D0%92-%D0%A1-D-%D0%BE%D1%82-17.06.2026.pdf" target="_blank" rel="noopener">
+            <span class="ud-doc-n">12</span>
+            <span class="ud-doc-t">Заключение уч. мат базы А А1 В С D от 17.06.2026</span>
+            <span class="ud-doc-go">PDF<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
+          </a></li>
+          <li><a class="ud-doc" href="https://uspeh-81.ru/wp-content/uploads/2026/07/%D0%A0%D0%BE%D1%81%D0%BF%D0%BE%D1%82%D1%80%D0%B5%D0%B1%D0%BD%D0%B0%D0%B4%D0%B7%D0%BE%D1%80-%D0%B7%D0%B0%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%90%D0%BB%D1%87%D0%B5%D0%B2%D1%81%D0%BA-01.07.2026.pdf" target="_blank" rel="noopener">
+            <span class="ud-doc-n">13</span>
+            <span class="ud-doc-t">Роспотребнадзор заключение Алчевск 01.07.2026</span>
+            <span class="ud-doc-go">PDF<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
+          </a></li>
+          <li><a class="ud-doc" href="https://uspeh-81.ru/wp-content/uploads/2026/07/%D0%A0%D0%BE%D1%81%D0%BF%D0%BE%D1%82%D1%80%D0%B5%D0%B1%D0%BD%D0%B0%D0%B4%D0%B7%D0%BE%D1%80-%D0%B7%D0%B0%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%A1%D1%82%D0%B0%D1%85%D0%B0%D0%BD%D0%BE%D0%B2-01.07.2026.pdf" target="_blank" rel="noopener">
+            <span class="ud-doc-n">14</span>
+            <span class="ud-doc-t">Роспотребнадзор заключение Стаханов 01.07.2026</span>
+            <span class="ud-doc-go">PDF<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
+          </a></li>
+        </ol>
+      </details>
+      <details class="ud-sec" id="ud-s2">
+        <summary>
+          <span class="ud-sec-n">02 / 06</span>
+          <span class="ud-sec-t">Акты самообследования автошколы «Успех»</span>
+          <span class="ud-sec-c">3 документа</span>
+          <span class="ud-plus" aria-hidden="true"></span>
+        </summary>
+        <ol class="ud-list">
+          <li><a class="ud-doc" href="https://uspeh-81.ru/wp-content/uploads/2025/06/%D0%9F%D0%BE%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B8%D0%BD%D0%B2%D0%B0%D0%BB%D0%B8%D0%B4%D0%BE%D0%B2-%D0%BF%D0%BE-%D1%81%D0%BB%D1%83%D1%85%D1%83.pdf" target="_blank" rel="noopener">
+            <span class="ud-doc-n">01</span>
+            <span class="ud-doc-t">Положение инвалидов по слуху</span>
+            <span class="ud-doc-go">PDF<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
+          </a></li>
+          <li><a class="ud-doc" href="https://uspeh-81.ru/wp-content/uploads/2025/12/%D0%A1%D0%B0%D0%BC%D0%BE%D0%BE%D0%B1%D1%81%D0%BB%D0%B5%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D0%9E%D0%B1%D0%BE%D1%81%D0%BE%D0%B1%D0%BB%D0%B5%D0%BD%D0%BD%D0%BE%D0%B3%D0%BE-%D0%BF%D0%BE%D0%B4%D1%80%D0%B0%D0%B7%D0%B4%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B3.%D0%A1%D0%B2%D0%B5%D1%80%D0%B4%D0%BB%D0%BE%D0%B2%D1%81%D0%BA-%D0%BE%D1%82-07.12.2025.pdf" target="_blank" rel="noopener">
+            <span class="ud-doc-n">02</span>
+            <span class="ud-doc-t">Акт Самообследование Автошкола &quot;Успех&quot; по состоянию на 31.12.2025 года</span>
+            <span class="ud-doc-go">PDF<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
+          </a></li>
+          <li><a class="ud-doc" href="https://uspeh-81.ru/wp-content/uploads/2026/07/%D0%A1%D0%B0%D0%BC%D0%BE%D0%BE%D0%B1%D1%81%D0%BB%D0%B5%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D0%9E%D0%B1%D0%BE%D1%81%D0%BE%D0%B1%D0%BB%D0%B5%D0%BD%D0%BD%D0%BE%D0%B3%D0%BE-%D0%BF%D0%BE%D0%B4%D1%80%D0%B0%D0%B7%D0%B4%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B3.%D0%A1%D0%B2%D0%B5%D1%80%D0%B4%D0%BB%D0%BE%D0%B2%D1%81%D0%BA-%D1%81-01.01.2026-%D0%B3%D0%BE%D0%B4-6.pdf" target="_blank" rel="noopener">
+            <span class="ud-doc-n">03</span>
+            <span class="ud-doc-t">Самообследование Обособленного подразделения г.Свердловск с 01.01.2026 год</span>
+            <span class="ud-doc-go">PDF<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
+          </a></li>
+        </ol>
+      </details>
+      <details class="ud-sec" id="ud-s3">
+        <summary>
+          <span class="ud-sec-n">03 / 06</span>
+          <span class="ud-sec-t">Программы профессиональной подготовки до 1 марта 2026 года</span>
+          <span class="ud-sec-c">6 документов</span>
+          <span class="ud-plus" aria-hidden="true"></span>
+        </summary>
+        <ol class="ud-list">
+          <li><a class="ud-doc" href="https://uspeh-81.ru/wp-content/uploads/2025/06/%D0%9F%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0-%D0%90.pdf" target="_blank" rel="noopener">
+            <span class="ud-doc-n">01</span>
+            <span class="ud-doc-t">Категория А</span>
+            <span class="ud-doc-go">PDF<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
+          </a></li>
+          <li><a class="ud-doc" href="https://uspeh-81.ru/wp-content/uploads/2025/06/%D0%9F%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0-%D0%901.pdf" target="_blank" rel="noopener">
+            <span class="ud-doc-n">02</span>
+            <span class="ud-doc-t">Категория А1</span>
+            <span class="ud-doc-go">PDF<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
+          </a></li>
+          <li><a class="ud-doc" href="https://uspeh-81.ru/wp-content/uploads/2025/06/%D0%9F%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0-%D0%92.pdf" target="_blank" rel="noopener">
+            <span class="ud-doc-n">03</span>
+            <span class="ud-doc-t">Категория B</span>
+            <span class="ud-doc-go">PDF<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
+          </a></li>
+          <li><a class="ud-doc" href="https://uspeh-81.ru/wp-content/uploads/2025/06/%D0%9F%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0-%D0%921.pdf" target="_blank" rel="noopener">
+            <span class="ud-doc-n">04</span>
+            <span class="ud-doc-t">Категория В1</span>
+            <span class="ud-doc-go">PDF<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
+          </a></li>
+          <li><a class="ud-doc" href="https://uspeh-81.ru/wp-content/uploads/2025/06/%D0%9F%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0-%D0%A1.pdf" target="_blank" rel="noopener">
+            <span class="ud-doc-n">05</span>
+            <span class="ud-doc-t">Категория С</span>
+            <span class="ud-doc-go">PDF<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
+          </a></li>
+          <li><a class="ud-doc" href="https://uspeh-81.ru/wp-content/uploads/2025/06/%D0%9F%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0-%D0%A11.pdf" target="_blank" rel="noopener">
+            <span class="ud-doc-n">06</span>
+            <span class="ud-doc-t">Категория С1</span>
+            <span class="ud-doc-go">PDF<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
+          </a></li>
+        </ol>
+      </details>
+      <details class="ud-sec" id="ud-s4">
+        <summary>
+          <span class="ud-sec-n">04 / 06</span>
+          <span class="ud-sec-t">Программы профессиональной подготовки с 1 марта 2026 года</span>
+          <span class="ud-sec-c">19 документов</span>
+          <span class="ud-plus" aria-hidden="true"></span>
+        </summary>
+        <ol class="ud-list">
+          <li><a class="ud-doc" href="https://uspeh-81.ru/wp-content/uploads/2026/03/1.-%D0%9E%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F-%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0-%D0%BF%D1%80%D0%BE%D1%84%D0%B5%D1%81%D1%81%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B9-%D0%BF%D0%BE%D0%B4%D0%B3%D0%BE%D1%82%D0%BE%D0%B2%D0%BA%D0%B8-%D0%B2%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D0%B5%D0%B9-%D0%A2%D0%A1-%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D0%B8-%D0%9C.pdf" target="_blank" rel="noopener">
+            <span class="ud-doc-n">01</span>
+            <span class="ud-doc-t">Образовательная программа профессиональной подготовки водителей ТС категории «М»</span>
+            <span class="ud-doc-go">PDF<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
+          </a></li>
+          <li><a class="ud-doc" href="https://uspeh-81.ru/wp-content/uploads/2026/03/2.-%D0%9E%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F-%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0-%D0%BF%D1%80%D0%BE%D1%84%D0%B5%D1%81%D1%81%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B9-%D0%BF%D0%BE%D0%B4%D0%B3%D0%BE%D1%82%D0%BE%D0%B2%D0%BA%D0%B8-%D0%B2%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D0%B5%D0%B9-%D0%A2%D0%A1-%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D0%B8-%D0%901.pdf" target="_blank" rel="noopener">
+            <span class="ud-doc-n">02</span>
+            <span class="ud-doc-t">Образовательная программа профессиональной подготовки водителей ТС категории «А1»</span>
+            <span class="ud-doc-go">PDF<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
+          </a></li>
+          <li><a class="ud-doc" href="https://uspeh-81.ru/wp-content/uploads/2026/03/3.-%D0%9E%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F-%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0-%D0%BF%D1%80%D0%BE%D1%84%D0%B5%D1%81%D1%81%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B9-%D0%BF%D0%BE%D0%B4%D0%B3%D0%BE%D1%82%D0%BE%D0%B2%D0%BA%D0%B8-%D0%B2%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D0%B5%D0%B9-%D0%A2%D0%A1-%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D0%B8-%D0%92.pdf" target="_blank" rel="noopener">
+            <span class="ud-doc-n">03</span>
+            <span class="ud-doc-t">Образовательная программа профессиональной подготовки водителей ТС категории «В»</span>
+            <span class="ud-doc-go">PDF<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
+          </a></li>
+          <li><a class="ud-doc" href="https://uspeh-81.ru/wp-content/uploads/2026/03/4.-%D0%9E%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F-%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0-%D0%BF%D1%80%D0%BE%D1%84%D0%B5%D1%81%D1%81%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B9-%D0%BF%D0%BE%D0%B4%D0%B3%D0%BE%D1%82%D0%BE%D0%B2%D0%BA%D0%B8-%D0%B2%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D0%B5%D0%B9-%D0%A2%D0%A1-%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D0%B8-%D0%92-%D0%B4%D0%BB%D1%8F-%D0%BB%D0%B8%D1%86-%D0%BD%D0%B5-%D0%B4%D0%BE%D1%81%D1%82%D0%B8%D0%B3%D1%88%D0%B8%D1%85-18-%D0%BB%D0%B5%D1%82.pdf" target="_blank" rel="noopener">
+            <span class="ud-doc-n">04</span>
+            <span class="ud-doc-t">Образовательная программа профессиональной подготовки водителей ТС категории «В» для лиц не достигших 18 лет</span>
+            <span class="ud-doc-go">PDF<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
+          </a></li>
+          <li><a class="ud-doc" href="https://uspeh-81.ru/wp-content/uploads/2026/03/5.-%D0%9E%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F-%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0-%D0%BF%D1%80%D0%BE%D1%84%D0%B5%D1%81%D1%81%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B9-%D0%BF%D0%BE%D0%B4%D0%B3%D0%BE%D1%82%D0%BE%D0%B2%D0%BA%D0%B8-%D0%B2%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D0%B5%D0%B9-%D0%A2%D0%A1-%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D0%B8-%D0%A1.pdf" target="_blank" rel="noopener">
+            <span class="ud-doc-n">05</span>
+            <span class="ud-doc-t">Образовательная программа профессиональной подготовки водителей ТС категории «С»</span>
+            <span class="ud-doc-go">PDF<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
+          </a></li>
+          <li><a class="ud-doc" href="https://uspeh-81.ru/wp-content/uploads/2026/03/6.-%D0%9E%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F-%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0-%D0%BF%D1%80%D0%BE%D1%84%D0%B5%D1%81%D1%81%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B9-%D0%BF%D0%BE%D0%B4%D0%B3%D0%BE%D1%82%D0%BE%D0%B2%D0%BA%D0%B8-%D0%B2%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D0%B5%D0%B9-%D0%A2%D0%A1-%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D0%B8-%D0%A1-%D0%B4%D0%BB%D1%8F-%D0%BB%D0%B8%D1%86-%D0%BD%D0%B5-%D0%B4%D0%BE%D1%81%D1%82%D0%B8%D0%B3%D1%88%D0%B8%D1%85-18-%D0%BB%D0%B5%D1%82.pdf" target="_blank" rel="noopener">
+            <span class="ud-doc-n">06</span>
+            <span class="ud-doc-t">Образовательная программа профессиональной подготовки водителей ТС категории «С» для лиц не достигших 18 лет</span>
+            <span class="ud-doc-go">PDF<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
+          </a></li>
+          <li><a class="ud-doc" href="https://uspeh-81.ru/wp-content/uploads/2026/03/7.-%D0%9E%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F-%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0-%D0%BF%D0%B5%D1%80%D0%B5%D0%BF%D0%BE%D0%B4%D0%B3%D0%BE%D1%82%D0%BE%D0%B2%D0%BA%D0%B8-%D0%B2%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D0%B5%D0%B9-%D0%A2%D0%A1-%D1%81-%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D0%B8-%D0%92-%D0%BF%D0%BE%D0%B4%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D0%B8-%D0%921-%D0%BD%D0%B0-%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8E-%D0%A1.pdf" target="_blank" rel="noopener">
+            <span class="ud-doc-n">07</span>
+            <span class="ud-doc-t">Образовательная программа переподготовки водителей ТС с категории «В», подкатегории «В1» на категорию «С»</span>
+            <span class="ud-doc-go">PDF<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
+          </a></li>
+          <li><a class="ud-doc" href="https://uspeh-81.ru/wp-content/uploads/2026/03/8.-%D0%9E%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F-%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0-%D0%BF%D0%B5%D1%80%D0%B5%D0%BF%D0%BE%D0%B4%D0%B3%D0%BE%D1%82%D0%BE%D0%B2%D0%BA%D0%B8-%D0%B2%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D0%B5%D0%B9-%D0%A2%D0%A1-%D1%81-%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D0%B8-%D0%92-%D0%BD%D0%B0-%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8E-D.pdf" target="_blank" rel="noopener">
+            <span class="ud-doc-n">08</span>
+            <span class="ud-doc-t">Образовательная программа переподготовки водителей ТС с категории «В», на категорию «D»</span>
+            <span class="ud-doc-go">PDF<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
+          </a></li>
+          <li><a class="ud-doc" href="https://uspeh-81.ru/wp-content/uploads/2026/03/9.-%D0%9E%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F-%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0-%D0%BF%D0%B5%D1%80%D0%B5%D0%BF%D0%BE%D0%B4%D0%B3%D0%BE%D1%82%D0%BE%D0%B2%D0%BA%D0%B8-%D0%B2%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D0%B5%D0%B9-%D0%A2%D0%A1-%D1%81-%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D0%B8-%D0%A1-%D0%BF%D0%BE%D0%B4%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D0%B8-%D0%A11-%D0%BD%D0%B0-%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8E-D.pdf" target="_blank" rel="noopener">
+            <span class="ud-doc-n">09</span>
+            <span class="ud-doc-t">Образовательная программа переподготовки водителей ТС с категории «С», подкатегории «С1» на категорию «D»</span>
+            <span class="ud-doc-go">PDF<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
+          </a></li>
+          <li><a class="ud-doc" href="https://uspeh-81.ru/wp-content/uploads/2026/03/10.-%D0%9E%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F-%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0-%D0%BF%D0%B5%D1%80%D0%B5%D0%BF%D0%BE%D0%B4%D0%B3%D0%BE%D1%82%D0%BE%D0%B2%D0%BA%D0%B8-%D0%B2%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D0%B5%D0%B9-%D0%A2%D0%A1-%D1%81-%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D0%B8-%D0%A1-%D0%BF%D0%BE%D0%B4%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D0%B8-%D0%A11-%D0%BD%D0%B0-%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8E-%D0%92.pdf" target="_blank" rel="noopener">
+            <span class="ud-doc-n">10</span>
+            <span class="ud-doc-t">Образовательная программа переподготовки водителей ТС с категории «С», подкатегории «С1» на категорию «В»</span>
+            <span class="ud-doc-go">PDF<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
+          </a></li>
+          <li><a class="ud-doc" href="https://uspeh-81.ru/wp-content/uploads/2026/03/11.-%D0%9E%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F-%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0-%D0%BF%D0%B5%D1%80%D0%B5%D0%BF%D0%BE%D0%B4%D0%B3%D0%BE%D1%82%D0%BE%D0%B2%D0%BA%D0%B8-%D0%B2%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D0%B5%D0%B9-%D0%A2%D0%A1-%D1%81-%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D0%B8-%D0%A1-%D0%BD%D0%B0-%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8E-%D0%A1%D0%95.pdf" target="_blank" rel="noopener">
+            <span class="ud-doc-n">11</span>
+            <span class="ud-doc-t">Образовательная программа переподготовки водителей ТС с категории «С», на категорию «СЕ»</span>
+            <span class="ud-doc-go">PDF<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
+          </a></li>
+          <li><a class="ud-doc" href="https://uspeh-81.ru/wp-content/uploads/2026/03/12.-%D0%9E%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F-%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0-%D0%BF%D0%B5%D1%80%D0%B5%D0%BF%D0%BE%D0%B4%D0%B3%D0%BE%D1%82%D0%BE%D0%B2%D0%BA%D0%B8-%D0%B2%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D0%B5%D0%B9-%D0%A2%D0%A1-%D1%81-%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D0%B8-D-%D0%BF%D0%BE%D0%B4%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D0%B8-D-1-%D0%BD%D0%B0-%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8E-%D0%92.pdf" target="_blank" rel="noopener">
+            <span class="ud-doc-n">12</span>
+            <span class="ud-doc-t">Образовательная программа переподготовки водителей ТС с категории «D», подкатегории «D 1» на категорию «В»</span>
+            <span class="ud-doc-go">PDF<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
+          </a></li>
+          <li><a class="ud-doc" href="https://uspeh-81.ru/wp-content/uploads/2026/03/13.-%D0%9E%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F-%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0-%D0%BF%D0%B5%D1%80%D0%B5%D0%BF%D0%BE%D0%B4%D0%B3%D0%BE%D1%82%D0%BE%D0%B2%D0%BA%D0%B8-%D0%B2%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D0%B5%D0%B9-%D0%A2%D0%A1-%D1%81-%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D0%B8-D-%D0%BD%D0%B0-%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8E-D%D0%95.pdf" target="_blank" rel="noopener">
+            <span class="ud-doc-n">13</span>
+            <span class="ud-doc-t">Образовательная программа переподготовки водителей ТС с категории «D» на категорию «DЕ»</span>
+            <span class="ud-doc-go">PDF<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
+          </a></li>
+          <li><a class="ud-doc" href="https://uspeh-81.ru/wp-content/uploads/2026/03/14.-%D0%9E%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F-%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0-%D0%BF%D0%B5%D1%80%D0%B5%D0%BF%D0%BE%D0%B4%D0%B3%D0%BE%D1%82%D0%BE%D0%B2%D0%BA%D0%B8-%D0%B2%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D0%B5%D0%B9-%D0%A2%D0%A1-%D1%81-%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D0%B8-D-%D0%BF%D0%BE%D0%B4%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D0%B8-D-1-%D0%BD%D0%B0-%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8E-%D0%A1.pdf" target="_blank" rel="noopener">
+            <span class="ud-doc-n">14</span>
+            <span class="ud-doc-t">Образовательная программа переподготовки водителей ТС с категории «D», подкатегории «D 1» на категорию «С»</span>
+            <span class="ud-doc-go">PDF<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
+          </a></li>
+          <li><a class="ud-doc" href="https://uspeh-81.ru/wp-content/uploads/2026/03/15.-%D0%9E%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F-%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0-%D0%BF%D0%B5%D1%80%D0%B5%D0%BF%D0%BE%D0%B4%D0%B3%D0%BE%D1%82%D0%BE%D0%B2%D0%BA%D0%B8-%D0%B2%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D0%B5%D0%B9-%D0%A2%D0%A1-%D1%81-%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D0%B9-%D0%9C-%D0%90.pdf" target="_blank" rel="noopener">
+            <span class="ud-doc-n">15</span>
+            <span class="ud-doc-t">Образовательная программа переподготовки водителей ТС с категорий «М», «А», подкатегорий «А1», «В1», (с мотоциклетной посадкой или рулем мотоциклетного типа) на категорию «В»</span>
+            <span class="ud-doc-go">PDF<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
+          </a></li>
+          <li><a class="ud-doc" href="https://uspeh-81.ru/wp-content/uploads/2026/03/16.-%D0%9E%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F-%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0-%D0%BF%D0%B5%D1%80%D0%B5%D0%BF%D0%BE%D0%B4%D0%B3%D0%BE%D1%82%D0%BE%D0%B2%D0%BA%D0%B8-%D0%B2%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D0%B5%D0%B9-%D0%A2%D0%A1-%D1%81-%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D0%B9-%D0%9C-%D0%90-.pdf" target="_blank" rel="noopener">
+            <span class="ud-doc-n">16</span>
+            <span class="ud-doc-t">Образовательная программа переподготовки водителей ТС с категорий «М», «А», подкатегорий «А1», «В1», (с мотоциклетной посадкой или рулем мотоциклетного типа) на категорию «С»</span>
+            <span class="ud-doc-go">PDF<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
+          </a></li>
+          <li><a class="ud-doc" href="https://uspeh-81.ru/wp-content/uploads/2026/03/17.%D0%90%D0%B4%D0%B0%D0%BF%D1%82%D0%B8%D0%B2%D0%BD%D0%B0%D1%8F-%D0%9E%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F-%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0-%D0%BF%D1%80%D0%BE%D1%84%D0%B5%D1%81%D1%81%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B9-%D0%BF%D0%BE%D0%B4%D0%B3%D0%BE%D1%82%D0%BE%D0%B2%D0%BA%D0%B8-%D0%B2%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D0%B5%D0%B9-%D0%A2%D0%A1-%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D0%B8-%D0%92.pdf" target="_blank" rel="noopener">
+            <span class="ud-doc-n">17</span>
+            <span class="ud-doc-t">Адаптивная Образовательная программа профессиональной подготовки водителей ТС категории «В» для лиц с ограниченными возможностями здоровья</span>
+            <span class="ud-doc-go">PDF<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
+          </a></li>
+          <li><a class="ud-doc" href="https://uspeh-81.ru/wp-content/uploads/2026/03/18.-%D0%9E%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F-%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0-%D0%BF%D0%B5%D1%80%D0%B5%D0%BF%D0%BE%D0%B4%D0%B3%D0%BE%D1%82%D0%BE%D0%B2%D0%BA%D0%B8-%D0%B2%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D0%B5%D0%B9-%D0%A2%D0%A1-%D1%81-%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D0%B9-%D0%92-%D0%A1-D-%D0%BF%D0%BE%D0%B4%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D0%B9-%D0%921-%D0%A11-D1-%D0%BD%D0%B0-%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8E-%D0%90.pdf" target="_blank" rel="noopener">
+            <span class="ud-doc-n">18</span>
+            <span class="ud-doc-t">Образовательная программа переподготовки водителей ТС с категорий «В», «С», «D», подкатегорий «В1», «С1», «D1», на категорию «А»</span>
+            <span class="ud-doc-go">PDF<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
+          </a></li>
+          <li><a class="ud-doc" href="https://uspeh-81.ru/wp-content/uploads/2026/03/19.-%D0%9E%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F-%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0-%D0%BF%D0%B5%D1%80%D0%B5%D0%BF%D0%BE%D0%B4%D0%B3%D0%BE%D1%82%D0%BE%D0%B2%D0%BA%D0%B8-%D0%B2%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D0%B5%D0%B9-%D0%A2%D0%A1-%D1%81-%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D0%B9-%D0%92-%D0%A1-D-%D0%BF%D0%BE%D0%B4%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D0%B9-%D0%921-%D0%A11-D1-%D0%BD%D0%B0-%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8E-%D0%901.pdf" target="_blank" rel="noopener">
+            <span class="ud-doc-n">19</span>
+            <span class="ud-doc-t">Образовательная программа переподготовки водителей ТС с категорий «В», «С», «D», подкатегорий «В1», «С1», «D1», на категорию «А1»</span>
+            <span class="ud-doc-go">PDF<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
+          </a></li>
+        </ol>
+      </details>
+      <details class="ud-sec" id="ud-s5">
+        <summary>
+          <span class="ud-sec-n">05 / 06</span>
+          <span class="ud-sec-t">Учебные планы, календарный график и расписание занятий профессиональной подготовки водителей с 1 марта 2026 года</span>
+          <span class="ud-sec-c">18 документов</span>
+          <span class="ud-plus" aria-hidden="true"></span>
+        </summary>
+        <ol class="ud-list">
+          <li><a class="ud-doc" href="https://uspeh-81.ru/wp-content/uploads/2026/03/1.-%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D1%8B%D0%B9-%D0%9F%D0%BB%D0%B0%D0%BD-%D0%9A%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D0%BD%D1%8B%D0%B9-%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D0%BA-%D0%B8-%D1%80%D0%B0%D1%81%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B7%D0%B0%D0%BD%D1%8F%D1%82%D0%B8%D0%B9-%D0%BF%D1%80%D0%BE%D1%84%D0%B5%D1%81%D1%81%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B9-%D0%BF%D0%BE%D0%B4%D0%B3%D0%BE%D1%82%D0%BE%D0%B2%D0%BA%D0%B8-%D0%B2%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D0%B5%D0%B9-%D0%A2%D0%A1-%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D0%B8-%D0%9C.pdf" target="_blank" rel="noopener">
+            <span class="ud-doc-n">01</span>
+            <span class="ud-doc-t">Учебный План, Календарный график и расписание занятий профессиональной подготовки водителей ТС категории М</span>
+            <span class="ud-doc-go">PDF<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
+          </a></li>
+          <li><a class="ud-doc" href="https://uspeh-81.ru/wp-content/uploads/2026/03/2.-%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D1%8B%D0%B9-%D0%9F%D0%BB%D0%B0%D0%BD-%D0%9A%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D0%BD%D1%8B%D0%B9-%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D0%BA-%D0%B8-%D1%80%D0%B0%D1%81%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B7%D0%B0%D0%BD%D1%8F%D1%82%D0%B8%D0%B9-%D0%BF%D1%80%D0%BE%D1%84%D0%B5%D1%81%D1%81%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B9-%D0%BF%D0%BE%D0%B4%D0%B3%D0%BE%D1%82%D0%BE%D0%B2%D0%BA%D0%B8-%D0%B2%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D0%B5%D0%B9-%D0%A2%D0%A1-%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D0%B8-%D0%901.pdf" target="_blank" rel="noopener">
+            <span class="ud-doc-n">02</span>
+            <span class="ud-doc-t">Учебный План, Календарный график и расписание занятий профессиональной подготовки водителей ТС категории А1</span>
+            <span class="ud-doc-go">PDF<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
+          </a></li>
+          <li><a class="ud-doc" href="https://uspeh-81.ru/wp-content/uploads/2026/03/3.-%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D1%8B%D0%B9-%D0%9F%D0%BB%D0%B0%D0%BD-%D0%9A%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D0%BD%D1%8B%D0%B9-%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D0%BA-%D0%B8-%D1%80%D0%B0%D1%81%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B7%D0%B0%D0%BD%D1%8F%D1%82%D0%B8%D0%B9-%D0%BF%D1%80%D0%BE%D1%84%D0%B5%D1%81%D1%81%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B9-%D0%BF%D0%BE%D0%B4%D0%B3%D0%BE%D1%82%D0%BE%D0%B2%D0%BA%D0%B8-%D0%B2%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D0%B5%D0%B9-%D0%A2%D0%A1-%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D0%B8-%D0%92.pdf" target="_blank" rel="noopener">
+            <span class="ud-doc-n">03</span>
+            <span class="ud-doc-t">Учебный План, Календарный график и расписание занятий профессиональной подготовки водителей ТС категории В</span>
+            <span class="ud-doc-go">PDF<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
+          </a></li>
+          <li><a class="ud-doc" href="https://uspeh-81.ru/wp-content/uploads/2026/03/4.-%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D1%8B%D0%B9-%D0%9F%D0%BB%D0%B0%D0%BD-%D0%9A%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D0%BD%D1%8B%D0%B9-%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D0%BA-%D0%B8-%D1%80%D0%B0%D1%81%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B7%D0%B0%D0%BD%D1%8F%D1%82%D0%B8%D0%B9-%D0%BF%D1%80%D0%BE%D1%84%D0%B5%D1%81%D1%81%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B9-%D0%BF%D0%BE%D0%B4%D0%B3%D0%BE%D1%82%D0%BE%D0%B2%D0%BA%D0%B8-%D0%B2%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D0%B5%D0%B9-%D0%A2%D0%A1-%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D0%B8-%D0%92-%D0%B4%D0%BB%D1%8F-%D0%BB%D0%B8%D1%86-%D0%BD%D0%B5-%D0%B4%D0%BE%D1%81%D1%82%D0%B8%D0%B3%D1%88%D0%B8%D1%85-18-%D0%BB%D0%B5%D1%82.pdf" target="_blank" rel="noopener">
+            <span class="ud-doc-n">04</span>
+            <span class="ud-doc-t">Учебный План, Календарный график и расписание занятий профессиональной подготовки водителей ТС категории В для лиц не достигших 18 лет</span>
+            <span class="ud-doc-go">PDF<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
+          </a></li>
+          <li><a class="ud-doc" href="https://uspeh-81.ru/wp-content/uploads/2026/03/5.-%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D1%8B%D0%B9-%D0%9F%D0%BB%D0%B0%D0%BD-%D0%9A%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D0%BD%D1%8B%D0%B9-%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D0%BA-%D0%B8-%D1%80%D0%B0%D1%81%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B7%D0%B0%D0%BD%D1%8F%D1%82%D0%B8%D0%B9-%D0%BF%D1%80%D0%BE%D1%84%D0%B5%D1%81%D1%81%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B9-%D0%BF%D0%BE%D0%B4%D0%B3%D0%BE%D1%82%D0%BE%D0%B2%D0%BA%D0%B8-%D0%B2%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D0%B5%D0%B9-%D0%A2%D0%A1-%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D0%B8-%D0%A1.pdf" target="_blank" rel="noopener">
+            <span class="ud-doc-n">05</span>
+            <span class="ud-doc-t">Учебный План, Календарный график и расписание занятий профессиональной подготовки водителей ТС категории С</span>
+            <span class="ud-doc-go">PDF<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
+          </a></li>
+          <li><a class="ud-doc" href="https://uspeh-81.ru/wp-content/uploads/2026/03/6.-%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D1%8B%D0%B9-%D0%9F%D0%BB%D0%B0%D0%BD-%D0%9A%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D0%BD%D1%8B%D0%B9-%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D0%BA-%D0%B8-%D1%80%D0%B0%D1%81%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B7%D0%B0%D0%BD%D1%8F%D1%82%D0%B8%D0%B9-%D0%BF%D1%80%D0%BE%D1%84%D0%B5%D1%81%D1%81%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B9-%D0%BF%D0%BE%D0%B4%D0%B3%D0%BE%D1%82%D0%BE%D0%B2%D0%BA%D0%B8-%D0%B2%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D0%B5%D0%B9-%D0%A2%D0%A1-%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D0%B8-%D0%A1-%D0%B4%D0%BB%D1%8F-%D0%BB%D0%B8%D1%86-%D0%BD%D0%B5-%D0%B4%D0%BE%D1%81%D1%82%D0%B8%D0%B3%D1%88%D0%B8%D1%85-18-%D0%BB%D0%B5%D1%82.pdf" target="_blank" rel="noopener">
+            <span class="ud-doc-n">06</span>
+            <span class="ud-doc-t">Учебный План, Календарный график и расписание занятий профессиональной подготовки водителей ТС категории С для лиц не достигших 18 лет</span>
+            <span class="ud-doc-go">PDF<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
+          </a></li>
+          <li><a class="ud-doc" href="https://uspeh-81.ru/wp-content/uploads/2026/03/7.-%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D1%8B%D0%B9-%D0%9F%D0%BB%D0%B0%D0%BD-%D0%9A%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D0%BD%D1%8B%D0%B9-%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D0%BA-%D0%B8-%D1%80%D0%B0%D1%81%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B7%D0%B0%D0%BD%D1%8F%D1%82%D0%B8%D0%B9-%D0%BF%D0%B5%D1%80%D0%B5%D0%BF%D0%BE%D0%B4%D0%B3%D0%BE%D1%82%D0%BE%D0%B2%D0%BA%D0%B8-%D0%B2%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D0%B5%D0%B9-%D0%A2%D0%A1-%D1%81-%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D0%B8-%D0%92-%D0%BF%D0%BE%D0%B4%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D0%B8-%D0%921-%D0%BD%D0%B0-%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8E-%D0%A1.pdf" target="_blank" rel="noopener">
+            <span class="ud-doc-n">07</span>
+            <span class="ud-doc-t">Учебный План, Календарный график и расписание занятий переподготовки водителей ТС с категории В, подкатегории В1 на категорию С</span>
+            <span class="ud-doc-go">PDF<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
+          </a></li>
+          <li><a class="ud-doc" href="https://uspeh-81.ru/wp-content/uploads/2026/03/8.-%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D1%8B%D0%B9-%D0%9F%D0%BB%D0%B0%D0%BD-%D0%9A%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D0%BD%D1%8B%D0%B9-%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D0%BA-%D0%B8-%D1%80%D0%B0%D1%81%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B7%D0%B0%D0%BD%D1%8F%D1%82%D0%B8%D0%B9-%D0%BF%D0%B5%D1%80%D0%B5%D0%BF%D0%BE%D0%B4%D0%B3%D0%BE%D1%82%D0%BE%D0%B2%D0%BA%D0%B8-%D0%B2%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D0%B5%D0%B9-%D0%A2%D0%A1-%D1%81-%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D0%B8-%D0%92-%D0%BD%D0%B0-%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8E-D.pdf" target="_blank" rel="noopener">
+            <span class="ud-doc-n">08</span>
+            <span class="ud-doc-t">Учебный План, Календарный график и расписание занятий переподготовки водителей ТС с категории В, на категорию D</span>
+            <span class="ud-doc-go">PDF<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
+          </a></li>
+          <li><a class="ud-doc" href="https://uspeh-81.ru/wp-content/uploads/2026/03/9.-%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D1%8B%D0%B9-%D0%9F%D0%BB%D0%B0%D0%BD-%D0%9A%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D0%BD%D1%8B%D0%B9-%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D0%BA-%D0%B8-%D1%80%D0%B0%D1%81%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B7%D0%B0%D0%BD%D1%8F%D1%82%D0%B8%D0%B9-%D0%BF%D0%B5%D1%80%D0%B5%D0%BF%D0%BE%D0%B4%D0%B3%D0%BE%D1%82%D0%BE%D0%B2%D0%BA%D0%B8-%D0%B2%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D0%B5%D0%B9-%D0%A2%D0%A1-%D1%81-%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D0%B8-%D0%A1-%D0%BF%D0%BE%D0%B4%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D0%B8-%D0%A11-%D0%BD%D0%B0-%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8E-D.pdf" target="_blank" rel="noopener">
+            <span class="ud-doc-n">09</span>
+            <span class="ud-doc-t">Учебный План, Календарный график и расписание занятий переподготовки водителей ТС с категории С, подкатегории С1 на категорию D</span>
+            <span class="ud-doc-go">PDF<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
+          </a></li>
+          <li><a class="ud-doc" href="https://uspeh-81.ru/wp-content/uploads/2026/03/10.-%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D1%8B%D0%B9-%D0%9F%D0%BB%D0%B0%D0%BD-%D0%9A%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D0%BD%D1%8B%D0%B9-%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D0%BA-%D0%B8-%D1%80%D0%B0%D1%81%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B7%D0%B0%D0%BD%D1%8F%D1%82%D0%B8%D0%B9-%D0%BF%D0%B5%D1%80%D0%B5%D0%BF%D0%BE%D0%B4%D0%B3%D0%BE%D1%82%D0%BE%D0%B2%D0%BA%D0%B8-%D0%B2%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D0%B5%D0%B9-%D0%A2%D0%A1-%D1%81-%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D0%B8-%D0%A1-%D0%BF%D0%BE%D0%B4%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D0%B8-%D0%A11-%D0%BD%D0%B0-%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8E-%D0%92.pdf" target="_blank" rel="noopener">
+            <span class="ud-doc-n">10</span>
+            <span class="ud-doc-t">Учебный План, Календарный график и расписание занятий переподготовки водителей ТС с категории С, подкатегории С1 на категорию В</span>
+            <span class="ud-doc-go">PDF<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
+          </a></li>
+          <li><a class="ud-doc" href="https://uspeh-81.ru/wp-content/uploads/2026/03/11.-%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D1%8B%D0%B9-%D0%9F%D0%BB%D0%B0%D0%BD-%D0%9A%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D0%BD%D1%8B%D0%B9-%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D0%BA-%D0%B8-%D1%80%D0%B0%D1%81%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B7%D0%B0%D0%BD%D1%8F%D1%82%D0%B8%D0%B9-%D0%BF%D0%B5%D1%80%D0%B5%D0%BF%D0%BE%D0%B4%D0%B3%D0%BE%D1%82%D0%BE%D0%B2%D0%BA%D0%B8-%D0%B2%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D0%B5%D0%B9-%D0%A2%D0%A1-%D1%81-%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D0%B8-%D0%A1-%D0%BD%D0%B0-%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8E-%D0%A1%D0%95.pdf" target="_blank" rel="noopener">
+            <span class="ud-doc-n">11</span>
+            <span class="ud-doc-t">Учебный План, Календарный график и расписание занятий переподготовки водителей ТС с категории С, на категорию СЕ</span>
+            <span class="ud-doc-go">PDF<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
+          </a></li>
+          <li><a class="ud-doc" href="https://uspeh-81.ru/wp-content/uploads/2026/03/12.-%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D1%8B%D0%B9-%D0%9F%D0%BB%D0%B0%D0%BD-%D0%9A%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D0%BD%D1%8B%D0%B9-%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D0%BA-%D0%B8-%D1%80%D0%B0%D1%81%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B7%D0%B0%D0%BD%D1%8F%D1%82%D0%B8%D0%B9-%D0%BF%D0%B5%D1%80%D0%B5%D0%BF%D0%BE%D0%B4%D0%B3%D0%BE%D1%82%D0%BE%D0%B2%D0%BA%D0%B8-%D0%B2%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D0%B5%D0%B9-%D0%A2%D0%A1-%D1%81-%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D0%B8-D-%D0%BF%D0%BE%D0%B4%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D0%B8-D-1-%D0%BD%D0%B0-%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8E-%D0%92.pdf" target="_blank" rel="noopener">
+            <span class="ud-doc-n">12</span>
+            <span class="ud-doc-t">Учебный План, Календарный график и расписание занятий переподготовки водителей ТС с категории D, подкатегории D 1 на категорию В</span>
+            <span class="ud-doc-go">PDF<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
+          </a></li>
+          <li><a class="ud-doc" href="https://uspeh-81.ru/wp-content/uploads/2026/03/13.-%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D1%8B%D0%B9-%D0%9F%D0%BB%D0%B0%D0%BD-%D0%9A%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D0%BD%D1%8B%D0%B9-%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D0%BA-%D0%B8-%D1%80%D0%B0%D1%81%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B7%D0%B0%D0%BD%D1%8F%D1%82%D0%B8%D0%B9-%D0%BF%D0%B5%D1%80%D0%B5%D0%BF%D0%BE%D0%B4%D0%B3%D0%BE%D1%82%D0%BE%D0%B2%D0%BA%D0%B8-%D0%B2%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D0%B5%D0%B9-%D0%A2%D0%A1-%D1%81-%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D0%B8-D-%D0%BD%D0%B0-%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8E-D%D0%95.pdf" target="_blank" rel="noopener">
+            <span class="ud-doc-n">13</span>
+            <span class="ud-doc-t">Учебный План, Календарный график и расписание занятий переподготовки водителей ТС с категории D на категорию DЕ</span>
+            <span class="ud-doc-go">PDF<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
+          </a></li>
+          <li><a class="ud-doc" href="https://uspeh-81.ru/wp-content/uploads/2026/03/14.-%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D1%8B%D0%B9-%D0%9F%D0%BB%D0%B0%D0%BD-%D0%9A%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D0%BD%D1%8B%D0%B9-%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D0%BA-%D0%B8-%D1%80%D0%B0%D1%81%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B7%D0%B0%D0%BD%D1%8F%D1%82%D0%B8%D0%B9-%D0%BF%D0%B5%D1%80%D0%B5%D0%BF%D0%BE%D0%B4%D0%B3%D0%BE%D1%82%D0%BE%D0%B2%D0%BA%D0%B8-%D0%B2%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D0%B5%D0%B9-%D0%A2%D0%A1-%D1%81-%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D0%B8-D-%D0%BF%D0%BE%D0%B4%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D0%B8-D-1-%D0%BD%D0%B0-%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8E-%D0%A1.pdf" target="_blank" rel="noopener">
+            <span class="ud-doc-n">14</span>
+            <span class="ud-doc-t">Учебный План, Календарный график и расписание занятий переподготовки водителей ТС с категории D, подкатегории D 1 на категорию С</span>
+            <span class="ud-doc-go">PDF<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
+          </a></li>
+          <li><a class="ud-doc" href="https://uspeh-81.ru/wp-content/uploads/2026/03/15.-%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D1%8B%D0%B9-%D0%9F%D0%BB%D0%B0%D0%BD-%D0%9A%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D0%BD%D1%8B%D0%B9-%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D0%BA-%D0%B8-%D1%80%D0%B0%D1%81%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B7%D0%B0%D0%BD%D1%8F%D1%82%D0%B8%D0%B9-%D0%BF%D0%B5%D1%80%D0%B5%D0%BF%D0%BE%D0%B4%D0%B3%D0%BE%D1%82%D0%BE%D0%B2%D0%BA%D0%B8-%D0%B2%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D0%B5%D0%B9-%D0%A2%D0%A1-%D1%81-%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D0%B9-%D0%9C-%D0%90-%D0%BF%D0%BE%D0%B4%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D0%B9-%D0%901-%D0%921.pdf" target="_blank" rel="noopener">
+            <span class="ud-doc-n">15</span>
+            <span class="ud-doc-t">Учебный План, Календарный график и расписание занятий переподготовки водителей ТС с категорий М, А, подкатегорий А1, В1, с мотоциклетной посадкой или рулем мотоциклетного типа на категорию В</span>
+            <span class="ud-doc-go">PDF<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
+          </a></li>
+          <li><a class="ud-doc" href="https://uspeh-81.ru/wp-content/uploads/2026/03/17.-%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D1%8B%D0%B9-%D0%9F%D0%BB%D0%B0%D0%BD-%D0%9A%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D0%BD%D1%8B%D0%B9-%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D0%BA-%D0%B8-%D1%80%D0%B0%D1%81%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B7%D0%B0%D0%BD%D1%8F%D1%82%D0%B8%D0%B9-%D0%BF%D0%BE-%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B5-%D0%BF%D1%80%D0%BE%D1%84%D0%B5%D1%81%D1%81%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B9-%D0%BF%D0%BE%D0%B4%D0%B3%D0%BE%D1%82.-%D0%B2%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D0%B5%D0%B9-%D0%A2%D0%A1-%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D0%B8-%D0%92.pdf" target="_blank" rel="noopener">
+            <span class="ud-doc-n">17</span>
+            <span class="ud-doc-t">Учебный План, Календарный график и расписание занятий по программе профессиональной подгот. водителей ТС категории В для лиц с огранич.возмож. здоровья</span>
+            <span class="ud-doc-go">PDF<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
+          </a></li>
+          <li><a class="ud-doc" href="https://uspeh-81.ru/wp-content/uploads/2026/03/18.-%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D1%8B%D0%B9-%D0%9F%D0%BB%D0%B0%D0%BD-%D0%9A%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D0%BD%D1%8B%D0%B9-%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D0%BA-%D0%B8-%D1%80%D0%B0%D1%81%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B7%D0%B0%D0%BD%D1%8F%D1%82%D0%B8%D0%B9-%D0%BF%D0%B5%D1%80%D0%B5%D0%BF%D0%BE%D0%B4%D0%B3%D0%BE%D1%82%D0%BE%D0%B2%D0%BA%D0%B8-%D0%B2%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D0%B5%D0%B9-%D0%A2%D0%A1-%D1%81-%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D0%B9-%D0%92-%D0%A1-D-%D0%BF%D0%BE%D0%B4%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D0%B9-%D0%921-%D0%A11-D1-%D0%BD%D0%B0-%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8E-%D0%90.pdf" target="_blank" rel="noopener">
+            <span class="ud-doc-n">18</span>
+            <span class="ud-doc-t">Учебный План, Календарный график и расписание занятий переподготовки водителей ТС с категорий В, С, D, подкатегорий В1, С1, D1, на категорию А</span>
+            <span class="ud-doc-go">PDF<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
+          </a></li>
+          <li><a class="ud-doc" href="https://uspeh-81.ru/wp-content/uploads/2026/03/19.-%D0%A3%D1%87%D0%B5%D0%B1%D0%BD%D1%8B%D0%B9-%D0%9F%D0%BB%D0%B0%D0%BD-%D0%9A%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D0%BD%D1%8B%D0%B9-%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D0%BA-%D0%B8-%D1%80%D0%B0%D1%81%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B7%D0%B0%D0%BD%D1%8F%D1%82%D0%B8%D0%B9-%D0%BF%D0%B5%D1%80%D0%B5%D0%BF%D0%BE%D0%B4%D0%B3%D0%BE%D1%82%D0%BE%D0%B2%D0%BA%D0%B8-%D0%B2%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D0%B5%D0%B9-%D0%A2%D0%A1-%D1%81-%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D0%B9-%D0%92-%D0%A1-D-%D0%BF%D0%BE%D0%B4%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D0%B9-%D0%921-%D0%A11-D1-%D0%BD%D0%B0-%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8E-%D0%901.pdf" target="_blank" rel="noopener">
+            <span class="ud-doc-n">19</span>
+            <span class="ud-doc-t">Учебный План, Календарный график и расписание занятий переподготовки водителей ТС с категорий В, С, D, подкатегорий В1, С1, D1, на категорию А1</span>
+            <span class="ud-doc-go">PDF<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
+          </a></li>
+        </ol>
+      </details>
+      <details class="ud-sec" id="ud-s6">
+        <summary>
+          <span class="ud-sec-n">06 / 06</span>
+          <span class="ud-sec-t">Методические материалы</span>
+          <span class="ud-sec-c">25 документов</span>
+          <span class="ud-plus" aria-hidden="true"></span>
+        </summary>
+        <ol class="ud-list">
+          <li><a class="ud-doc" href="https://uspeh-81.ru/wp-content/uploads/2025/05/%D0%9C%D0%B5%D1%82%D0%BE%D0%B4%D0%B8%D0%BA%D0%B0-%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F-%D1%8D%D0%BA%D0%B7%D0%B0%D0%BC%D0%B5%D0%BD%D0%BE%D0%B2-%D0%BF%D0%BE-%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8E-%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BF%D0%BE%D1%80%D1%82%D0%BD%D1%8B%D0%BC-%D1%81%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B2%D0%BE%D0%BC-%D0%B2-%D1%83%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%8F%D1%85-%D0%B4%D0%BE%D1%80%D0%BE%D0%B6%D0%BD%D0%BE%D0%B3%D0%BE-%D0%B4%D0%B2%D0%B8%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F.pdf" target="_blank" rel="noopener">
+            <span class="ud-doc-n">01</span>
+            <span class="ud-doc-t">Методика проведения экзаменов по управлению транспортным средством в условиях дорожного движения</span>
+            <span class="ud-doc-go">PDF<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
+          </a></li>
+          <li><a class="ud-doc" href="https://uspeh-81.ru/wp-content/uploads/2025/05/%D0%9F%D0%BE%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BE-%D0%BF%D1%80%D0%B8%D0%B5%D0%BC%D0%B5-%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%B8-%D0%B2%D1%8B%D0%BF%D1%83%D1%81%D0%BA%D0%B5-%D0%B8-%D0%BE%D1%82%D1%87%D0%B8%D1%81%D0%BB%D0%B5%D0%BD%D0%B8%D0%B8-%D0%BE%D0%B1%D1%83%D1%87%D0%B0%D1%8E%D1%89%D0%B8%D1%85%D1%81%D1%8F.pdf" target="_blank" rel="noopener">
+            <span class="ud-doc-n">02</span>
+            <span class="ud-doc-t">Положение о приеме обучении выпуске и отчислении обучающихся</span>
+            <span class="ud-doc-go">PDF<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
+          </a></li>
+          <li><a class="ud-doc" href="https://uspeh-81.ru/wp-content/uploads/2025/05/%D0%9F%D0%BE%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BE%D0%B1-%D0%B0%D0%BD%D1%82%D0%B8%D1%82%D0%B5%D1%80%D1%80%D0%BE%D1%80%D0%B8%D1%81%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B9-%D0%B1%D0%B5%D0%B7%D0%BE%D0%BF%D0%B0%D1%81%D0%BD%D0%BE%D1%81%D1%82%D0%B8.pdf" target="_blank" rel="noopener">
+            <span class="ud-doc-n">03</span>
+            <span class="ud-doc-t">Положение об антитеррористической безопасности</span>
+            <span class="ud-doc-go">PDF<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
+          </a></li>
+          <li><a class="ud-doc" href="https://uspeh-81.ru/wp-content/uploads/2025/05/%D0%9F%D0%BE%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BE%D0%B1-%D0%B8%D1%82%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D0%B9-%D0%B0%D1%82%D1%82%D0%B5%D1%81%D1%82%D0%B0%D1%86%D0%B8%D0%B8-%D1%82%D0%B5%D0%BA%D1%83%D1%89%D0%B5%D0%BC-%D0%B8-%D0%BF%D1%80%D0%BE%D0%BC%D0%B5%D0%B6%D1%83%D1%82%D0%BE%D1%87%D0%BD%D0%BE%D0%BC-%D0%BA%D0%BE%D0%BD%D1%82%D1%80%D0%BE%D0%BB%D0%B5-%D0%B7%D0%BD%D0%B0%D0%BD%D0%B8%D0%B9.pdf" target="_blank" rel="noopener">
+            <span class="ud-doc-n">04</span>
+            <span class="ud-doc-t">Положение об итоговой аттестации текущем и промежуточном контроле знаний</span>
+            <span class="ud-doc-go">PDF<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
+          </a></li>
+          <li><a class="ud-doc" href="https://uspeh-81.ru/wp-content/uploads/2025/05/%D0%9F%D0%BE%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BE%D0%B1-%D0%BE%D0%BA%D0%B0%D0%B7%D0%B0%D0%BD%D0%B8%D0%B8-%D0%BF%D0%BB%D0%B0%D1%82%D0%BD%D1%8B%D1%85-%D1%83%D1%81%D0%BB%D1%83%D0%B3.pdf" target="_blank" rel="noopener">
+            <span class="ud-doc-n">05</span>
+            <span class="ud-doc-t">Положение об оказании платных услуг</span>
+            <span class="ud-doc-go">PDF<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
+          </a></li>
+          <li><a class="ud-doc" href="https://uspeh-81.ru/wp-content/uploads/2025/05/%D0%A2%D1%80%D0%B5%D0%B1%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F-%D0%BA-%D0%B2%D0%BD%D0%B5%D1%88%D0%BD%D0%B5%D0%BC%D1%83-%D0%B2%D0%B8%D0%B4%D1%83-%D1%81%D0%BB%D1%83%D1%88%D0%B0%D1%82%D0%B5%D0%BB%D0%B5%D0%B9.pdf" target="_blank" rel="noopener">
+            <span class="ud-doc-n">06</span>
+            <span class="ud-doc-t">Требования к внешнему виду слушателей</span>
+            <span class="ud-doc-go">PDF<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
+          </a></li>
+          <li><a class="ud-doc" href="https://uspeh-81.ru/wp-content/uploads/2025/06/%D0%9F%D0%BE%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B8%D0%BD%D0%B2%D0%B0%D0%BB%D0%B8%D0%B4%D0%BE%D0%B2-%D0%BF%D0%BE-%D1%81%D0%BB%D1%83%D1%85%D1%83.pdf" target="_blank" rel="noopener">
+            <span class="ud-doc-n">07</span>
+            <span class="ud-doc-t">Положение инвалидов по слуху</span>
+            <span class="ud-doc-go">PDF<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
+          </a></li>
+          <li><a class="ud-doc" href="https://uspeh-81.ru/wp-content/uploads/2026/07/%D0%9F%D0%BE%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BE-%D0%B2%D0%BD%D1%83%D1%82%D1%80%D0%B5%D0%BD%D0%BD%D0%B5%D0%BC-%D1%80%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D1%8F%D0%B4%D0%BA%D0%B5-%D0%B8-%D1%80%D0%B5%D0%B6%D0%B8%D0%BC%D0%B5-%D0%B7%D0%B0%D0%BD%D1%8F%D1%82%D0%B8%D0%B9-%D0%BE%D0%B1%D1%83%D1%87%D0%B0%D1%8E%D1%89%D0%B8%D1%85%D1%81%D1%8F.pdf" target="_blank" rel="noopener">
+            <span class="ud-doc-n">08</span>
+            <span class="ud-doc-t">Положение о внутреннем распорядке и режиме занятий обучающихся</span>
+            <span class="ud-doc-go">PDF<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
+          </a></li>
+          <li><a class="ud-doc" href="https://uspeh-81.ru/wp-content/uploads/2026/07/%D0%9F%D0%BE%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BE-%D0%B4%D0%BE%D0%BF%D0%BE%D0%BB%D0%BD%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D0%BC-%D0%BF%D1%80%D0%BE%D1%84%D0%B5%D1%81%D1%81%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%BC-%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B8-%D0%BF%D0%B5%D0%B4%D0%B0%D0%B3%D0%BE%D0%B3%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D1%85-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2.pdf" target="_blank" rel="noopener">
+            <span class="ud-doc-n">09</span>
+            <span class="ud-doc-t">Положение о дополнительном профессиональном образовании педагогических работников</span>
+            <span class="ud-doc-go">PDF<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
+          </a></li>
+          <li><a class="ud-doc" href="https://uspeh-81.ru/wp-content/uploads/2026/07/%D0%9F%D0%BE%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BE-%D0%B7%D0%B0%D1%89%D0%B8%D1%82%D0%B5-%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D1%85-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85.pdf" target="_blank" rel="noopener">
+            <span class="ud-doc-n">10</span>
+            <span class="ud-doc-t">Положение о защите персональных данных</span>
+            <span class="ud-doc-go">PDF<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
+          </a></li>
+          <li><a class="ud-doc" href="https://uspeh-81.ru/wp-content/uploads/2026/07/%D0%9F%D0%BE%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BE-%D0%BF%D0%BE%D1%80%D1%8F%D0%B4%D0%BA%D0%B5-%D0%BE%D1%80%D0%B3%D0%B0%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8-%D0%B8-%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F-%D1%81%D0%B0%D0%BC%D0%BE%D0%BE%D0%B1%D1%81%D0%BB%D0%B5%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F.pdf" target="_blank" rel="noopener">
+            <span class="ud-doc-n">11</span>
+            <span class="ud-doc-t">Положение о порядке организации и проведения самообследования</span>
+            <span class="ud-doc-go">PDF<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
+          </a></li>
+          <li><a class="ud-doc" href="https://uspeh-81.ru/wp-content/uploads/2026/07/%D0%9F%D0%BE%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BE-%D0%BF%D0%BE%D1%80%D1%8F%D0%B4%D0%BA%D0%B5-%D0%BF%D1%80%D0%B8%D0%B5%D0%BC%D0%B0-%D0%BE%D1%82%D1%87%D0%B8%D1%81%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B8-%D0%B2%D1%8B%D0%BF%D1%83%D1%81%D0%BA%D0%B0-%D0%BE%D0%B1%D1%83%D1%87%D0%B0%D1%8E%D1%89%D0%B8%D1%85%D1%81%D1%8F.pdf" target="_blank" rel="noopener">
+            <span class="ud-doc-n">12</span>
+            <span class="ud-doc-t">Положение о порядке приема, отчисления и выпуска обучающихся</span>
+            <span class="ud-doc-go">PDF<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
+          </a></li>
+          <li><a class="ud-doc" href="https://uspeh-81.ru/wp-content/uploads/2026/07/%D0%9F%D0%BE%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BE-%D0%BF%D0%BE%D1%80%D1%8F%D0%B4%D0%BA%D0%B5-%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D1%8F-.%D1%83-%D1%83%D1%87%D0%B0%D1%81%D1%82%D0%BD%D0%B8%D0%BA%D0%B0%D0%BC%D0%B8-%D0%BE%D0%B1%D1%80-%D1%8B%D1%85-%D0%BE%D1%82%D0%BD%D0%BE%D1%88%D0%B5%D0%BD%D0%B8%D0%B9-%D0%B8-%D0%B8%D1%85-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D0%BD%D0%B5%D0%BD%D0%B8%D1%8F.pdf" target="_blank" rel="noopener">
+            <span class="ud-doc-n">13</span>
+            <span class="ud-doc-t">Положение о порядке создания участниками обр-ых отношений и их исполнения</span>
+            <span class="ud-doc-go">PDF<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
+          </a></li>
+          <li><a class="ud-doc" href="https://uspeh-81.ru/wp-content/uploads/2026/07/%D0%9F%D0%BE%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BE-%D1%80%D0%B0%D0%B1%D0%BE%D1%87%D0%B5%D0%B9-%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B5-%D1%83%D1%87%D0%B5%D0%B1%D0%BD%D0%BE%D0%B3%D0%BE-%D0%BF%D1%80%D0%B5%D0%B4%D0%BC%D0%B5%D1%82%D0%B0.pdf" target="_blank" rel="noopener">
+            <span class="ud-doc-n">14</span>
+            <span class="ud-doc-t">Положение о рабочей программе учебного предмета</span>
+            <span class="ud-doc-go">PDF<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
+          </a></li>
+          <li><a class="ud-doc" href="https://uspeh-81.ru/wp-content/uploads/2026/07/%D0%9F%D0%BE%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BE-%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B5-%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%BE%D0%B9-%D1%82%D1%80%D1%83%D0%B4%D0%B0.pdf" target="_blank" rel="noopener">
+            <span class="ud-doc-n">15</span>
+            <span class="ud-doc-t">Положение о системе управления охраной труда</span>
+            <span class="ud-doc-go">PDF<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
+          </a></li>
+          <li><a class="ud-doc" href="https://uspeh-81.ru/wp-content/uploads/2026/07/%D0%9F%D0%BE%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BE%D0%B1-%D0%BE%D1%84%D0%B8%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%BC-%D1%81%D0%B0%D0%B9%D1%82%D0%B5-%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D0%B9-%D0%BE%D1%80%D0%B3%D0%B0%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8.pdf" target="_blank" rel="noopener">
+            <span class="ud-doc-n">16</span>
+            <span class="ud-doc-t">Положение об официальном сайте образовательной организации</span>
+            <span class="ud-doc-go">PDF<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
+          </a></li>
+          <li><a class="ud-doc" href="https://uspeh-81.ru/wp-content/uploads/2026/07/%D0%9F%D0%BE%D1%80%D1%8F%D0%B4%D0%BE%D0%BA-%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D0%B0%D0%B6%D0%B0-%D0%BF%D0%BE-%D0%B4%D0%B5%D0%B9%D1%81%D1%82%D0%B2%D0%B8%D1%8F%D0%BC-%D0%B2-%D0%A7%D0%A1.pdf" target="_blank" rel="noopener">
+            <span class="ud-doc-n">17</span>
+            <span class="ud-doc-t">Порядок проведения инструктажа по действиям в ЧС</span>
+            <span class="ud-doc-go">PDF<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
+          </a></li>
+          <li><a class="ud-doc" href="https://uspeh-81.ru/wp-content/uploads/2026/07/%D0%9F%D0%BE%D1%80%D1%8F%D0%B4%D0%BE%D0%BA-%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B8%D1%82%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D0%B9-%D0%B0%D1%82%D1%82%D0%B5%D1%81%D1%82%D0%B0%D1%86%D0%B8%D0%B8-%D0%BE%D0%B1%D1%83%D1%87%D0%B0%D1%8E%D1%89%D0%B8%D1%85%D1%81%D1%8F.pdf" target="_blank" rel="noopener">
+            <span class="ud-doc-n">18</span>
+            <span class="ud-doc-t">Порядок проведения итоговой аттестации обучающихся</span>
+            <span class="ud-doc-go">PDF<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
+          </a></li>
+          <li><a class="ud-doc" href="https://uspeh-81.ru/wp-content/uploads/2026/07/%D0%9F%D0%BE%D1%80%D1%8F%D0%B4%D0%BE%D0%BA-%D1%80%D0%B5%D0%B0%D0%BB%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8-%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D0%B0%D0%B6%D0%B0-%D0%BF%D0%BE-%D0%B4%D0%B5%D0%B9%D1%81%D1%82%D0%B2%D0%B8%D1%8F%D0%BC-%D0%B2-%D0%A7%D0%A1.pdf" target="_blank" rel="noopener">
+            <span class="ud-doc-n">19</span>
+            <span class="ud-doc-t">Порядок реализации инструктажа по действиям в ЧС</span>
+            <span class="ud-doc-go">PDF<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
+          </a></li>
+          <li><a class="ud-doc" href="https://uspeh-81.ru/wp-content/uploads/2026/07/%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%B0-%D0%BE%D0%BA%D0%B0%D0%B7%D0%B0%D0%BD%D0%B8%D1%8F-%D0%BF%D0%BB%D0%B0%D1%82%D0%BD%D1%8B%D1%85-%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D1%85-%D1%83%D1%81%D0%BB%D1%83%D0%B3.pdf" target="_blank" rel="noopener">
+            <span class="ud-doc-n">20</span>
+            <span class="ud-doc-t">Правила оказания платных образовательных услуг</span>
+            <span class="ud-doc-go">PDF<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
+          </a></li>
+          <li><a class="ud-doc" href="https://uspeh-81.ru/wp-content/uploads/2026/07/%D0%9F%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0-%D0%B2%D0%B2%D0%BE%D0%B4%D0%BD%D0%BE%D0%B3%D0%BE-%D0%BF%D1%80%D0%BE%D1%82%D0%B8%D0%B2%D0%BE%D0%BF%D0%BE%D0%B6%D0%B0%D1%80%D0%BD%D0%BE%D0%B3%D0%BE-%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D0%B0%D0%B6%D0%B0.pdf" target="_blank" rel="noopener">
+            <span class="ud-doc-n">21</span>
+            <span class="ud-doc-t">Программа вводного противопожарного инструктажа</span>
+            <span class="ud-doc-go">PDF<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
+          </a></li>
+          <li><a class="ud-doc" href="https://uspeh-81.ru/wp-content/uploads/2026/07/%D0%9F%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0-%D0%BF%D0%B5%D1%80%D0%B2%D0%B8%D1%87%D0%BD%D0%BE%D0%B3%D0%BE-%D0%BF%D1%80%D0%BE%D1%82%D0%B8%D0%B2%D0%BE%D0%BF%D0%BE%D0%B6%D0%B0%D1%80%D0%BD%D0%BE%D0%B3%D0%BE-%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D0%B0%D0%B6%D0%B0-%D0%BD%D0%B0-%D1%80%D0%B0%D0%B1%D0%BE%D1%87%D0%B5%D0%BC-%D0%BC%D0%B5%D1%81%D1%82%D0%B5.pdf" target="_blank" rel="noopener">
+            <span class="ud-doc-n">22</span>
+            <span class="ud-doc-t">Программа первичного противопожарного инструктажа на рабочем месте</span>
+            <span class="ud-doc-go">PDF<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
+          </a></li>
+          <li><a class="ud-doc" href="https://uspeh-81.ru/wp-content/uploads/2026/07/%D0%9F%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0-%D0%BF%D0%BE%D0%B2%D1%82%D0%BE%D1%80%D0%BD%D0%BE%D0%B3%D0%BE-%D0%BF%D1%80%D0%BE%D1%82%D0%B8%D0%B2%D0%BE%D0%BF%D0%BE%D0%B6%D0%B0%D1%80%D0%BD%D0%BE%D0%B3%D0%BE-%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D0%B0%D0%B6%D0%B0.pdf" target="_blank" rel="noopener">
+            <span class="ud-doc-n">23</span>
+            <span class="ud-doc-t">Программа повторного противопожарного инструктажа</span>
+            <span class="ud-doc-go">PDF<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
+          </a></li>
+          <li><a class="ud-doc" href="https://uspeh-81.ru/wp-content/uploads/2026/07/%D0%9F%D0%BE%D1%80%D1%8F%D0%B4%D0%BE%D0%BA-%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BB%D0%B8%D1%86-%D0%BE%D1%81%D1%83%D1%89%D0%B5%D1%81%D1%82%D0%B2%D0%BB%D1%8F%D1%8E%D1%89%D0%B8%D1%85-%D1%82%D1%80%D1%83%D0%B4%D0%BE%D0%B2%D1%83%D1%8E-%D0%B8%D0%BB%D0%B8-%D1%81%D0%BB%D1%83%D0%B6%D0%B5%D0%B1%D0%BD%D1%83%D1%8E-%D0%B4%D0%B5%D1%8F%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D1%8C-%D0%BF%D0%BE-%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0%D0%BC-%D0%BF%D1%80%D0%BE%D1%82%D0%B8%D0%B2%D0%BE%D0%BF%D0%BE%D0%B6%D0%B0%D1%80%D0%BD%D0%BE%D0%B3%D0%BE-%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D0%B0%D0%B6%D0%B0.pdf" target="_blank" rel="noopener">
+            <span class="ud-doc-n">24</span>
+            <span class="ud-doc-t">Порядок обучения лиц, осуществляющих трудовую или служебную деятельность, по программам противопожарного инструктажа</span>
+            <span class="ud-doc-go">PDF<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
+          </a></li>
+          <li><a class="ud-doc" href="https://uspeh-81.ru/wp-content/uploads/2026/07/%D0%9F%D0%BE%D1%80%D1%8F%D0%B4%D0%BE%D0%BA-%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BF%D1%80%D0%BE%D0%BC%D0%B5%D0%B6%D1%83%D1%82%D0%BE%D1%87%D0%BD%D0%BE%D0%B9-%D0%B0%D1%82%D1%82%D0%B5%D1%81%D1%82%D0%B0%D1%86%D0%B8%D0%B8-%D0%BE%D0%B1%D1%83%D1%87%D0%B0%D1%8E%D1%89%D0%B8%D1%85%D1%81%D1%8F-%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D1%84%D0%BE%D1%80%D0%BC-%D0%B8-%D0%BF%D0%B5%D1%80%D0%B5%D0%BE%D0%B4%D0%B8%D1%87%D0%BD%D0%BE%D1%81%D1%82%D0%B8-%D0%B5%D0%B5-%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F.pdf" target="_blank" rel="noopener">
+            <span class="ud-doc-n">25</span>
+            <span class="ud-doc-t">Порядок проведения промежуточной аттестации обучающихся, установление форм и переодичности ее проведения</span>
+            <span class="ud-doc-go">PDF<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
+          </a></li>
+        </ol>
+      </details>
+      <p class="ud-empty" id="ud-empty">Ничего не нашлось. Попробуйте другое слово или позвоните: +7 (959) 291-28-00.</p>
+      <div class="ud-help">
+        <p>Не нашли нужный документ? Администратор подскажет и пришлёт копию.</p>
+        <a href="tel:+79592912800">+7 (959) 291-28-00</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var root=document.getElementById('us-docs'); if(!root) return;
+  var q=root.querySelector('#ud-q'), found=root.querySelector('#ud-found'), empty=root.querySelector('#ud-empty');
+  var secs=[].slice.call(root.querySelectorAll('.ud-sec'));
+  var base=found.textContent;
+  secs.forEach(function(s){ [].slice.call(s.querySelectorAll('.ud-doc-t')).forEach(function(t){ t.setAttribute('data-t', t.textContent); }); });
+  function norm(s){ return s.toLowerCase().replace(/ё/g,'е').replace(/[«»"]/g,''); }
+  function word(n){ return n%10==1&&n%100!=11?'документ':(n%10>=2&&n%10<=4&&(n%100<12||n%100>14)?'документа':'документов'); }
+  function escH(s){ return s.replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];}); }
+  var opened=null;
+  q.addEventListener('input',function(){
+    var v=norm(q.value.trim()), total=0;
+    if(v && opened===null) opened=secs.map(function(s){return s.open;});
+    secs.forEach(function(s,i){
+      var n=0;
+      [].slice.call(s.querySelectorAll('li')).forEach(function(li){
+        var t=li.querySelector('.ud-doc-t'), orig=t.getAttribute('data-t'), hit=!v||norm(orig).indexOf(v)>-1;
+        li.style.display=hit?'':'none'; if(hit) n++;
+        if(v && hit){ var k=norm(orig).indexOf(v); t.innerHTML=escH(orig.slice(0,k))+'<mark>'+escH(orig.slice(k,k+v.length))+'</mark>'+escH(orig.slice(k+v.length)); }
+        else t.textContent=orig;
+      });
+      s.style.display=(!v||n)?'':'none';
+      if(v) s.open=n>0; else if(opened) s.open=opened[i];
+      total+=n;
+    });
+    if(!v) opened=null;
+    empty.style.display=(v&&!total)?'block':'none';
+    found.textContent=v?('Найдено: '+total+' '+word(total)):base;
+  });
+  /* переход по чипам открывает раздел */
+  [].slice.call(root.querySelectorAll('.ud-chip')).forEach(function(a){
+    a.addEventListener('click',function(){ var s=root.querySelector(a.getAttribute('href')); if(s) s.open=true; });
+  });
+})();
+</script>
+
+</body></html>
