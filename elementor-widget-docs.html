@@ -90,10 +90,25 @@
   #us-docs .ud-chip{font-size:13px;}
   #us-docs .ud-help a{width:100%;justify-content:center;}
 }
+
+/* шапка и подвал страницы */
+#us-docs .ud-top{background:var(--ink);color:#F2F2EE;border-bottom:1px solid rgba(242,242,238,.1);}
+#us-docs .ud-top .ud-wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px;}
+#us-docs .ud-brand{display:flex;align-items:center;gap:12px;font-family:var(--disp);font-weight:800;font-size:18px;letter-spacing:.06em;text-transform:uppercase;}
+#us-docs .ud-brand img{width:40px;height:40px;border-radius:10px;display:block;}
+#us-docs .ud-brand small{display:block;font-family:var(--body);font-weight:500;font-size:10px;letter-spacing:.24em;color:rgba(242,242,238,.6);line-height:1;margin-bottom:3px;}
+#us-docs .ud-topnav{display:flex;align-items:center;gap:8px 20px;flex-wrap:wrap;justify-content:flex-end;}
+#us-docs .ud-topnav a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;font-size:15px;}
+#us-docs .ud-topnav .ud-tel{padding:0 16px;border-radius:8px;background:var(--y);color:var(--ink);font-family:var(--disp);font-weight:700;font-size:14px;}
+#us-docs .ud-foot{background:var(--ink);color:rgba(242,242,238,.7);font-size:13.5px;}
+#us-docs .ud-foot .ud-wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between;padding-top:24px;padding-bottom:24px;}
+#us-docs .ud-foot a{display:inline-block;padding:12px 0;text-decoration:underline;text-underline-offset:3px;}
+@media (max-width:520px){ #us-docs .ud-topnav .ud-home{display:none;} #us-docs .ud-brand{font-size:16px;} }
 @media (prefers-reduced-motion:reduce){#us-docs *{transition:none !important;}}
 </style>
 
 <div id="us-docs">
+  <header class="ud-top"><div class="ud-wrap"><a class="ud-brand" href="/" aria-label="Автошкола «Успех» — на главную"><img src="data:image/jpeg;base64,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" alt="" width="40" height="40"><span><small>Автошкола</small>Успех</span></a><nav class="ud-topnav" aria-label="Навигация"><a class="ud-home" href="/">← На главную</a><a class="ud-tel" href="tel:+79592912800">+7 (959) 291-28-00</a></nav></div></header>
   <section class="ud-hero">
     <div class="ud-wrap">
       <p class="ud-eyebrow">Сведения об организации</p>
@@ -615,6 +630,7 @@
       </div>
     </div>
   </div>
+  <footer class="ud-foot"><div class="ud-wrap"><span>© 2026 Автошкола «Успех»</span><span><a href="/privacy-policy/">Политика конфиденциальности</a> · <a href="/soglasie-na-obrabotku-personalnyh-dannyh/">Согласие на обработку данных</a></span></div></footer>
 </div>
 
 <script>
