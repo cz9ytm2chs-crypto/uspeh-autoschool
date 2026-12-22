@@ -2039,6 +2039,7 @@ body .elementor-element.elementor-element-d5f0a11{display:none !important;}
     function loadMap(){ if(mapIfr && !mapIfr.getAttribute('src')){ mapIfr.src = mapIfr.getAttribute('data-src'); } if(mapGate) mapGate.hidden=true; }
     function loadMetrika(){
       if(!DS_METRIKA_ID || window.ym) return;
+      if(document.body.classList.contains('logged-in') || document.body.classList.contains('elementor-editor-active') || /elementor-preview|preview=true/.test(location.search) || inEditor) return;
       (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};m[i].l=1*new Date();k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})(window,document,'script','https://mc.yandex.ru/metrika/tag.js?id='+DS_METRIKA_ID,'ym');
       ym(+DS_METRIKA_ID,'init',{ssr:true,clickmap:true,trackLinks:true,accurateTrackBounce:true,webvisor:true,referrer:document.referrer,url:location.href});
     }
