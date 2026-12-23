@@ -498,6 +498,23 @@
 #ds-site .ds-socials{display:flex;gap:10px;margin-top:22px;}
 #ds-site .ds-socials a{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;box-shadow:inset 0 0 0 1px rgba(var(--ds-fg),.2);transition:background .4s,color .4s,box-shadow .4s,transform .4s var(--ds-ease);}
 #ds-site .ds-socials a:hover{background:var(--ds-accent);color:var(--ds-ink);box-shadow:none;transform:translateY(-3px);}
+#ds-site .ds-ct{position:relative;padding:clamp(30px,3.4vw,48px) 0;background:var(--ds-graphite);box-shadow:inset 0 1px 0 var(--ds-line),inset 0 -1px 0 var(--ds-line);}
+#ds-site .ds-ct-row{display:grid;grid-template-columns:max-content auto auto 1fr;align-items:center;gap:clamp(18px,2.6vw,44px);}
+#ds-site .ds-ct-title{margin:10px 0 0;font-family:var(--ds-display);font-weight:800;font-size:clamp(20px,1.6vw,26px);line-height:1.12;text-transform:uppercase;white-space:nowrap;}
+#ds-site .ds-ct-title .ds-accent{display:table;margin-top:4px;}
+#ds-site .ds-ct-item{display:flex;flex-direction:column;gap:6px;padding-left:clamp(18px,2.6vw,44px);box-shadow:inset 1px 0 0 var(--ds-line);min-width:0;}
+#ds-site .ds-ct-label{font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ds-muted);white-space:nowrap;}
+#ds-site .ds-ct-big{font-family:var(--ds-display);font-weight:700;font-size:clamp(18px,1.6vw,24px);color:var(--ds-paper);text-decoration:none;white-space:nowrap;}
+#ds-site .ds-ct-mail{font-weight:500;font-size:15px;color:var(--ds-paper);text-decoration:none;white-space:nowrap;}
+#ds-site .ds-ct-big:hover,#ds-site .ds-ct-mail:hover{color:var(--ds-accent);}
+#ds-site .ds-ct-soc{display:flex;gap:8px;}
+#ds-site .ds-ct-soc a{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;color:var(--ds-paper);box-shadow:inset 0 0 0 1px rgba(var(--ds-fg),.2);transition:background .3s,color .3s,box-shadow .3s,transform .3s var(--ds-ease);}
+#ds-site .ds-ct-soc a:hover{background:var(--ds-accent);color:var(--ds-ink);box-shadow:none;transform:translateY(-2px);}
+#ds-site .ds-ct-btn{justify-self:end;white-space:nowrap;}
+#ds-site .ds-ct-big:focus-visible,#ds-site .ds-ct-mail:focus-visible,#ds-site .ds-ct-soc a:focus-visible{outline:2px solid var(--ds-accent);outline-offset:3px;}
+@media (max-width:1100px){#ds-site .ds-ct-row{grid-template-columns:auto auto 1fr;row-gap:22px;}#ds-site .ds-ct-head{grid-column:1/-1;}#ds-site .ds-ct-row>.ds-ct-item:nth-child(2){padding-left:0;box-shadow:none;}}
+@media (max-width:700px){#ds-site .ds-ct-row{grid-template-columns:1fr;row-gap:20px;}#ds-site .ds-ct-item{padding-left:0;box-shadow:none;}#ds-site .ds-ct-btn{justify-self:stretch;justify-content:space-between;}}
+@media (max-width:380px){#ds-site .ds-ct-title{font-size:19px;}}
 #ds-site .ds-foot-big{margin:clamp(60px,calc(7 * var(--ds-vw)),100px) 0 28px;font-family:var(--ds-display);font-weight:800;font-size:clamp(48px,calc(12 * var(--ds-vw)),190px);line-height:.8;letter-spacing:-.07em;text-transform:uppercase;color:transparent;-webkit-text-stroke:1px rgba(var(--ds-fg),.14);white-space:nowrap;overflow:hidden;}
 #ds-site .ds-foot-bottom{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;padding-top:28px;border-top:1px solid var(--ds-line);font-size:13px;color:var(--ds-muted);}
 #ds-site .ds-foot-bottom a{transition:color .3s;}
@@ -1152,7 +1169,7 @@ body .elementor-element.elementor-element-d5f0a11{display:none !important;}
 #ds-site.ds-a11y[data-a11y-img="off"] img,#ds-site.ds-a11y[data-a11y-img="off"] .ds-hero-visual,#ds-site.ds-a11y[data-a11y-img="off"] .ds-why-media,#ds-site.ds-a11y[data-a11y-img="off"] .ds-prog-c-img,#ds-site.ds-a11y[data-a11y-img="off"] .ds-coach-photo{display:none !important;}
 #ds-site.ds-a11y[data-a11y-img="off"] .ds-why-grid,#ds-site.ds-a11y[data-a11y-img="off"] .ds-hero-grid{grid-template-columns:1fr;}
 
-#ds-site.ds-a11y .ds-btn,#ds-site.ds-a11y .ds-arrow,#ds-site.ds-a11y .ds-prog,#ds-site.ds-a11y .ds-coach,#ds-site.ds-a11y .ds-rev-card,#ds-site.ds-a11y .ds-place,#ds-site.ds-a11y .ds-field input,#ds-site.ds-a11y .ds-field select,#ds-site.ds-a11y .ds-q-ic,#ds-site.ds-a11y .ds-menu a,#ds-site.ds-a11y .ds-a11y-btn,#ds-site.ds-a11y .ds-burger,#ds-site.ds-a11y .ds-modal-close,#ds-site.ds-a11y .ds-socials a,#ds-site.ds-a11y .ds-a11y-panel button,#ds-site.ds-a11y .ds-map-frame,#ds-site.ds-a11y .ds-why-badge,#ds-site.ds-a11y .ds-coach-exp,#ds-site.ds-a11y .ds-tag{border:2px solid var(--a-fg) !important;}
+#ds-site.ds-a11y .ds-btn,#ds-site.ds-a11y .ds-arrow,#ds-site.ds-a11y .ds-prog,#ds-site.ds-a11y .ds-coach,#ds-site.ds-a11y .ds-rev-card,#ds-site.ds-a11y .ds-place,#ds-site.ds-a11y .ds-field input,#ds-site.ds-a11y .ds-field select,#ds-site.ds-a11y .ds-q-ic,#ds-site.ds-a11y .ds-menu a,#ds-site.ds-a11y .ds-a11y-btn,#ds-site.ds-a11y .ds-burger,#ds-site.ds-a11y .ds-modal-close,#ds-site.ds-a11y .ds-socials a,#ds-site.ds-a11y .ds-ct-soc a,#ds-site.ds-a11y .ds-a11y-panel button,#ds-site.ds-a11y .ds-map-frame,#ds-site.ds-a11y .ds-why-badge,#ds-site.ds-a11y .ds-coach-exp,#ds-site.ds-a11y .ds-tag{border:2px solid var(--a-fg) !important;}
 #ds-site.ds-a11y .ds-burger i{background-color:var(--a-fg) !important;}
 #ds-site.ds-a11y .ds-q,#ds-site.ds-a11y .ds-adv,#ds-site.ds-a11y .ds-stat{border-top:1px solid var(--a-fg) !important;}
 #ds-site.ds-a11y .ds-btn-ic,#ds-site.ds-a11y .ds-logo-mark,#ds-site.ds-a11y .ds-step-dot{border:2px solid var(--a-fg) !important;}
@@ -1476,6 +1493,31 @@ body .elementor-element.elementor-element-d5f0a11{display:none !important;}
    </div>
   </section>
 
+  <section class="ds-ct" id="ds-ct" aria-labelledby="ds-ct-title">
+    <div class="ds-wrap">
+      <div class="ds-ct-row">
+        <div class="ds-ct-head ds-reveal">
+          <span class="ds-eyebrow">Контакты</span>
+          <h2 class="ds-ct-title" id="ds-ct-title">Есть вопросы? <span class="ds-accent">Свяжитесь с нами</span></h2>
+        </div>
+        <div class="ds-ct-item ds-reveal" style="--ds-d:.08s">
+          <span class="ds-ct-label">Звоните Пн–Пт 9:00–18:00</span>
+          <a class="ds-ct-big" href="tel:+79592912800">+7 (959) 291-28-00</a>
+          <a class="ds-ct-mail" href="mailto:avto_school_yspex@mail.ru">avto_school_yspex@mail.ru</a>
+        </div>
+        <div class="ds-ct-item ds-reveal" style="--ds-d:.2s">
+          <span class="ds-ct-label">Пишите нам</span>
+          <div class="ds-ct-soc">
+            <a href="https://t.me/uspeh_driving" target="_blank" rel="noopener" aria-label="Telegram" title="Telegram"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.4-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.3 13 1.5 11.5c-1-.3-1-1 .2-1.5L20.6 2.8c.9-.3 1.6.2 1.3 1.5z"/></svg></a>
+            <a href="https://vk.ru/uspeh_driving" target="_blank" rel="noopener" aria-label="ВКонтакте" title="ВКонтакте"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.8 17.5C6.3 17.5 2.6 13 2.4 5.6h3.3c.1 5.4 2.5 7.7 4.4 8.2V5.6h3.1v4.7c1.9-.2 3.9-2.4 4.5-4.7h3.1c-.5 2.9-2.6 5-4.1 5.9 1.5.7 3.9 2.6 4.8 6h-3.4c-.7-2.3-2.6-4.1-4.9-4.3v4.3h-.4z"/></svg></a>
+            <a href="https://max.ru/join/xvCygOoKKwL1vjNUyd1_i4yTmXagjmhPuE_t9tF6xAc" target="_blank" rel="noopener" aria-label="MAX" title="MAX"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><text x="12" y="15.6" text-anchor="middle" font-family="Manrope,Arial,sans-serif" font-size="9.5" font-weight="800" fill="currentColor" letter-spacing=".3">MAX</text></svg></a>
+          </div>
+        </div>
+        <button class="ds-btn ds-btn--primary ds-ct-btn ds-reveal" style="--ds-d:.26s" data-ds-open-form>Оставить заявку <span class="ds-btn-ic"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></button>
+      </div>
+    </div>
+  </section>
+
   <section class="ds-section ds-reviews ds-branches" id="ds-branches" aria-labelledby="ds-br-title">
     <div class="ds-wrap">
       <div class="ds-br-head">
@@ -1631,6 +1673,7 @@ body .elementor-element.elementor-element-d5f0a11{display:none !important;}
             
             <a href="https://t.me/uspeh_driving" target="_blank" rel="noopener" aria-label="Telegram"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.4-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.3 13 1.5 11.5c-1-.3-1-1 .2-1.5L20.6 2.8c.9-.3 1.6.2 1.3 1.5z"/></svg></a>
             <a href="https://vk.ru/uspeh_driving" target="_blank" rel="noopener" aria-label="ВКонтакте"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12.8 17.5C6.3 17.5 2.6 13 2.4 5.6h3.3c.1 5.4 2.5 7.7 4.4 8.2V5.6h3.1v4.7c1.9-.2 3.9-2.4 4.5-4.7h3.1c-.5 2.9-2.6 5-4.1 5.9 1.5.7 3.9 2.6 4.8 6h-3.4c-.7-2.3-2.6-4.1-4.9-4.3v4.3h-.4z"/></svg></a>
+            <a href="https://max.ru/join/xvCygOoKKwL1vjNUyd1_i4yTmXagjmhPuE_t9tF6xAc" target="_blank" rel="noopener" aria-label="MAX"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><text x="12" y="15.6" text-anchor="middle" font-family="Manrope,Arial,sans-serif" font-size="9.5" font-weight="800" fill="currentColor" letter-spacing=".3">MAX</text></svg></a>
           </div>
         </div>
         <div>
