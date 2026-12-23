@@ -484,21 +484,23 @@
 @media (hover:hover){#ds-site .ds-socials a:hover{background:var(--ds-accent);color:var(--ds-ink);box-shadow:none;transform:translateY(-3px);}}
 #ds-site .ds-socials a:focus{outline:none;}#ds-site .ds-socials a:focus-visible{outline:2px solid var(--ds-accent);outline-offset:3px;}#ds-site .ds-ct-soc a:focus:not(:focus-visible),#ds-site .ds-ct-big:focus:not(:focus-visible),#ds-site .ds-ct-mail:focus:not(:focus-visible){outline:none;}
 #ds-site .ds-ct{position:relative;padding:clamp(30px,3.4vw,48px) 0;background:var(--ds-graphite);box-shadow:inset 0 1px 0 var(--ds-line),inset 0 -1px 0 var(--ds-line);}
-#ds-site .ds-ct-row{display:grid;grid-template-columns:max-content auto auto 1fr;align-items:center;gap:clamp(18px,2.6vw,44px);}
-#ds-site .ds-ct-title{margin:10px 0 0;font-family:var(--ds-display);font-weight:800;font-size:clamp(20px,1.6vw,26px);line-height:1.12;text-transform:uppercase;white-space:nowrap;}
+#ds-site .ds-ct-row{display:grid;grid-template-columns:max-content auto auto 1fr;align-items:center;gap:clamp(18px,2vw,28px);}
+#ds-site .ds-ct-title{margin:10px 0 0;font-family:var(--ds-display);font-weight:800;font-size:clamp(20px,1.6vw,24px);line-height:1.12;text-transform:uppercase;white-space:nowrap;}
 #ds-site .ds-ct-title .ds-accent{display:table;margin-top:4px;}
-#ds-site .ds-ct-item{display:flex;flex-direction:column;gap:6px;padding-left:clamp(18px,2.6vw,44px);box-shadow:inset 1px 0 0 var(--ds-line);min-width:0;}
+#ds-site .ds-ct-item{display:flex;flex-direction:column;gap:8px;padding-left:clamp(18px,2vw,28px);box-shadow:inset 1px 0 0 var(--ds-line);min-width:0;}
 #ds-site .ds-ct-label{font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ds-muted);white-space:nowrap;}
 #ds-site .ds-ct-big{font-family:var(--ds-display);font-weight:700;font-size:clamp(18px,1.6vw,24px);color:var(--ds-paper);text-decoration:none;white-space:nowrap;}
 #ds-site .ds-ct-mail{font-weight:500;font-size:15px;color:var(--ds-paper);text-decoration:none;white-space:nowrap;}
 @media (hover:hover){#ds-site .ds-ct-big:hover,#ds-site .ds-ct-mail:hover{color:var(--ds-accent);}}
-#ds-site .ds-ct-soc{display:flex;gap:8px;}
-#ds-site .ds-ct-soc a{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;color:var(--ds-paper);box-shadow:inset 0 0 0 1px rgba(var(--ds-fg),.2);transition:background .3s,color .3s,box-shadow .3s,transform .3s var(--ds-ease);}
+#ds-site .ds-ct-soc{display:flex;flex-wrap:wrap;gap:8px;}
+#ds-site .ds-ct-soc a{height:42px;padding:0 14px 0 12px;border-radius:10px;display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:var(--ds-paper);text-decoration:none;white-space:nowrap;box-shadow:inset 0 0 0 1px rgba(var(--ds-fg),.2);transition:background .3s,color .3s,box-shadow .3s,transform .3s var(--ds-ease);}
+#ds-site .ds-ct-soc a svg{flex:none;}
+#ds-site .ds-ct-note{font-size:13px;color:var(--ds-muted);line-height:1.4;}
 @media (hover:hover){#ds-site .ds-ct-soc a:hover{background:var(--ds-accent);color:var(--ds-ink);box-shadow:none;transform:translateY(-2px);}}
-#ds-site .ds-ct-btn{justify-self:end;white-space:nowrap;}
+#ds-site .ds-ct-btn{justify-self:end;white-space:nowrap;margin-left:12px;}
 #ds-site .ds-ct-big:focus-visible,#ds-site .ds-ct-mail:focus-visible,#ds-site .ds-ct-soc a:focus-visible{outline:2px solid var(--ds-accent);outline-offset:3px;}
-@media (max-width:1100px){#ds-site .ds-ct-row{grid-template-columns:auto auto 1fr;row-gap:22px;}#ds-site .ds-ct-head{grid-column:1/-1;}#ds-site .ds-ct-row>.ds-ct-item:nth-child(2){padding-left:0;box-shadow:none;}}
-@media (max-width:700px){#ds-site .ds-ct-row{grid-template-columns:1fr;row-gap:20px;}#ds-site .ds-ct-item{padding-left:0;box-shadow:none;}#ds-site .ds-ct-btn{justify-self:stretch;justify-content:space-between;}}
+@media (max-width:1380px){#ds-site .ds-ct-row{grid-template-columns:auto auto 1fr;row-gap:22px;}#ds-site .ds-ct-head{grid-column:1/-1;}#ds-site .ds-ct-row>.ds-ct-item:nth-child(2){padding-left:0;box-shadow:none;}#ds-site .ds-ct-btn{margin-left:0;}}
+@media (max-width:700px){#ds-site .ds-ct-row{grid-template-columns:1fr;row-gap:20px;}#ds-site .ds-ct-soc a{flex:1 1 auto;justify-content:center;}#ds-site .ds-ct-label{white-space:normal;}#ds-site .ds-ct-item{padding-left:0;box-shadow:none;}#ds-site .ds-ct-btn{justify-self:stretch;justify-content:space-between;margin-left:0;}}
 @media (max-width:380px){#ds-site .ds-ct-title{font-size:19px;}}
 #ds-site .ds-foot-big{margin:clamp(60px,calc(7 * var(--ds-vw)),100px) 0 28px;font-family:var(--ds-display);font-weight:800;font-size:clamp(48px,calc(12 * var(--ds-vw)),190px);line-height:.8;letter-spacing:-.07em;text-transform:uppercase;color:transparent;-webkit-text-stroke:1px rgba(var(--ds-fg),.14);white-space:nowrap;overflow:hidden;}
 #ds-site .ds-foot-bottom{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;padding-top:28px;border-top:1px solid var(--ds-line);font-size:13px;color:var(--ds-muted);}
@@ -1476,12 +1478,13 @@ body .elementor-element.elementor-element-d5f0a11{display:none !important;}
           <a class="ds-ct-mail" href="mailto:avto_school_yspex@mail.ru">avto_school_yspex@mail.ru</a>
         </div>
         <div class="ds-ct-item ds-reveal" style="--ds-d:.2s">
-          <span class="ds-ct-label">Пишите нам</span>
+          <span class="ds-ct-label">Подписывайтесь на наши соцсети</span>
           <div class="ds-ct-soc">
-            <a href="https://t.me/uspeh_driving" target="_blank" rel="noopener" aria-label="Telegram" title="Telegram"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.4-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.3 13 1.5 11.5c-1-.3-1-1 .2-1.5L20.6 2.8c.9-.3 1.6.2 1.3 1.5z"/></svg></a>
-            <a href="https://vk.ru/uspeh_driving" target="_blank" rel="noopener" aria-label="ВКонтакте" title="ВКонтакте"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.8 17.5C6.3 17.5 2.6 13 2.4 5.6h3.3c.1 5.4 2.5 7.7 4.4 8.2V5.6h3.1v4.7c1.9-.2 3.9-2.4 4.5-4.7h3.1c-.5 2.9-2.6 5-4.1 5.9 1.5.7 3.9 2.6 4.8 6h-3.4c-.7-2.3-2.6-4.1-4.9-4.3v4.3h-.4z"/></svg></a>
-            <a href="https://max.ru/join/xvCygOoKKwL1vjNUyd1_i4yTmXagjmhPuE_t9tF6xAc" target="_blank" rel="noopener" aria-label="MAX" title="MAX"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><text x="12" y="15.6" text-anchor="middle" font-family="Manrope,Arial,sans-serif" font-size="9.5" font-weight="800" fill="currentColor" letter-spacing=".3">MAX</text></svg></a>
+            <a href="https://t.me/uspeh_driving" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.4-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.3 13 1.5 11.5c-1-.3-1-1 .2-1.5L20.6 2.8c.9-.3 1.6.2 1.3 1.5z"/></svg><span>Telegram</span></a>
+            <a href="https://vk.ru/uspeh_driving" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.8 17.5C6.3 17.5 2.6 13 2.4 5.6h3.3c.1 5.4 2.5 7.7 4.4 8.2V5.6h3.1v4.7c1.9-.2 3.9-2.4 4.5-4.7h3.1c-.5 2.9-2.6 5-4.1 5.9 1.5.7 3.9 2.6 4.8 6h-3.4c-.7-2.3-2.6-4.1-4.9-4.3v4.3h-.4z"/></svg><span>ВКонтакте</span></a>
+            <a href="https://max.ru/join/xvCygOoKKwL1vjNUyd1_i4yTmXagjmhPuE_t9tF6xAc" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg><span>MAX</span></a>
           </div>
+          <span class="ds-ct-note">Новости школы, наборы в группы и акции</span>
         </div>
         <button class="ds-btn ds-btn--primary ds-ct-btn ds-reveal" style="--ds-d:.26s" data-ds-open-form>Оставить заявку <span class="ds-btn-ic"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></button>
       </div>
